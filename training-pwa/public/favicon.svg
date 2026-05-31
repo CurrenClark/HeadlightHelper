@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <!-- Camo pattern: dark green base + darker green blobs + tan + brown patches -->
+    <pattern id="camo" x="0" y="0" width="180" height="180" patternUnits="userSpaceOnUse">
+      <rect width="180" height="180" fill="#4a6125"/>
+      <!-- dark green organic blobs -->
+      <ellipse cx="28"  cy="22"  rx="26" ry="17" fill="#28380e"/>
+      <ellipse cx="108" cy="18"  rx="22" ry="14" fill="#28380e"/>
+      <ellipse cx="70"  cy="78"  rx="32" ry="20" fill="#28380e"/>
+      <ellipse cx="150" cy="88"  rx="20" ry="28" fill="#28380e"/>
+      <ellipse cx="12"  cy="115" rx="18" ry="13" fill="#28380e"/>
+      <ellipse cx="48"  cy="152" rx="28" ry="17" fill="#28380e"/>
+      <ellipse cx="138" cy="150" rx="24" ry="15" fill="#28380e"/>
+      <ellipse cx="170" cy="40"  rx="14" ry="20" fill="#28380e"/>
+      <!-- tan/khaki patches -->
+      <ellipse cx="55"  cy="44"  rx="20" ry="13" fill="#c8a85e"/>
+      <ellipse cx="18"  cy="68"  rx="14" ry="10" fill="#c8a85e"/>
+      <ellipse cx="125" cy="52"  rx="18" ry="11" fill="#c8a85e"/>
+      <ellipse cx="92"  cy="135" rx="16" ry="10" fill="#c8a85e"/>
+      <ellipse cx="160" cy="120" rx="12" ry="18" fill="#c8a85e"/>
+      <!-- brown patches -->
+      <ellipse cx="82"  cy="28"  rx="14" ry="9"  fill="#7a5e35"/>
+      <ellipse cx="32"  cy="92"  rx="18" ry="11" fill="#7a5e35"/>
+      <ellipse cx="110" cy="108" rx="15" ry="9"  fill="#7a5e35"/>
+      <ellipse cx="165" cy="165" rx="16" ry="11" fill="#7a5e35"/>
+    </pattern>
+
+    <!-- Clip to the KW letterforms -->
+    <clipPath id="letters">
+      <text
+        x="256" y="348"
+        text-anchor="middle"
+        font-family="'Arial Black', 'Impact', 'Haettenschweiler', sans-serif"
+        font-weight="900"
+        font-size="268"
+        letter-spacing="-8">KW</text>
+    </clipPath>
+  </defs>
+
+  <!-- Black background -->
+  <rect width="512" height="512" fill="#000"/>
+
+  <!-- Bubble outline: thick white halo around letters -->
+  <text
+    x="256" y="348"
+    text-anchor="middle"
+    font-family="'Arial Black', 'Impact', 'Haettenschweiler', sans-serif"
+    font-weight="900"
+    font-size="268"
+    letter-spacing="-8"
+    fill="white"
+    stroke="white"
+    stroke-width="36"
+    stroke-linejoin="round"
+    paint-order="stroke fill">KW</text>
+
+  <!-- Camo fill clipped to letter shapes -->
+  <rect width="512" height="512" fill="url(#camo)" clip-path="url(#letters)"/>
+
+  <!-- Thin dark outline on the letters for crispness -->
+  <text
+    x="256" y="348"
+    text-anchor="middle"
+    font-family="'Arial Black', 'Impact', 'Haettenschweiler', sans-serif"
+    font-weight="900"
+    font-size="268"
+    letter-spacing="-8"
+    fill="none"
+    stroke="#111"
+    stroke-width="3"
+    stroke-linejoin="round">KW</text>
+</svg>
