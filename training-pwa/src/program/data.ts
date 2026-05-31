@@ -3735,20 +3735,131 @@ Cardio- 20/40/20yd Farmer Carry
       },
     ],
   },
-  // ── Mar 16 (Mon) ────────────────────────────────────────
+  // ── Mar 16 (Mon) ──────────────────────────────────────── (Verified: IMG_3062-3065)
   {
-    title: 'Upper Body + Conditioning',
+    title: 'Squat + CC Row',
+    coachInstructions:
+      'C Block: Athletes ONLY PERFORM ONE either HBBS or KB Goblet Squat. Have athletes use a weight they could complete 12 reps with. Have athletes keep the weight the same from set 2 to set 3. Have athletes rest 90s between rounds. Warm Ups- HBBS 1x10. D&E Block: Split the class into 2 groups, one group will start on "Acc Station 1" the other will start on "Acc Station 2", they will have 5min to complete MAX Rounds at each station then have 60s to rotate stations. Warm Ups- GHR Curl 1x8, KB RDL 1x8. Mods: C Block: For groups of 3, add 2x10 scap wallslides as an active rest station. D&E Block: Athletes can replace SA Ring Row standard ring rows for 12 reps. Athletes with pre-existing back issues may sub KB RDL\'s for Elevated Bridges. Set Timer: A-5:00, P-1:00, C-2, F-N/A. F Block: 4 Rounds For Time, 15min cap.',
     sections: [
       {
         exercises: [
-          { letter: 'A', name: 'Warm Up - Press', scheme: 'For Completion', trackWeight: false },
-          { letter: 'B', name: 'Strength Prep Push- 4min', scheme: 'For Completion', trackWeight: false },
+          {
+            letter: 'A',
+            name: 'HR Elevator- 3min',
+            scheme: 'For Completion',
+            detail: `1:00 Speed Ladders, 1:00 Walking Mobility
+or
+1:00 Assault Bike, 1:00 Walking Mobility`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+          {
+            letter: 'B',
+            name: 'Warm Up - Squat/Hex Bar',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat, Miniband, KB for goblet squats
+
+20s TA Activation
+5 4-way Deadbugs
+5ea Worlds Greatest Stretch
+10 Glute Bridges
+5ea Staggered Stance Goodmornings
+10 Goblet Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
         ],
       },
       {
-        header: 'CORE LIFT PRESS — 15MIN',
+        header: 'CORE LIFT SQUAT — 15MIN',
         exercises: [
-          { letter: 'C1', name: 'Bench Press', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C1', name: 'High Bar Back Squat', scheme: '10, 10, 12', trackWeight: true },
+          { letter: 'C2', name: 'Goblet Squat', scheme: '10, 10, 12', trackWeight: true },
+        ],
+      },
+      {
+        header: 'ACC STATION 1 — 5MIN',
+        exercises: [
+          { letter: 'D1', name: 'SL GHR Curls', scheme: '1 x 6', trackWeight: false },
+          { letter: 'D2', name: 'Banded SL Reverse Crunch', scheme: '1 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ACC STATION 2 — 5MIN',
+        exercises: [
+          { letter: 'E1', name: 'SA Ring Row', scheme: '1 x 8', trackWeight: true },
+          { letter: 'E2', name: 'KB RDL', scheme: '1 x 12', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'CC- 12min',
+            scheme: 'For Time',
+            detail: `10 DB Incline Row
+20yds Explosive Sled Chest Press
+12ea Vertical Pallof Press
+
+4 RFT, 12min cap`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'G1', name: 'Foam Roll Quads', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'G2', name: 'Adductor Rockback', scheme: '1 x 12', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Mar 17 (Tue) ──────────────────────────────────────── (Verified: IMG_3066-3069)
+  {
+    title: 'Cluster DB Bench Press + Acc',
+    coachInstructions:
+      'C Block: Athletes with pre-existing shoulder issues can perform DB Hex Press. 60s Rest between rounds. Athletes will spot one another, then perform the band work and core together. Warm Ups- DB Bench Press 1x10. D Block: Make it Tough! Warm ups- SA DB Row 1x8. Mods: E Block: 3 RFT 8min cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Press',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Mini Band, DB for SA Row
+
+30s Pillar
+5ea Worlds Greatest Stretch
+10 Bridges
+5ea SL Bridge
+20s ea Side Pillar
+5ea Plank Shoulder Taps
+8ea SA DB Scap Retraction
+8ea SA DB Row`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+          {
+            letter: 'B',
+            name: 'Strength Prep Push- 4min',
+            scheme: 'For Completion',
+            detail: `5 Miniband Chest Press
+5 Mini Band Front Lifts
+8 Ring Rows
+8 Push Ups
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT PRESS — 12MIN',
+        exercises: [
+          { letter: 'C1', name: 'Cluster DB Bench Press', scheme: '3 x 5', trackWeight: true },
           { letter: 'C2', name: 'Plank W/ Shoulder Tap', scheme: '3 x 6', trackWeight: false },
           { letter: 'C3', name: 'SA DB External Rotation', scheme: '3 x 8', trackWeight: true },
         ],
@@ -3763,28 +3874,245 @@ Cardio- 20/40/20yd Farmer Carry
       },
       {
         exercises: [
-          { letter: 'E', name: 'Acc Lower- 8min', scheme: 'For Time', detail: `6 Banded 1¼ Squats
+          {
+            letter: 'E',
+            name: 'Acc Lower- 8min',
+            scheme: 'For Time',
+            detail: `6 Banded 1 1/4 Squats
 10 3-Way Deficit Calf Raises
 15 Wall Tib Raises
 20s 6" Hold
 
-3 RFT, 8min cap`, tag: 'For Time', trackWeight: false },
+3 RFT, 8min cap`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: 'Kneeling Lat Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'F2', name: 'PNF Hamstring Stretch', scheme: '1 x 2:00', trackWeight: false },
         ],
       },
     ],
   },
-  // ── Mar 17 (Tue) ────────────────────────────────────────
+  // ── Mar 18 (Wed) ──────────────────────────────────────── (Verified: IMG_3070-3072)
   {
-    title: 'Pull Focus + Strength',
+    title: 'Get After It Then — Conditioning',
+    coachInstructions:
+      'C Block: Use Tier List at front desk for prescribing Bike Calories and Rower Meters. 20min cap. Mods: C Block: Use Tier List at front desk for prescribing Bike Calories and Rower Meters. 2 Rounds, 20min cap. Have athletes write their time completed in chalk in the NW corner of the gym.',
     sections: [
       {
         exercises: [
-          { letter: 'A', name: 'HR Elevator- 3min', scheme: 'For Completion', trackWeight: false },
-          { letter: 'B', name: 'Warm Up - Pull', scheme: 'For Completion', trackWeight: false },
+          {
+            letter: 'A',
+            name: 'HR Elevator- 3min',
+            scheme: 'For Completion',
+            detail: `1:00 Speed Ladders
+then
+1:00 Walking Mobility
+then
+1:00 Quick Feet Progression`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+          {
+            letter: 'B',
+            name: 'Condo Movement Prep- 7min',
+            scheme: 'For Completion',
+            detail: `5ea Cont. Deadbugs
+5 4-Way Deadbugs
+5ea Worlds Greatest Stretch
+10 Bridges
+5ea SL Bridges
+5 OH Rockbacks`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
         ],
       },
       {
-        header: 'CORE LIFT ROW — 12 MIN',
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Get After It Then- 22min',
+            scheme: 'For Time',
+            detail: `4 Rounds For Time (22:00 Cap):
+
+10ea Bodyweight Walking Lunges OR Step Ups
+14/12/or 10cal Row
+15ea Crossbody Punches
+10ea MB Rotational Passes
+40yd Mixed Carry (SA Front Rack + SA Suitcase)
+
+4 RFT
+-Post Time completed to Leaderboard`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Hiphab',
+            scheme: 'For Completion',
+            detail: `10ea Banded Open/Closers
+20yd Banded Forward and Reverse Walks
+10 Banded Bridge w/ Pulse
+8ea Adductor Plate lifts
+
+2 Rounds 8min cap`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Restore #4',
+            scheme: 'For Completion',
+            detail: `-Rocking Childs Pose w/ 3sec flow progression x3
+-Standing Bottom-to-Top Spinal flow x3
+-Banded or Ring I, T, Y; 5sec pulses x5 each
+-30sec box supported Deadhang
+-LAX Ball forearms and Tricep
+-Foam Roll/LAX Ball Traps and Upper Back`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Mar 19 (Thu) ──────────────────────────────────────── (Verified: IMG_3073-3075)
+  {
+    title: 'Bulgarian Split Squat + Arm\'n Shoulder',
+    coachInstructions:
+      'C Block: Warm Ups- Bulgarian SS 1x8ea. D & E Block: Split the class into 2 groups, one group will start on "Acc Station 1" the other will start on "Acc Station 2", they will have 7min to complete MAX Rounds at each station then have 90s to rotate stations. Warm Ups- SL RDL 1x5ea, Push Ups 1x5. Mods: C Block: Athlete with preexisting knee issues should limit ROM and can perform Step ups, Split Squats or use ring support. D & E Block: Set Timer: A-7:00, P-1:30, C-2, F-N/A. F Block: Keep weight light and focus on stability. Max Rounds in 8min.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Lunge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, KB for Goblet Lunge
+
+20s TA Activation
+5ea HK Hip Flexor Stretch
+5ea CL Deadbugs
+5 4-Way Deadbugs
+5ea SL Glute Bridge
+3ea Birddogs w/ Ankle Circles
+5ea Lateral Lunge`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+          {
+            letter: 'B',
+            name: 'Strength Prep Lunge- 4min',
+            scheme: 'For Completion',
+            detail: `5ea Goblet Reverse Lunges
+5ea BW SL RDL
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT LUNGE — 12MIN',
+        exercises: [
+          { letter: 'C1', name: 'Bulgarian Split Squat', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C2', name: 'Pillar', scheme: '3 x 30 s', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ACC STATION 1 — 7MIN',
+        exercises: [
+          { letter: 'D1', name: 'SL RDL', scheme: '1 x 12', trackWeight: true },
+          { letter: 'D2', name: 'Step Up', scheme: '1 x 10', trackWeight: true },
+        ],
+      },
+      {
+        header: 'ACC STATION 2 — 7MIN',
+        exercises: [
+          { letter: 'E1', name: 'Push Up', scheme: '1 x 10', trackWeight: false },
+          { letter: 'E2', name: '10 To 2 Banded Russian Twists', scheme: '1 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'Arm\'n Shoulder- 8min',
+            scheme: 'Max Rounds 8 min',
+            detail: `12 Incline DB Curls
+10 Cuban Press
+10 Banded Tricep Push Downs
+
+Max Rounds in 8min`,
+            tag: 'For Rounds',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'G1', name: 'Posterior Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Mar 20 (Fri) ──────────────────────────────────────── (Verified: IMG_3076-3079)
+  {
+    title: 'Ring Chin Ups + Partner CC',
+    coachInstructions:
+      'A&B Block: Athletes will choose from the 2 options for HR Elevator, everyone will perform movement prep together. C Block: Athletes will ONLY PERFORM ONE, either NG Ring Chin Ups or Straight Arm Pulldowns, both will perform acc movement. Warm Ups- Chin Ups 1x3. D Block: Warm Ups- SA DB Floor Press 1x8ea, Reverse Fly 1x8. E Block: For classes larger than 16 have extra athletes on Heavy Bags perform MB Squat to Chest Pass into Pillar. Mods: E Block: Athletes will complete 4 Rounds at their starting station, then have 90s to switch to the next station. Set Timer: A-:20, P-:15, C-8, F-1:30.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'HR Elevator- 3min',
+            scheme: 'For Completion',
+            detail: `1:00 Assault Bike, 1:00 Speed Ladders
+or
+1:00 Jump Rope, 1:00 Speed Ladders`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+          {
+            letter: 'B',
+            name: 'Warm Up - Pull',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, Light DBs for Zotts curls, Full Size Band for HK SA Lat Pull
+
+5ea Kneeling Lat Stretch
+5ea Plank Shoulder Taps
+10 Reverse Crunches
+5 Bridges
+5 Good Mornings
+5 Squats
+10 Miniband Front Raise
+10 Miniband OH Press
+8ea HK SA Band Lat Pull
+8 Zotts Curls`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT ROW — 12MIN',
         exercises: [
           { letter: 'C1', name: 'Neutral Grip Ring Chin Ups', scheme: '3 x 6', trackWeight: false },
           { letter: 'C2', name: 'Straight Arm Pulldown', scheme: '3 x 10', trackWeight: false },
@@ -3801,218 +4129,504 @@ Cardio- 20/40/20yd Farmer Carry
       },
       {
         exercises: [
-          { letter: 'E', name: 'Partner CC- 10min', scheme: 'For Rounds', tag: 'For Rounds', trackWeight: false },
+          {
+            letter: 'E',
+            name: 'Partner CC- 10min',
+            scheme: 'For Completion',
+            detail: `Station 1:
+Heavy Bag Mash Up
+Battle Rope Waves w/ Squat
+
+Station 2:
+Flutter Kicks
+6ea SL Elevated Bridge
+
+20s W, 15s Rotate, 4 Rounds, 1:30 rotate
+
+1 time through`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: 'Open Book', scheme: '1 x 10', trackWeight: false },
+          { letter: 'F2', name: '3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
         ],
       },
     ],
   },
-  // ── Mar 18 (Wed) ────────────────────────────────────────
+  // ── Mar 21 (Sat) ──────────────────────────────────────── (Verified: IMG_3080-3081)
   {
-    title: 'Saturday Swoll or Aerobic',
+    title: 'Swoll Saturday or Aerobic',
+    coachInstructions: 'Athletes will choose either Swoll Saturday or Aerobic Capacity.',
     sections: [
       {
         header: 'STRENGTH/POWER',
         exercises: [
-          { letter: 'A1', name: 'Slight Incline DB Bench Press', scheme: '3 x 12', trackWeight: true },
-          { letter: 'A2', name: 'Cubano Press', scheme: '3 x 10', trackWeight: true },
+          { letter: 'A1', name: 'Bench Press', scheme: '3 x 5', trackWeight: true },
+          { letter: 'A2', name: 'Standing Band Reverse Flys', scheme: '3 x 10', trackWeight: false },
           { letter: 'A3', name: 'SA DB Row', scheme: '3 x 8', trackWeight: true },
         ],
       },
       {
         header: 'STRENGTH/POWER',
         exercises: [
-          { letter: 'B1', name: 'BB Hip Thrust', scheme: '3 x 10', trackWeight: true },
-          { letter: 'B2', name: 'HK Pallof Press', scheme: '3 x 12', trackWeight: false },
-          { letter: 'B3', name: 'Step Up', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B1', name: 'BB Hip Thrust', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B2', name: 'Side Pillar', scheme: '3 x 20 s', trackWeight: false },
+          { letter: 'B3', name: 'Step Up', scheme: '3 x 10', trackWeight: true },
         ],
       },
       {
         exercises: [
-          { letter: 'C', name: 'Shoulder, Glutes Or Arms', scheme: 'For Completion', tag: 'For Completion', trackWeight: false },
+          {
+            letter: 'C',
+            name: 'Glutes Or Arms',
+            scheme: 'For Completion',
+            detail: `Glutes
+-20 Frog pumps
+-10ea SL Banded Hip Extensions
+-20ea Flutter kicks
+
+Arms
+-10 Hammer Curls
+-10 SA Hammer Tricep Kickbacks
+-20ea Flutter kicks
+
+3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
         ],
       },
       {
         exercises: [
-          { letter: 'D', name: 'Aerobic Capacity', scheme: 'For Yards', detail: `8:00 Sled Push
-2:00 Recovery
-8:00 Farmer Carry`, tag: 'For Yards', trackWeight: false },
+          {
+            letter: 'D',
+            name: 'Aerobic Capacity',
+            scheme: 'For Yards',
+            detail: `8:00 Row
+2:00 Rotate
+8:00 Suitcase Carry (switch every 20yds)
+
+1 Round`,
+            tag: 'For Yards',
+            trackWeight: false,
+          },
         ],
       },
     ],
   },
-  // ── Mar 19 (Thu) ────────────────────────────────────────
+  // ── Mar 23 (Mon) ──────────────────────────────────────── (Verified: IMG_3082-3086)
   {
-    title: 'Squat Focus + Conditioning',
+    title: 'Squat 30 Reps + Partner CC',
+    coachInstructions:
+      'C Block: Athletes ONLY PERFORM ONE either HBBS or KB Goblet Squat. Athletes will need to complete 30 reps in total, they can break it up however they choose. Tell athletes they should be doing no more than 15 reps, and no less than 6 reps per set. Have athletes rest 60s between sets. Warm Ups- HBBS 1x10. Cap athletes at 15min for this block. D&E Block: Split the class into 2 groups, one group will start on "Acc Station 1" the other will start on "Acc Station 2", they will have 5min to complete MAX Rounds at each station then have 60s to rotate stations. Warm Ups- GHR Curl 1x8, Ring Row 1x8. F Block: Sled Weights: 90/45/25/0lbs. Mods: C Block: For groups of 3, add 2x5 Squat Rockbacks as an active rest station. D&E Block: Athletes can replace SA Ring Rows with standard ring rows for 12 reps. Set Timer: A-5:00, P-1:00, C-2, F-N/A. F Block: On The Minute for 3 Rounds. Athletes will switch back and forth between both in their station movements for 3 Rounds (from :30-:10). For Teams of 3 or Classes Larger than 16- Split teams into A and B Group, A group Works from 1:00 to :40, B Group will then work from :30-:10. Set Timer: A-1:00, P-0:00, C-6, F-1:30.',
     sections: [
       {
         exercises: [
-          { letter: 'A', name: 'HR Elevator- 3min', scheme: 'For Completion', trackWeight: false },
-          { letter: 'B', name: 'Warm Up - Squat/Hex Bar', scheme: 'For Completion', trackWeight: false },
+          {
+            letter: 'A',
+            name: 'HR Elevator- 3min',
+            scheme: 'For Completion',
+            detail: `1:00 Speed Ladders, 1:00 Walking Mobility
+or
+1:00 Assault Bike, 1:00 Walking Mobility`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+          {
+            letter: 'B',
+            name: 'Warm Up - Squat/Hex Bar',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat, KB for goblet squats
+
+20s TA Activation
+5ea Contralateral Deadbugs
+5 4-way Deadbugs
+5ea Worlds Greatest Stretch
+10 Glute Bridges
+5ea Hip Airplanes
+5ea Staggered Stance Goodmornings
+10 Goblet Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
         ],
       },
       {
         header: 'CORE LIFT SQUAT — 15MIN',
         exercises: [
-          { letter: 'C1', name: 'High Bar Back Squat', scheme: '4 x 6', trackWeight: true },
-          { letter: 'C2', name: 'Goblet Squat', scheme: '4 x 10', trackWeight: true },
+          { letter: 'C1', name: 'High Bar Back Squat', scheme: '1 x 30', trackWeight: true },
+          { letter: 'C2', name: 'Goblet Squat', scheme: '1 x 30', trackWeight: true },
         ],
       },
       {
-        header: 'ACC — 10MIN',
+        header: 'ACC STATION 1 — 5MIN',
         exercises: [
-          { letter: 'D1', name: 'SL Elevated Bridge', scheme: '2 x 10', trackWeight: true },
-          { letter: 'D2', name: 'DB Scap Retractions', scheme: '2 x 12', trackWeight: false },
-          { letter: 'D3', name: 'Mini Band Quadruped Hip Extension', scheme: '2 x 12', trackWeight: false },
+          { letter: 'D1', name: 'SA Ring Row', scheme: '1 x 10', trackWeight: true },
+          { letter: 'D2', name: 'Plank W/ Pull Through', scheme: '1 x 8', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ACC STATION 2 — 5MIN',
+        exercises: [
+          { letter: 'E1', name: 'SL GHR Curls', scheme: '1 x 8', trackWeight: false },
+          { letter: 'E2', name: 'SL Hip Thrust', scheme: '1 x 10', trackWeight: true },
         ],
       },
       {
         exercises: [
-          { letter: 'E', name: 'CC - 12min', scheme: 'For Rounds', detail: `Jab Sprints
-Duck Unders
-Battle Rope Mash Up
-Rest
+          {
+            letter: 'F',
+            name: 'Partner CC- 15min',
+            scheme: 'For Completion',
+            detail: `Teams of 2: On The Minute
 
-30s W, 30s R, 4 Rounds, 1:00 Rotate`, tag: 'For Rounds', trackWeight: false },
+Station 1:
+8ea SA DB Row
+rotate
+20yd Explosive Sled Chest Press
+3 Rounds
+
+2:00 Rotate
+
+Station 2:
+12 Floor Pullovers
+rotate
+15/12/10/8 or 6cal Bike Sprint (~15s)
+3 Rounds
+
+Set Timer: A-1:00, P-0:00, C-6, F-1:30`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
         ],
       },
       {
-        header: 'STRENGTH/POWER',
+        header: 'RECOVERY',
         exercises: [
-          { letter: 'F1', name: 'Scap Wall Slides', scheme: '1 x 15', trackWeight: false },
-          { letter: 'F2', name: 'Posterior Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
-        ],
-      },
-    ],
-  },
-  // ── Mar 20 (Fri) ────────────────────────────────────────
-  {
-    title: 'Conditioning Focus',
-    sections: [
-      {
-        exercises: [
-          { letter: 'A', name: 'HR Elevator- 3min', scheme: 'For Completion', trackWeight: false },
-          { letter: 'B', name: 'Warm Up - Pull', scheme: 'For Completion', trackWeight: false },
-        ],
-      },
-      {
-        header: 'CORE LIFT ROW — 12 MIN',
-        exercises: [
-          { letter: 'C1', name: 'DB Alternating Incline Row', scheme: '3 x 10', trackWeight: true },
-          { letter: 'C2', name: 'HK Pallof Press', scheme: '3 x 12', trackWeight: false },
-        ],
-      },
-      {
-        header: 'ACC STATION 1 — 7 MIN',
-        exercises: [
-          { letter: 'D1', name: 'Push Up', scheme: '4 x 8', trackWeight: false },
-          { letter: 'D2', name: 'Incline Bench Reverse Flyes', scheme: '4 x 10', trackWeight: true },
-          { letter: 'D3', name: 'Core Scissors', scheme: '4 x 10', trackWeight: false },
-        ],
-      },
-      {
-        header: 'ACC STATION 2 — 7 MIN',
-        exercises: [
-          { letter: 'E1', name: 'Ring Face Pulls', scheme: '1 x 8', trackWeight: false },
-          { letter: 'E2', name: 'Hammer Curl', scheme: '1 x 6', trackWeight: true },
-          { letter: 'E3', name: 'Hollow Rolls', scheme: '1 x 10', trackWeight: false },
+          { letter: 'G1', name: 'LAX Ball VMO', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'G2', name: 'Foam Roll Hamstrings', scheme: '1 x 2:00', trackWeight: false },
         ],
       },
     ],
   },
-  // ── Mar 21 (Sat) ────────────────────────────────────────
+  // ── Mar 24 (Tue) ──────────────────────────────────────── (Verified: IMG_3087-3090)
   {
-    title: 'Upper Body Press',
+    title: 'Cluster DB Bench + Acc Upper',
+    coachInstructions:
+      'C Block: Athletes with pre-existing shoulder issues may substitute with a floor press variation or Hex Press/Push ups. Athletes will spot one another, then perform the band work and core together. Progress with 4s eccentric. 60s rest between sets. Warm Ups- DB Bench Press 1x10. D Block: Have athletes really challenge the weight here today. Warm ups- DB Incline Row 1x8. Mods: E Block: 3 RFT 8min Cap.',
     sections: [
       {
         exercises: [
-          { letter: 'A', name: 'Warm Up - Press', scheme: 'For Completion', trackWeight: false },
-          { letter: 'B', name: 'Strength Prep Push- 4min', scheme: 'For Completion', trackWeight: false },
+          {
+            letter: 'A',
+            name: 'Warm Up - Press',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Mini Band
+
+30s Pillar
+5ea Plank Shoulder Taps
+20s ea Side Pillar
+10 bridges
+5ea SL Bridges
+10 Goodmornings`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+          {
+            letter: 'B',
+            name: 'Strength Prep Push- 4min',
+            scheme: 'For Completion',
+            detail: `5 Miniband Chest Press
+5 Mini Band Front Lifts
+8 Ring Rows
+8 Push Ups
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
         ],
       },
       {
         header: 'CORE LIFT PRESS — 15MIN',
         exercises: [
-          { letter: 'C1', name: 'Bench Press', scheme: '3 x 10', trackWeight: true },
-          { letter: 'C2', name: 'Mini Band Chest Press', scheme: '3 x 12', trackWeight: false },
-          { letter: 'C3', name: 'Flutter Kicks', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C1', name: 'Cluster DB Bench Press', scheme: '3 x 3', trackWeight: true },
+          { letter: 'C2', name: 'Mini Band External Rotation', scheme: '3 x 12', trackWeight: false },
+          { letter: 'C3', name: 'Hollow Rolls', scheme: '3 x 10', trackWeight: false },
         ],
       },
       {
-        header: 'ACC UPPER — 8MIN',
+        header: 'ACC UPPER — 12MIN',
         exercises: [
-          { letter: 'D1', name: 'SA DB Row', scheme: '1 x 8', trackWeight: true },
-          { letter: 'D2', name: 'Step Up', scheme: '1 x 8', trackWeight: true },
+          { letter: 'D1', name: 'DB Incline Row', scheme: '3 x 10', trackWeight: true },
+          { letter: 'D2', name: "Ring T's", scheme: '3 x 10', trackWeight: false },
+          { letter: 'D3', name: 'DB Floor Fly', scheme: '3 x 10', trackWeight: true },
         ],
       },
       {
         exercises: [
-          { letter: 'E', name: 'Arm, Calf, Core- 6min', scheme: 'For Time', tag: 'For Time', trackWeight: false },
+          {
+            letter: 'E',
+            name: 'Acc Lower- 8min',
+            scheme: 'For Time',
+            detail: `15 Frog Pumps
+12 Quadruped Mini Band Hip Extensions
+12 Banded Ankle Dorsiflexions
+
+3 RFT, 8min cap`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: 'Foam Roll Lats', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'F2', name: 'Quadricep Myofacial Release', scheme: '1 x 2:00', trackWeight: false },
         ],
       },
     ],
   },
-  // ── Mar 23 (Mon) ────────────────────────────────────────
+  // ── Mar 25 (Wed) ──────────────────────────────────────── (Verified: IMG_3091-3093)
   {
-    title: 'Pull + Accessory',
+    title: 'Partner Bike/Row Max Cals + Core Cramper',
+    coachInstructions:
+      'C&D Block: Have Athletes partner in teams of 2, one athlete will Bike/Row while the other Rests. The partners are going switch (Work-Rest) every 60 seconds for 10min, striving for MAX calories on the Assault Bike in 10min and MAX meters on the Rower in 10min. 2 minute Rotation between Bike and Rower. Athletes will do both Assault Bike and Rower. -Post Calories and Meters to Leaderboard. Mods: C&D Block: Teams of 3 will run the same. Set Timer: A-10:00, P-2:00, C-2, F-N/A. -Have athletes write bike cals and Row Meters in chalk in NW Corner of the gym.',
     sections: [
       {
         exercises: [
-          { letter: 'A', name: 'HR Elevator- 3min', scheme: 'For Completion', trackWeight: false },
-          { letter: 'B', name: 'Condo Movement Prep- 7min', scheme: 'For Completion', trackWeight: false },
+          {
+            letter: 'A',
+            name: 'HR Elevator- 3min',
+            scheme: 'For Completion',
+            detail: `1:00 Speed Ladders
+then
+1:00 Walking Mobility
+then
+1:00 Quick Feet Progression`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+          {
+            letter: 'B',
+            name: 'Condo Movement Prep- 7min',
+            scheme: 'For Completion',
+            detail: `5ea Cont. Deadbugs
+5 4-Way Deadbugs
+5ea Worlds Greatest Stretch
+10 Bridges
+5ea SL Bridges
+5 OH Rockbacks`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CONDITIONING',
+        exercises: [
+          { letter: 'C', name: 'Assault Bike', scheme: '1 x 10:00', tag: 'For Calories', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D', name: 'Rower', scheme: '1 x 10:00', tag: 'For Meters', trackWeight: false },
         ],
       },
       {
         exercises: [
-          { letter: 'C', name: 'Fortitude Shuttle- 20min', scheme: 'For Meters', tag: 'For Meters', trackWeight: false },
+          {
+            letter: 'E',
+            name: 'Core Cramper',
+            scheme: 'For Completion',
+            detail: `12 Leg Lifts or V-Ups as progression
+16 Total Roller Figures 8s
+12 Reverse Crunches or 12 Hanging Knees to Chest
+
+3 Rounds
+8min cap`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
         ],
       },
       {
         exercises: [
-          { letter: 'D', name: 'Core Galore- 9min', scheme: 'For Completion', trackWeight: false },
+          {
+            letter: 'F',
+            name: 'Restore #4',
+            scheme: 'For Completion',
+            detail: `-Rocking Childs Pose w/ 3sec flow progression x3
+-Standing Bottom-to-Top Spinal flow x3
+-Banded or Ring I, T, Y; 5sec pulses x5 each
+-30sec box supported Deadhang
+-LAX Ball forearms and Tricep
+-Foam Roll/LAX Ball Traps and Upper Back`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
         ],
       },
     ],
   },
-  // ── Mar 24 (Tue) ────────────────────────────────────────
+  // ── Mar 26 (Thu) ──────────────────────────────────────── (Verified: IMG_3094-3096)
   {
-    title: 'Deadlift + Strength',
+    title: 'Bulgarian Split Squat + Bulletproof Shoulders',
+    coachInstructions:
+      'C Block: 90s Rest between sets. Warm Ups- Bulgarian SS 1x8ea. D & E Block: Split the class into 2 groups, one group will start on "Acc Station 1" the other will start on "Acc Station 2", they will have 7min to complete MAX Rounds at each station then have 90s to rotate stations. Warm Ups- SL Bridge 1x5ea, Hex Press 1x6. Mods: C Block: Athlete with preexisting knee issues should limit ROM and can perform Step ups, Split Squats or use ring support. D & E Block: Set Timer: A-7:00, P-1:30, C-2, F-N/A. F Block: Keep weight light and focus on stability 8min.',
     sections: [
       {
         exercises: [
-          { letter: 'A', name: 'HR Elevator- 3min', scheme: 'For Completion', trackWeight: false },
-          { letter: 'B', name: 'Warm Up - Squat/Hex Bar', scheme: 'For Completion', trackWeight: false },
+          {
+            letter: 'A',
+            name: 'Warm Up - Lunge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, KB for Goblet Lunge
+
+20s TA Activation
+5ea HK Hip Flexor Stretch
+5ea CL Deadbugs
+5 4-Way Deadbugs
+5ea SL Glute Bridge
+3ea Birddogs w/ Ankle Circles
+5ea Lateral Lunge`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+          {
+            letter: 'B',
+            name: 'Strength Prep Lunge- 4min',
+            scheme: 'For Completion',
+            detail: `5ea Goblet Reverse Lunges
+5ea BW SL RDL
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
         ],
       },
       {
-        header: 'CORE LIFT SQUAT — 15MIN',
+        header: 'CORE LIFT LUNGE — 12MIN',
         exercises: [
-          { letter: 'C1', name: 'Hex Bar Deadlift', scheme: '1 x 30', trackWeight: true },
-          { letter: 'C2', name: 'KB Deadlift', scheme: '1 x 30', trackWeight: true },
-          { letter: 'C3', name: 'Side Pillar', scheme: '3 x 20 s', trackWeight: false },
+          { letter: 'C', name: 'Bulgarian Split Squat', scheme: '4 x 5', trackWeight: true },
         ],
       },
       {
-        header: 'ACC HINGE/PULL/CORE— 10MIN',
+        header: 'ACC STATION 1 — 7MIN',
         exercises: [
-          { letter: 'D1', name: 'SL Hip Thrust', scheme: '3 x 8', trackWeight: true },
-          { letter: 'D2', name: 'Band Pull Aparts', scheme: '3 x 12', trackWeight: false },
-          { letter: 'D3', name: 'Mini Band Quadruped Hip Extension', scheme: '3 x 10', trackWeight: false },
+          { letter: 'D1', name: 'SL Squat To Box', scheme: '1 x 8', trackWeight: true },
+          { letter: 'D2', name: 'SL Bridge', scheme: '1 x 8', trackWeight: false },
         ],
       },
       {
-        header: 'UPPER CC— 12MIN',
+        header: 'ACC STATION 2 — 7MIN',
         exercises: [
-          { letter: 'E1', name: 'DB Hex Press', scheme: '3 x 12', trackWeight: true },
-          { letter: 'E2', name: 'Seated Banded Low Row', scheme: '3 x 15', trackWeight: false },
-          { letter: 'E3', name: 'Rower', scheme: '3 sets', trackWeight: false },
-          { letter: 'E4', name: 'Suitcase Carry', scheme: '3 x 20 yds', trackWeight: true },
+          { letter: 'E1', name: 'DB Hex Press', scheme: '1 x 10', trackWeight: true },
+          { letter: 'E2', name: 'Side Pillar W/ Leg Raises', scheme: '1 x 6', trackWeight: false },
+        ],
+      },
+      {
+        header: 'SHOULDERS — 8MIN',
+        exercises: [
+          { letter: 'F', name: 'Bulletproof Shoulders', scheme: '1 x 12', trackWeight: false },
         ],
       },
     ],
   },
-  // ── Mar 25 (Wed) ────────────────────────────────────────
+  // ── Mar 27 (Fri) ──────────────────────────────────────── (Verified: IMG_3097-3100)
   {
-    title: 'Saturday Swoll or Aerobic',
+    title: 'Ring Chin Ups + CC',
+    coachInstructions:
+      'A&B Block: Athletes will choose from the 2 options for HR Elevator, everyone will perform movement prep together. C Block: Athletes will ONLY PERFORM ONE, either NG Ring Chin Ups or Straight Arm Pulldowns, both will perform acc movement. Warm Ups- Chin Ups 1x3. D Block: Warm Ups- Push Ups 1x8. E Block: Keep them moving Quickly. For classes larger than 16 have extra athletes on Heavy Bags perform Sled Sprints. Mods: E Block: For classes larger than 16, have extra athletes on Heavy Bags alternate to a Mountain Climber station. Athletes will work for 20s, have 40s rotate, and go through the entire rotation 3 times.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'HR Elevator- 3min',
+            scheme: 'For Completion',
+            detail: `1:00 Assault Bike, 1:00 Speed Ladders
+or
+1:00 Jump Rope, 1:00 Speed Ladders`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+          {
+            letter: 'B',
+            name: 'Warm Up - Pull',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, Light DBs for Zotts curls, Full Size Band for HK SA Lat Pull
+
+5ea Kneeling Lat Stretch
+5ea Plank Shoulder Taps
+10 Reverse Crunches
+5 Bridges
+5 Good Mornings
+5 Squats
+10 Miniband Front Raise
+10 Miniband OH Press
+8ea HK SA Band Lat Pull
+8 Zotts Curls`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT ROW — 12MIN',
+        exercises: [
+          { letter: 'C1', name: 'Neutral Grip Ring Chin Ups', scheme: '3 x MAX', trackWeight: false },
+          { letter: 'C2', name: 'Straight Arm Pulldown', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C3', name: 'Suitcase Crunch', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ACC UPPER — 12MIN',
+        exercises: [
+          { letter: 'D1', name: 'SA Band Pull Aparts', scheme: '4 x 12', trackWeight: false },
+          { letter: 'D2', name: 'Push Up', scheme: '4 x 8', trackWeight: false },
+          { letter: 'D3', name: 'ISO Bench Supermans', scheme: '4 x 20 s', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'CC- 12min',
+            scheme: 'For Completion',
+            detail: `Rower
+Cross Body Punches
+Duck Unders
+MB Scoop Toss
+
+20s W, 40s Rotate, 3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: 'Scap Wall Slides', scheme: '1 x 15', trackWeight: false },
+          { letter: 'F2', name: '3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Mar 28 (Sat) ──────────────────────────────────────── (Verified: IMG_3101-3102)
+  {
+    title: 'Swoll Saturday or Aerobic',
+    coachInstructions:
+      'Athletes will choose either Swoll Saturday or Aerobic Capacity. C Block: DOUBLE MAX! Pick a heavy weight you think you can do 12 reps with. If you do more than 15 reps, go heavier for set 2. If you do less than 10 reps, go lighter for set 2.',
     sections: [
       {
         header: 'STRENGTH/POWER',
@@ -4025,41 +4639,63 @@ Rest
       {
         header: 'STRENGTH/POWER',
         exercises: [
-          { letter: 'B1', name: 'Push Up', scheme: '3 x 8', trackWeight: false },
-          { letter: 'B2', name: 'Side Pillar W/ SA Band Row', scheme: '3 x 10', trackWeight: false },
+          { letter: 'B1', name: 'Push Up', scheme: '3 x MAX', trackWeight: false },
+          { letter: 'B2', name: 'Side Pillar W/ SA Band Row', scheme: '3 x 8', trackWeight: false },
+          { letter: 'B3', name: 'Ring Face Pulls', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'DOUBLE MAX ARM FARM',
+        exercises: [
+          { letter: 'C1', name: 'Hammer Tricep Kickbacks', scheme: '2 x MAX @ MAX lb', trackWeight: true },
+          { letter: 'C2', name: 'Hammer Curls', scheme: '2 x MAX @ MAX lb', trackWeight: true },
         ],
       },
       {
         exercises: [
-          { letter: 'C', name: 'Shoulder, Glutes Or Arms', scheme: 'For Completion', tag: 'For Completion', trackWeight: false },
-        ],
-      },
-      {
-        exercises: [
-          { letter: 'D', name: 'Aerobic Capacity', scheme: 'For Yards', tag: 'For Yards', trackWeight: false },
+          {
+            letter: 'D',
+            name: 'Aerobic Capacity',
+            scheme: 'For Completion',
+            detail: `5:00 Assault Bike
+2:00 Rotate
+5:00 Rower
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
         ],
       },
     ],
   },
-  // ── Mar 26 (Thu) ────────────────────────────────────────
+  // ── Mar 30 (Mon) ──────────────────────────────────────── (Verified: IMG_3103-3105)
   {
-    title: 'Conditioning + Core',
+    title: 'Hinge + Core Forger',
+    coachInstructions:
+      'B Block: On Suitcase KB DL ensure athletes use a weight they can maintain for all 16 total reps. Warm Up: SL RDL 1x8ea, KB Suitcase DL 1x6ea. C Block: Keep athletes moving through this block as the Hip Thrust tend to take some time for weight adjustments. Warm Ups: Hip Thrust 1x10, Step Up 1x8ea. D Block: Athletes will have 8 min to complete 3 Rounds of the core finisher. Mods: B Block: For athletes that struggle to maintain neutral spine on Suitcase DL, have them elevate their weight on a box or plate. D Block: 8min cap.',
     sections: [
       {
         exercises: [
-          { letter: 'A', name: 'HR Elevator- 3min', scheme: 'For Completion', trackWeight: false },
-          { letter: 'B', name: 'Warm Up - Hinge', scheme: 'For Completion', detail: `Equipment Needed: Large Band- banded rows,
+          {
+            letter: 'A',
+            name: 'Warm Up - Hinge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Large Band- banded rows
 
 Walking Mobility
 30s Pillar
-20s ea ISO Birdogs
+20s ea ISO Birddogs
 30s TA Activation
 5ea Worlds Greatest Stretch
 10 Glute Bridges
-5 Staggered Stance Good Mornings
+5 360 Breath Good Mornings
 10 ea Banded Kelso Shrugs
 10 ea Banded Rows
-5ea Walking SL RDLs`, tag: 'For Completion', trackWeight: false },
+5ea Walking SL RDLs`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
         ],
       },
       {
@@ -4067,22 +4703,35 @@ Walking Mobility
         exercises: [
           { letter: 'B1', name: 'SL RDL', scheme: '3 x 6', trackWeight: true },
           { letter: 'B2', name: 'KB Suitcase Deadlift', scheme: '3 x 8', trackWeight: true },
-          { letter: 'C1', name: 'BB Hip Thrust', scheme: '3 x 15', trackWeight: true },
-        ],
-      },
-      {
-        exercises: [
-          { letter: 'D', name: 'Core Forger', scheme: 'For Completion', detail: `Bea Standing to Kneeling ISO Pallof press
-Bea Pillar w/ Reach
-Bea Pillar w/ Internal Rotation x 10ea
-Tempo Squats
-8 Dragonflies
-
-3 RFT (8min cap)`, tag: 'For Completion', trackWeight: false },
         ],
       },
       {
         header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'BB Hip Thrust', scheme: '3 x 15', trackWeight: true },
+          { letter: 'C2', name: 'Step Up', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C3', name: 'Deficit SL Calf Raise', scheme: '3 x 12', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Core Forger',
+            scheme: 'For Time',
+            detail: `5ea Standing to Kneeling ISO Pallof press
+6ea Pillar w/ Reach
+8ea MB Scoop Rotation
+8 Dragonflies
+
+3 RFT (8min cap)`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
         exercises: [
           { letter: 'E1', name: 'LAX Ball Glutes', scheme: '1 x 2:00', trackWeight: false },
           { letter: 'E2', name: 'HK 3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
@@ -4090,165 +4739,72 @@ Tempo Squats
       },
     ],
   },
-  // ── Mar 27 (Fri) ────────────────────────────────────────
+  // ── Mar 31 (Tue) ──────────────────────────────────────── (Verified: IMG_3106-3109)
   {
-    title: 'Upper Strength Focus',
+    title: 'Cluster Incline DB Bench + Shoulder-Smith',
+    coachInstructions:
+      'B Block: Athletes get to choose their approach today, they will have 15min to get as many sets of Cluster Press and Band Pull-Aparts as they would like depending on their goals. STRENGTH: 2-4 heavier sets. CAPACITY/Endurance: 3-5 lighter sets. Warm ups: Cluster Press 1x3. C Block: Ensure athletes are keeping a strong hinge posture on SA Landmine Rows. Warm ups: Landmine Row 1x8ea, HK SA Lat Pull 1x10ea. D Block: Have athletes keep weights light and focus on shoulder stability. Mods: B Block: Athletes with shoulder issues may perform DB Hex Press or Push Ups 3x10.',
     sections: [
       {
         exercises: [
-          { letter: 'A', name: 'Warm Up - Press', scheme: 'For Completion', trackWeight: false },
-          { letter: 'B', name: 'Strength Prep Push- 4min', scheme: 'For Completion', trackWeight: false },
-        ],
-      },
-      {
-        header: 'CORE LIFT PRESS — 15MIN',
-        exercises: [
-          { letter: 'C1', name: 'Slight Incline DB Bench Press', scheme: '3 x 12', trackWeight: true },
-          { letter: 'C2', name: 'Mini Band External Rotation', scheme: '3 x 15', trackWeight: false },
-          { letter: 'C3', name: 'HK SA Band Row', scheme: '3 x 8', trackWeight: false },
-        ],
-      },
-      {
-        exercises: [
-          { letter: 'D', name: 'Arms + Core', scheme: 'For Completion', detail: `Zotts Curls
-Battle Rope Waves
-Suitcase Carry Marches LT
-Suitcase Carry Marches RT
+          {
+            letter: 'A',
+            name: 'Warm Up - Press',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat, Mini Band, Light Dumbbell for HK OH Press
 
-20s W, 15s Rotate, 3–4 Rounds`, tag: 'For Completion', trackWeight: false },
+30s Pillar
+5ea Plank Shoulder Taps
+20s ea Side Pillar
+10YD Inchworms
+10 Mini Band OH Press
+10 Mini Band Chest Press
+7 HK SA DB OH Press
+7 DB Scap Retractions
+5 Eccentric Pushups
+5 Good Mornings
+5ea Hip Airplanes`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: '15MIN STRENGTH OR CAPACITY ATHLETE CHOICE',
+        exercises: [
+          { letter: 'B1', name: 'Cluster Incline DB Bench Press', scheme: '1 x 3', trackWeight: true },
+          { letter: 'B2', name: 'SA Band Pull Aparts', scheme: '1 x 10', trackWeight: false },
         ],
       },
       {
         header: 'STRENGTH/POWER',
         exercises: [
-          { letter: 'E', name: 'Power Athlete Cool Down', scheme: '1 x 5:00', trackWeight: false },
-        ],
-      },
-    ],
-  },
-  // ── Mar 28 (Sat) ────────────────────────────────────────
-  {
-    title: 'Pull Focus',
-    sections: [
-      {
-        exercises: [
-          { letter: 'A', name: 'HR Elevator- 3min', scheme: 'For Completion', trackWeight: false },
-          { letter: 'B', name: 'Warm Up - Pull', scheme: 'For Completion', detail: `Equipment needed: Mat, Miniband, light DBs for Zotts curls, Full Size Band for HK SA Lat Pull`, tag: 'For Completion', trackWeight: false },
-        ],
-      },
-      {
-        header: 'CORE LIFT ROW — 12 MIN',
-        exercises: [
-          { letter: 'C1', name: 'DB Alternating Incline Row', scheme: '3 x 10', trackWeight: true },
-          { letter: 'C2', name: 'HK Pallof Press', scheme: '3 x 12', trackWeight: false },
-        ],
-      },
-      {
-        header: 'ACC UPPER — 8MIN',
-        exercises: [
-          { letter: 'D1', name: 'Push Up', scheme: '4 x 8', trackWeight: false },
-          { letter: 'D2', name: 'Incline Bench Reverse Flyes', scheme: '4 x 10', trackWeight: true },
-          { letter: 'D3', name: 'Core Scissors', scheme: '4 x 10', trackWeight: false },
-        ],
-      },
-      {
-        header: 'ACC STATION 2 — 7 MIN',
-        exercises: [
-          { letter: 'E1', name: 'Ring Face Pulls', scheme: '1 x 8', trackWeight: false },
-          { letter: 'E2', name: 'DB Hammer Curls', scheme: '1 x 6', trackWeight: true },
-          { letter: 'E3', name: 'Hollow Rolls', scheme: '1 x 10', trackWeight: false },
+          { letter: 'C1', name: 'SA Landmine Row', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C2', name: 'HK SA Band Lat Pull', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C3', name: 'Hollow Rock', scheme: '3 x 10', trackWeight: false },
         ],
       },
       {
         exercises: [
-          { letter: 'F', name: 'Lats + Back Finisher- 6min', scheme: 'For Time', detail: `10ed Single-Arm Seal Rows
-15 Y-Fly
-10 Reverse Pec Dec
-10 Seal Row
+          {
+            letter: 'D',
+            name: 'Shoulder-Smith',
+            scheme: 'Max Rounds 8 min',
+            detail: `12 Band Pull Aparts
+20yds ea Bottoms Up KB Carry
+6 Eccentric MA Lateral Raises
 
-2 RFT
-6min cap`, tag: 'For Time', trackWeight: false },
-        ],
-      },
-    ],
-  },
-  // ── Mar 30 (Mon) ────────────────────────────────────────
-  {
-    title: 'Squat + Conditioning',
-    sections: [
-      {
-        exercises: [
-          { letter: 'A', name: 'HR Elevator- 3min', scheme: 'For Completion', trackWeight: false },
-          { letter: 'B', name: 'Warm Up - Squat/Hex Bar', scheme: 'For Completion', trackWeight: false },
+Max Rounds in 8min`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
         ],
       },
       {
-        header: 'CORE LIFT SQUAT — 15MIN',
+        header: 'RECOVERY',
         exercises: [
-          { letter: 'C1', name: 'High Bar Back Squat', scheme: '4 x 6', trackWeight: true },
-          { letter: 'C2', name: 'Goblet Squat', scheme: '4 x 10', trackWeight: true },
-        ],
-      },
-      {
-        header: 'ACC — 10MIN',
-        exercises: [
-          { letter: 'D1', name: 'SL Elevated Bridge', scheme: '2 x 10', trackWeight: true },
-          { letter: 'D2', name: 'DB Scap Retractions', scheme: '2 x 12', trackWeight: false },
-          { letter: 'D3', name: 'Mini Band Quadruped Hip Extension', scheme: '2 x 12', trackWeight: false },
-        ],
-      },
-      {
-        exercises: [
-          { letter: 'E', name: 'CC - 12min', scheme: 'For Completion', detail: `Jab Sprints
-Duck Unders
-Battle Rope Mash Up
-Rest
-
-30s W, 30s R, 4 Rounds, 1:00 Rotate`, tag: 'For Completion', trackWeight: false },
-        ],
-      },
-    ],
-  },
-  // ── Mar 31 (Tue) ────────────────────────────────────────
-  {
-    title: 'Push Strength',
-    sections: [
-      {
-        exercises: [
-          { letter: 'A', name: 'Warm Up - Press', scheme: 'For Completion', trackWeight: false },
-          { letter: 'B', name: 'Strength Prep Push- 4min', scheme: 'For Completion', trackWeight: false },
-        ],
-      },
-      {
-        header: 'CORE LIFT PRESS — 15MIN',
-        exercises: [
-          { letter: 'C1', name: 'Bench Press', scheme: '3 x 10', trackWeight: true },
-          { letter: 'C2', name: 'Mini Band Chest Press', scheme: '3 x 12', trackWeight: false },
-          { letter: 'C3', name: 'Flutter Kicks', scheme: '3 x 10', trackWeight: false },
-        ],
-      },
-      {
-        header: 'ACC UPPER — 8MIN',
-        exercises: [
-          { letter: 'D1', name: 'SA DB Row', scheme: '1 x 8', trackWeight: true },
-          { letter: 'D2', name: 'Step Up', scheme: '1 x 8', trackWeight: true },
-        ],
-      },
-      {
-        exercises: [
-          { letter: 'E', name: 'CC- 12min', scheme: 'For Completion', detail: `Rower
-Cross Body Punches
-Duck Unders
-MB Scoop Toss
-
-20s W, 40s Rotate, 3 Rounds`, tag: 'For Completion', trackWeight: false },
-        ],
-      },
-      {
-        header: 'STRENGTH/POWER',
-        exercises: [
-          { letter: 'F1', name: 'Scap Wall Slides', scheme: '1 x 15', trackWeight: false },
-          { letter: 'F2', name: '3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E1', name: 'Bar Lat Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Door Overhead Stretch', scheme: '1 x 2:00', trackWeight: false },
         ],
       },
     ],
