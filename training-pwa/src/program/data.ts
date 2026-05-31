@@ -47,7 +47,57 @@ export function withWarmup(day: ProgramDay): ProgramDay {
 // January's workouts, transcribed from the source screenshots (kenneyworkman).
 // Order = the order they appear; they fill January's Mon–Sat days.
 const JANUARY: ProgramDay[] = [
-  // ── Index 0 ──────────────────────────────────────────────
+  // ── Jan 1 (Thu) ──────────────────────────────────────────
+  // (Verified from IMG_2906 — only B/C/D blocks visible; A warmup cut off in source photo)
+  {
+    title: 'New Year, New You',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Conditioning Circuit',
+            scheme: 'For Completion',
+            detail: `Rower
+Band Lateral Walks
+Battle Rope Mash Up
+Sled Push/Pull
+
+60s Work, 45s Rotate, 3 Rounds (~21min)
+-Post Total meters Rowed to Leaderboard`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'New You, Now Move',
+            scheme: 'Max Rounds 8 min',
+            detail: `15 Goblet Squats
+12 Ring Rows
+10 Push Ups
+8ea Split Squats
+
+MAX Rounds in 8min
+-post Rounds completed to Leaderboard`,
+            tag: 'For Rounds',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'D', name: 'Power Athlete Cool Down 2', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Jan 2 (Fri) ──────────────────────────────────────────
+  // (Verified from IMG_2907-2908 — Upper Pull + Total Body)
   {
     title: 'Upper Pull + Total Body',
     sections: [
@@ -100,7 +150,7 @@ OR
     ],
   },
 
-  // ── Index 1 ──────────────────────────────────────────────
+  // ── Jan 3 (Sat) ────────────────────────────────────────
   {
     title: 'Strength / Power',
     coachInstructions: 'Athletes ONLY PERFORM ONE — Back Squat or Bench Press.',
@@ -135,7 +185,7 @@ MAX V-Ups
     ],
   },
 
-  // ── Index 2 ──────────────────────────────────────────────
+  // ── Jan 5 (Mon) ────────────────────────────────────────
   {
     title: 'Lower + Posterior',
     sections: [
@@ -181,7 +231,7 @@ Max Rounds in 8 min`,
     ],
   },
 
-  // ── Index 3 ──────────────────────────────────────────────
+  // ── Jan 6 (Tue) ────────────────────────────────────────
   {
     title: 'Full Body + Conditioning',
     sections: [
@@ -236,7 +286,7 @@ Classes larger than 12 split stations into A Group and B Group. A group works bu
     ],
   },
 
-  // ── Index 4 ──────────────────────────────────────────────
+  // ── Jan 7 (Wed) ────────────────────────────────────────
   {
     title: 'Conditioning + Arms',
     sections: [
@@ -312,7 +362,7 @@ Max Banded Hammer Tricep Kickback
     ],
   },
 
-  // ── Index 5 ──────────────────────────────────────────────
+  // ── Jan 8 (Thu) ────────────────────────────────────────
   {
     title: 'Squat + Posterior',
     sections: [
@@ -358,7 +408,7 @@ Rower
     ],
   },
 
-  // ── Index 6 ──────────────────────────────────────────────
+  // ── Jan 9 (Fri) ────────────────────────────────────────
   {
     title: 'Chest + Push',
     sections: [
@@ -427,7 +477,7 @@ Max Rounds in 15 min`,
     ],
   },
 
-  // ── Index 7 ──────────────────────────────────────────────
+  // ── Jan 10 (Sat) ────────────────────────────────────────
   {
     title: 'Upper + Arms',
     sections: [
@@ -487,7 +537,7 @@ Rower
     ],
   },
 
-  // ── Index 8 ──────────────────────────────────────────────
+  // ── Jan 12 (Mon) ────────────────────────────────────────
   {
     title: 'Lower + Core',
     sections: [
@@ -533,7 +583,7 @@ Max Rounds in 6 min`,
     ],
   },
 
-  // ── Index 9 ──────────────────────────────────────────────
+  // ── Jan 13 (Tue) ────────────────────────────────────────
   {
     title: 'Pull + Conditioning',
     sections: [
@@ -586,7 +636,7 @@ MAX Meters in 6 min
     ],
   },
 
-  // ── Index 10 ─────────────────────────────────────────────
+  // ── Jan 14 (Wed) ────────────────────────────────────────
   {
     title: 'Conditioning Grind',
     sections: [
@@ -663,7 +713,7 @@ Max Rounds in 16 min`,
     ],
   },
 
-  // ── Index 11 ─────────────────────────────────────────────
+  // ── Jan 15 (Thu) ────────────────────────────────────────
   {
     title: 'Squat Volume',
     sections: [
@@ -706,7 +756,7 @@ Max Rounds in 16 min`,
     ],
   },
 
-  // ── Index 12 ─────────────────────────────────────────────
+  // ── Jan 16 (Fri) ────────────────────────────────────────
   {
     title: 'Chest + Carries',
     sections: [
@@ -763,7 +813,7 @@ Every 2 minutes, 4 Rounds, 90s Rotate`,
     ],
   },
 
-  // ── Index 13 ─────────────────────────────────────────────
+  // ── Jan 17 (Sat) ────────────────────────────────────────
   {
     title: 'Deadlift + Arms',
     sections: [
@@ -823,7 +873,7 @@ Rower
     ],
   },
 
-  // ── Index 14 ─────────────────────────────────────────────
+  // ── Jan 19 (Mon) ────────────────────────────────────────
   {
     title: 'Posterior + Core',
     sections: [
@@ -868,7 +918,7 @@ Rower
     ],
   },
 
-  // ── Index 15 ─────────────────────────────────────────────
+  // ── Jan 20 (Tue) ────────────────────────────────────────
   {
     title: 'Pull + Hinge',
     sections: [
@@ -921,7 +971,7 @@ Jab Sprints
     ],
   },
 
-  // ── Index 16 ─────────────────────────────────────────────
+  // ── Jan 21 (Wed) ────────────────────────────────────────
   {
     title: 'Conditioning + Arms',
     sections: [
@@ -994,7 +1044,7 @@ Max Heel Touches each side`,
     ],
   },
 
-  // ── Index 17 ─────────────────────────────────────────────
+  // ── Jan 22 (Thu) ────────────────────────────────────────
   {
     title: 'Squat Wave',
     sections: [
@@ -1033,7 +1083,7 @@ Banded Hip Flexion x10ea`,
     ],
   },
 
-  // ── Index 18 ─────────────────────────────────────────────
+  // ── Jan 23 (Fri) ────────────────────────────────────────
   {
     title: 'Bench + Posterior',
     sections: [
@@ -1092,7 +1142,7 @@ Banded Hip Flexion x10ea`,
     ],
   },
 
-  // ── Index 19 ─────────────────────────────────────────────
+  // ── Jan 24 (Sat) ────────────────────────────────────────
   {
     title: 'Incline + Arm Farm',
     sections: [
@@ -1144,7 +1194,7 @@ Assault Bike
     ],
   },
 
-  // ── Index 20 ─────────────────────────────────────────────
+  // ── Jan 26 (Mon) ────────────────────────────────────────
   {
     title: 'Back + Shoulders',
     sections: [
@@ -1190,7 +1240,7 @@ MAX Rounds in 6–8 min`,
     ],
   },
 
-  // ── Index 21 ─────────────────────────────────────────────
+  // ── Jan 27 (Tue) ────────────────────────────────────────
   {
     title: 'Legs + Core',
     sections: [
@@ -1236,7 +1286,7 @@ Assault Bike
     ],
   },
 
-  // ── Index 22 ─────────────────────────────────────────────
+  // ── Jan 28 (Wed) ────────────────────────────────────────
   {
     title: 'Conditioning + Arms',
     sections: [
@@ -1311,7 +1361,7 @@ Max Heel Touches each side`,
     ],
   },
 
-  // ── Index 23 ─────────────────────────────────────────────
+  // ── Jan 29 (Thu) ────────────────────────────────────────
   {
     title: 'Incline + Stations',
     sections: [
