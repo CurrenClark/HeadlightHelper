@@ -2977,7 +2977,7 @@ Arms:
 
 // March's workouts (Mar 1 2026 is a Sunday — month starts Mar 2).
 const MARCH: ProgramDay[] = [
-  // ── Mar 2 ────────────────────────────────────────────────
+  // ── Mar 2 (Mon) ────────────────────────────────────────
   {
     title: 'Row + Partner CC',
     coachInstructions:
@@ -3063,7 +3063,7 @@ Max Rounds in 15 min`,
       },
     ],
   },
-  // ── Mar 3 ────────────────────────────────────────────────
+  // ── Mar 3 (Tue) ────────────────────────────────────────
   {
     title: 'Split Squat + Strength',
     coachInstructions:
@@ -3149,7 +3149,7 @@ Max Rounds in 15 min`,
       },
     ],
   },
-  // ── Mar 4 ────────────────────────────────────────────────
+  // ── Mar 4 (Wed) ────────────────────────────────────────
   {
     title: 'Battle Ropes + Conditioning',
     coachInstructions:
@@ -3247,7 +3247,7 @@ Medball Clocks x 5 ea`,
       },
     ],
   },
-  // ── Mar 5 ────────────────────────────────────────────────
+  // ── Mar 5 (Thu) ────────────────────────────────────────
   {
     title: 'Bench Press + Strength',
     coachInstructions:
@@ -3335,7 +3335,7 @@ Medball Clocks x 5 ea`,
       },
     ],
   },
-  // ── Mar 6 ────────────────────────────────────────────────
+  // ── Mar 6 (Fri) ────────────────────────────────────────
   {
     title: 'Deadlift + Strength',
     coachInstructions:
@@ -3405,7 +3405,7 @@ or
       },
     ],
   },
-  // ── Mar 7 ────────────────────────────────────────────────
+  // ── Mar 7 (Sat) ────────────────────────────────────────
   {
     title: 'Saturday Swoll or Aerobic',
     coachInstructions:
@@ -3470,7 +3470,7 @@ Arms
       },
     ],
   },
-  // ── Mar 8 ────────────────────────────────────────────────
+  // ── Mar 9 (Mon) ────────────────────────────────────────
   {
     title: 'Pull + Conditioning',
     coachInstructions:
@@ -3558,7 +3558,7 @@ or
       },
     ],
   },
-  // ── Mar 9 ────────────────────────────────────────────────
+  // ── Mar 10 (Tue) ────────────────────────────────────────
   {
     title: 'Split Squat Variation + Strength',
     coachInstructions:
@@ -3602,7 +3602,7 @@ or
       },
     ],
   },
-  // ── Mar 10 ────────────────────────────────────────────────
+  // ── Mar 11 (Wed) ────────────────────────────────────────
   {
     title: 'Assault Bike + Conditioning',
     coachInstructions:
@@ -3630,7 +3630,7 @@ or
       },
     ],
   },
-  // ── Mar 11 ────────────────────────────────────────────────
+  // ── Mar 12 (Thu) ────────────────────────────────────────
   {
     title: 'Bench Press + Strength',
     coachInstructions:
@@ -3671,7 +3671,7 @@ or
       },
     ],
   },
-  // ── Mar 12 ────────────────────────────────────────────────
+  // ── Mar 13 (Fri) ────────────────────────────────────────
   {
     title: 'Deadlift Focus + Accessory',
     sections: [
@@ -3703,7 +3703,7 @@ or
       },
     ],
   },
-  // ── Mar 13 ────────────────────────────────────────────────
+  // ── Mar 14 (Sat) ────────────────────────────────────────
   {
     title: 'Deadlift + Strength',
     sections: [
@@ -3735,7 +3735,7 @@ Cardio- 20/40/20yd Farmer Carry
       },
     ],
   },
-  // ── Mar 14 ────────────────────────────────────────────────
+  // ── Mar 16 (Mon) ────────────────────────────────────────
   {
     title: 'Upper Body + Conditioning',
     sections: [
@@ -3773,7 +3773,7 @@ Cardio- 20/40/20yd Farmer Carry
       },
     ],
   },
-  // ── Mar 15 ────────────────────────────────────────────────
+  // ── Mar 17 (Tue) ────────────────────────────────────────
   {
     title: 'Pull Focus + Strength',
     sections: [
@@ -3806,7 +3806,7 @@ Cardio- 20/40/20yd Farmer Carry
       },
     ],
   },
-  // ── Mar 16 ────────────────────────────────────────────────
+  // ── Mar 18 (Wed) ────────────────────────────────────────
   {
     title: 'Saturday Swoll or Aerobic',
     sections: [
@@ -3840,7 +3840,7 @@ Cardio- 20/40/20yd Farmer Carry
       },
     ],
   },
-  // ── Mar 17 ────────────────────────────────────────────────
+  // ── Mar 19 (Thu) ────────────────────────────────────────
   {
     title: 'Squat Focus + Conditioning',
     sections: [
@@ -3884,7 +3884,7 @@ Rest
       },
     ],
   },
-  // ── Mar 18 ────────────────────────────────────────────────
+  // ── Mar 20 (Fri) ────────────────────────────────────────
   {
     title: 'Conditioning Focus',
     sections: [
@@ -3919,7 +3919,7 @@ Rest
       },
     ],
   },
-  // ── Mar 19 ────────────────────────────────────────────────
+  // ── Mar 21 (Sat) ────────────────────────────────────────
   {
     title: 'Upper Body Press',
     sections: [
@@ -3951,7 +3951,7 @@ Rest
       },
     ],
   },
-  // ── Mar 20 ────────────────────────────────────────────────
+  // ── Mar 23 (Mon) ────────────────────────────────────────
   {
     title: 'Pull + Accessory',
     sections: [
@@ -3973,7 +3973,7 @@ Rest
       },
     ],
   },
-  // ── Mar 21 ────────────────────────────────────────────────
+  // ── Mar 24 (Tue) ────────────────────────────────────────
   {
     title: 'Deadlift + Strength',
     sections: [
@@ -4010,7 +4010,7 @@ Rest
       },
     ],
   },
-  // ── Mar 22 ────────────────────────────────────────────────
+  // ── Mar 25 (Wed) ────────────────────────────────────────
   {
     title: 'Saturday Swoll or Aerobic',
     sections: [
@@ -4041,7 +4041,7 @@ Rest
       },
     ],
   },
-  // ── Mar 23 ────────────────────────────────────────────────
+  // ── Mar 26 (Thu) ────────────────────────────────────────
   {
     title: 'Conditioning + Core',
     sections: [
@@ -4090,7 +4090,7 @@ Tempo Squats
       },
     ],
   },
-  // ── Mar 24 ────────────────────────────────────────────────
+  // ── Mar 27 (Fri) ────────────────────────────────────────
   {
     title: 'Upper Strength Focus',
     sections: [
@@ -4126,7 +4126,7 @@ Suitcase Carry Marches RT
       },
     ],
   },
-  // ── Mar 25 ────────────────────────────────────────────────
+  // ── Mar 28 (Sat) ────────────────────────────────────────
   {
     title: 'Pull Focus',
     sections: [
@@ -4172,7 +4172,7 @@ Suitcase Carry Marches RT
       },
     ],
   },
-  // ── Mar 26 ────────────────────────────────────────────────
+  // ── Mar 30 (Mon) ────────────────────────────────────────
   {
     title: 'Squat + Conditioning',
     sections: [
@@ -4209,7 +4209,7 @@ Rest
       },
     ],
   },
-  // ── Mar 27 ────────────────────────────────────────────────
+  // ── Mar 31 (Tue) ────────────────────────────────────────
   {
     title: 'Push Strength',
     sections: [
@@ -4249,132 +4249,6 @@ MB Scoop Toss
         exercises: [
           { letter: 'F1', name: 'Scap Wall Slides', scheme: '1 x 15', trackWeight: false },
           { letter: 'F2', name: '3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
-        ],
-      },
-    ],
-  },
-  // ── Mar 28 ────────────────────────────────────────────────
-  {
-    title: 'Saturday Swoll or Aerobic',
-    sections: [
-      {
-        header: 'STRENGTH/POWER',
-        exercises: [
-          { letter: 'A1', name: 'Staggered Stance Hex Bar Deadlift', scheme: '3 x 10', trackWeight: true },
-          { letter: 'A2', name: 'SL Hip Thrust', scheme: '3 x 12', trackWeight: true },
-          { letter: 'A3', name: 'Evil Wheels', scheme: '3 x 10', trackWeight: false },
-        ],
-      },
-      {
-        header: 'STRENGTH/POWER',
-        exercises: [
-          { letter: 'B1', name: 'BB Hip Thrust', scheme: '3 x 15', trackWeight: true },
-          { letter: 'B2', name: 'Step Up', scheme: '3 x 8', trackWeight: true },
-          { letter: 'B3', name: 'Deficit SL Calf Raise', scheme: '3 x 12', trackWeight: true },
-        ],
-      },
-      {
-        exercises: [
-          { letter: 'C', name: 'Core Forger', scheme: 'For Completion', detail: `Bea Standing to Kneeling ISO Pallof press
-Bea Pillar w/ Reach
-Bea Pillar w/ Internal Rotation x 10ea
-Tempo Squats
-8 Dragonflies
-
-3 RFT (8min cap)`, tag: 'For Completion', trackWeight: false },
-        ],
-      },
-      {
-        exercises: [
-          { letter: 'D', name: 'Aerobic Capacity', scheme: 'For Yards', detail: `8:00 Sled Push
-2:00 Recovery
-8:00 Farmer Carry`, tag: 'For Yards', trackWeight: false },
-        ],
-      },
-    ],
-  },
-  // ── Mar 29 ────────────────────────────────────────────────
-  {
-    title: 'Pull + Conditioning',
-    sections: [
-      {
-        exercises: [
-          { letter: 'A', name: 'HR Elevator- 3min', scheme: 'For Completion', trackWeight: false },
-          { letter: 'B', name: 'Warm Up - Pull', scheme: 'For Completion', trackWeight: false },
-        ],
-      },
-      {
-        header: 'CORE LIFT ROW — 12 MIN',
-        exercises: [
-          { letter: 'C1', name: 'DB Alternating Incline Row', scheme: '3 x 10', trackWeight: true },
-          { letter: 'C2', name: 'HK Pallof Press', scheme: '3 x 12', trackWeight: false },
-        ],
-      },
-      {
-        header: 'ACC UPPER — 8MIN',
-        exercises: [
-          { letter: 'D1', name: 'Push Up', scheme: '4 x 8', trackWeight: false },
-          { letter: 'D2', name: 'Incline Bench Reverse Flyes', scheme: '4 x 10', trackWeight: true },
-          { letter: 'D3', name: 'Core Scissors', scheme: '4 x 10', trackWeight: false },
-        ],
-      },
-    ],
-  },
-  // ── Mar 30 ────────────────────────────────────────────────
-  {
-    title: 'Deadlift Focus',
-    sections: [
-      {
-        exercises: [
-          { letter: 'A', name: 'HR Elevator- 3min', scheme: 'For Completion', trackWeight: false },
-          { letter: 'B', name: 'Warm Up - Squat/Hex Bar', scheme: 'For Completion', trackWeight: false },
-        ],
-      },
-      {
-        header: 'CORE LIFT SQUAT — 15MIN',
-        exercises: [
-          { letter: 'C1', name: 'Hex Bar Deadlift', scheme: '4 x 6', trackWeight: true },
-          { letter: 'C2', name: 'KB Deadlift', scheme: '4 x 6', trackWeight: true },
-        ],
-      },
-      {
-        header: 'ACC — 10MIN',
-        exercises: [
-          { letter: 'D1', name: 'SL Hip Thrust', scheme: '2 x 10', trackWeight: true },
-          { letter: 'D2', name: 'Band Pull Aparts', scheme: '2 x 12', trackWeight: false },
-          { letter: 'D3', name: 'Mini Band Quadruped Hip Extension', scheme: '2 x 12', trackWeight: false },
-        ],
-      },
-    ],
-  },
-  // ── Mar 31 ────────────────────────────────────────────────
-  {
-    title: 'Final Week Upper',
-    sections: [
-      {
-        exercises: [
-          { letter: 'A', name: 'Warm Up - Press', scheme: 'For Completion', trackWeight: false },
-          { letter: 'B', name: 'Strength Prep Push- 4min', scheme: 'For Completion', trackWeight: false },
-        ],
-      },
-      {
-        header: 'CORE LIFT PRESS — 15MIN',
-        exercises: [
-          { letter: 'C1', name: 'Bench Press', scheme: '3 x 10', trackWeight: true },
-          { letter: 'C2', name: 'Mini Band Chest Press', scheme: '3 x 12', trackWeight: false },
-          { letter: 'C3', name: 'Flutter Kicks', scheme: '3 x 10', trackWeight: false },
-        ],
-      },
-      {
-        header: 'ACC UPPER — 8MIN',
-        exercises: [
-          { letter: 'D1', name: 'SA DB Row', scheme: '1 x 8', trackWeight: true },
-          { letter: 'D2', name: 'Step Up', scheme: '1 x 8', trackWeight: true },
-        ],
-      },
-      {
-        exercises: [
-          { letter: 'E', name: 'Arm, Calf, Core- 6min', scheme: 'For Time', tag: 'For Time', trackWeight: false },
         ],
       },
     ],
