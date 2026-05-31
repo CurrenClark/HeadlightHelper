@@ -14,8 +14,13 @@ const TABS = [
 
 export default function App() {
   return (
-    <div className="min-h-full flex flex-col bg-bg-primary">
-      <main className="flex-1 w-full max-w-[480px] md:max-w-[720px] mx-auto px-4 pt-2">
+    <div className="flex flex-col bg-bg-primary" style={{ minHeight: '100dvh' }}>
+      <main
+        className="flex-1 w-full max-w-[480px] md:max-w-[720px] mx-auto px-4"
+        style={{
+          paddingTop: 'max(0.5rem, env(safe-area-inset-top))',
+        }}
+      >
         <Routes>
           <Route path="/" element={<Today />} />
           <Route path="/history" element={<History />} />
@@ -31,8 +36,11 @@ export default function App() {
 
 function BottomTabBar() {
   return (
-    <nav className="fixed bottom-0 inset-x-0 glass-bar z-30 pb-[env(safe-area-inset-bottom)]">
-      <ul className="max-w-[480px] md:max-w-[720px] mx-auto grid grid-cols-4 px-2 py-1.5">
+    <nav
+      className="fixed bottom-0 inset-x-0 glass-bar z-30"
+      style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
+    >
+      <ul className="max-w-[480px] md:max-w-[720px] mx-auto grid grid-cols-4 px-2 py-1">
         {TABS.map((t) => {
           const Icon = t.icon
           return (
@@ -42,7 +50,7 @@ function BottomTabBar() {
                 end={t.to === '/'}
                 aria-label={t.label}
                 className={({ isActive }) =>
-                  `flex items-center justify-center py-3 rounded-lg ${
+                  `flex items-center justify-center py-2.5 rounded-lg ${
                     isActive ? 'text-accent-primary' : 'text-text-tertiary'
                   }`
                 }

@@ -60,8 +60,8 @@ export function Body() {
   const target = settings?.targetWeightLb
 
   return (
-    <div className="flex flex-col gap-4 pb-24">
-      <h1 className="text-xl font-semibold pt-2">Body</h1>
+    <div className="flex flex-col gap-3 pb-24">
+      <h1 className="text-xl font-semibold pt-1">Body</h1>
 
       <Link to="/library">
         <Card className="p-4 flex items-center justify-between hover:bg-white/[0.06] transition-colors">

@@ -84,7 +84,7 @@ export function ExerciseCard({
       <button
         type="button"
         onClick={() => (exercise.trackWeight ? setOpen((o) => !o) : toggleNonWeightDone())}
-        className="w-full flex items-center gap-3 p-4 text-left"
+        className="w-full flex items-center gap-3 p-3 text-left"
       >
         <span
           className={`flex items-center justify-center w-9 h-9 rounded-xl text-sm font-bold shrink-0 ${
@@ -95,11 +95,11 @@ export function ExerciseCard({
         </span>
 
         <div className="flex-1 min-w-0">
-          <div className="flex items-center gap-2">
-            <span className="text-lg font-semibold leading-tight truncate">{exercise.name}</span>
+          <div className="flex items-center gap-2 flex-wrap">
+            <span className="text-base font-semibold leading-tight">{exercise.name}</span>
             {exercise.tag && <Tag tone={TAG_TONE[exercise.tag] ?? 'neutral'}>{exercise.tag}</Tag>}
           </div>
-          <div className="mt-0.5 text-2xl font-mono tnum text-accent-primary leading-tight">
+          <div className="mt-0.5 text-xl font-mono tnum text-accent-primary leading-tight">
             {exercise.scheme}
           </div>
           {info?.description && (

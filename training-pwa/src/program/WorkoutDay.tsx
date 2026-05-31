@@ -22,9 +22,9 @@ export function WorkoutDay({ date }: { date: string }) {
 
   if (!day) {
     return (
-      <Card className="p-8 flex flex-col items-center gap-2 text-center">
-        <span className="text-4xl">🌙</span>
-        <h2 className="text-lg font-medium">Rest day</h2>
+      <Card className="p-6 flex flex-col items-center gap-2 text-center">
+        <span className="text-3xl">🌙</span>
+        <h2 className="text-base font-medium">Rest day</h2>
         <p className="text-sm text-text-secondary">Sundays are off. Stretch, walk, eat, sleep.</p>
       </Card>
     )
@@ -36,14 +36,14 @@ export function WorkoutDay({ date }: { date: string }) {
       initial={{ opacity: 0, y: 8 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.2 }}
-      className="flex flex-col gap-4"
+      className="flex flex-col gap-3"
     >
       {day.title && (
-        <div className="flex items-center justify-between">
-          <h1 className="text-3xl font-bold tracking-tight">{day.title}</h1>
+        <div className="flex items-center justify-between gap-3">
+          <h1 className="text-2xl font-bold tracking-tight leading-tight">{day.title}</h1>
           {volume > 0 && (
-            <div className="text-right">
-              <div className="text-2xl font-mono tnum leading-none">
+            <div className="text-right shrink-0">
+              <div className="text-xl font-mono tnum leading-none">
                 {volume.toLocaleString()}
               </div>
               <div className="text-[10px] uppercase tracking-wide text-text-tertiary">lb moved</div>
@@ -72,7 +72,7 @@ export function WorkoutDay({ date }: { date: string }) {
         </div>
       ))}
 
-      <Card className="p-4 flex flex-col gap-3">
+      <Card className="p-3 flex flex-col gap-2.5">
         <h3 className="text-sm font-medium">How did it feel?</h3>
         <div className="grid grid-cols-5 gap-2">
           {FEELINGS.map((emoji, i) => {
@@ -89,7 +89,7 @@ export function WorkoutDay({ date }: { date: string }) {
                     completedAt: dayEntry?.completedAt,
                   })
                 }
-                className={`h-14 rounded-xl text-2xl transition-colors ${
+                className={`h-12 rounded-xl text-xl transition-colors ${
                   active
                     ? 'bg-accent-primary/20 ring-2 ring-accent-primary/50'
                     : 'bg-white/[0.05] border border-white/10'

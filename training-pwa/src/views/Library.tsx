@@ -1,7 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ALL_EXERCISE_INFO, CAT_LABEL, type InfoCat } from '../program/exerciseInfo'
-import { ExerciseFigure } from '../program/ExerciseFigure'
 import { Card, Tag, Input } from '../ui/primitives'
 
 const CAT_ORDER: InfoCat[] = [
@@ -21,16 +20,16 @@ export function Library() {
   }, [q, cat])
 
   return (
-    <div className="flex flex-col gap-4 pb-28">
-      <header className="flex items-center gap-2 pt-2">
+    <div className="flex flex-col gap-3 pb-24">
+      <header className="flex items-center gap-2 pt-1">
         <Link
           to="/body"
-          className="w-9 h-9 rounded-xl bg-white/[0.06] border border-white/10 text-text-secondary flex items-center justify-center hover:bg-white/[0.1]"
+          className="w-9 h-9 rounded-xl bg-white/[0.06] border border-white/10 text-text-secondary flex items-center justify-center hover:bg-white/[0.1] shrink-0"
           aria-label="Back to Body"
         >
           ‹
         </Link>
-        <h1 className="text-xl font-semibold">Exercise Library</h1>
+        <h1 className="text-lg font-semibold">Exercise Library</h1>
       </header>
 
       <Input placeholder="Search movements…" value={q} onChange={(e) => setQ(e.target.value)} />
@@ -51,20 +50,14 @@ export function Library() {
           {filtered.map(({ name, info }, i) => (
             <li key={name}>
               {i > 0 && <div className="h-px bg-white/[0.06] mx-3" />}
-              <div className="px-3 py-3 flex items-center justify-between gap-3">
-                <div className="min-w-0 flex-1">
-                  <p className="font-medium">{name}</p>
-                  <p className="text-xs text-text-secondary mt-0.5 leading-snug">
-                    {info.description}
-                  </p>
-                  <div className="mt-1.5">
-                    <Tag tone="neutral">{CAT_LABEL[info.cat]}</Tag>
-                  </div>
+              <div className="px-3 py-2.5">
+                <div className="flex items-start justify-between gap-2">
+                  <p className="font-medium text-sm leading-tight">{name}</p>
+                  <Tag tone="neutral">{CAT_LABEL[info.cat]}</Tag>
                 </div>
-                <ExerciseFigure
-                  cat={info.cat}
-                  className="shrink-0 w-9 h-14 text-text-secondary/70"
-                />
+                <p className="text-xs text-text-secondary mt-1 leading-snug">
+                  {info.description}
+                </p>
               </div>
             </li>
           ))}

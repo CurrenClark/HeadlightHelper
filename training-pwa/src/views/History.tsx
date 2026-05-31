@@ -86,9 +86,9 @@ export function History() {
   }
 
   return (
-    <div className="flex flex-col gap-3 pb-28">
+    <div className="flex flex-col gap-3 pb-24">
       {/* Zoom segmented control */}
-      <div className="flex bg-white/[0.04] border border-white/10 p-0.5 rounded-xl mt-2">
+      <div className="flex bg-white/[0.04] border border-white/10 p-0.5 rounded-xl mt-1">
         {LEVELS.map((l) => (
           <button
             key={l}

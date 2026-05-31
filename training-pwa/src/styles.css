@@ -24,6 +24,14 @@
 
 html, body, #root {
   height: 100%;
+  /* Use dynamic viewport height on supporting browsers for proper iOS Safari handling */
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+/* Prevent zoom on input focus on iOS - inputs need to be at least 16px */
+input, textarea, select {
+  font-size: 16px;
 }
 
 body {

@@ -69,8 +69,8 @@ export function Settings() {
   }
 
   return (
-    <div className="flex flex-col gap-4 pb-24">
-      <h1 className="text-xl font-semibold pt-2">Settings</h1>
+    <div className="flex flex-col gap-3 pb-24">
+      <h1 className="text-xl font-semibold pt-1">Settings</h1>
 
       <Card className="p-4 flex flex-col gap-4">
         <Row label="Units">
