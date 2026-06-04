@@ -7433,11 +7433,11 @@ Assault Bike
       },
     ],
   },
-  // ── May 11 (Mon) ────────────────────────────────────────────────
+  // ── May 11 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3214-3216)
   {
-    title: 'Pull + Press',
+    title: 'Pull + Push + Sore Core',
     coachInstructions:
-      'B Block: Encourage athletes to increase weight each round. Focus on full ROM, core locked. Rest 60s between sets. Prone Plate Press- Light and Tight. WU: SA Row 1x6ea. C Block: WU: Push Up 1x8. D Block: Have athletes start pallof on separate sides each round. Hard 8min cap - keep em movin.',
+      'B Block: Encourage athletes to increase weight each round. Focus on keeping a weight that athletes can control through full ROM, Core needs to stay locked!! Athletes should rest 60s between sets. Prone Plate Press- Light and Tight. WU: SA Row 1x6ea. C Block: WU: Push Up 1x8. Mods: D Block: Have athletes start pallof on separate sides each round. Hard 8min cap - keep em movin.',
     sections: [
       {
         exercises: [
@@ -7504,11 +7504,11 @@ Max Rounds 8min`,
       },
     ],
   },
-  // ── May 12 (Tue) ────────────────────────────────────────────────
+  // ── May 12 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3217-3220)
   {
-    title: 'SIT + Split Squat',
+    title: 'SIT + DB Split Squat',
     coachInstructions:
-      'B Block: This is a push, prep athletes to get after it. D Block: First working set should be the heaviest, keep weight the same for set 2, drop weight for set 3. WU: Split Squat 1x6ea. Set Timer: A=:08, P=:12, C=20, F=1:30. For classes >16 have extra athletes on Bags perform Battle Rope Waves.',
+      'B Block: This is a push, prep athletes to get after it. D Block: First working set should be the heaviest, keep weight the same for set 2, drop weight for set 3. WU: Split Squat Squat 1x6ea. Mods: B Block: Set Timer: A=:08, P=:12, C=20, F=1:30. For classes >16 have extra athletes on Bags perform Battle Rope Waves. Athletes will stay at their station for all 20 rounds, then have 90s to rotate to the next.',
     sections: [
       {
         exercises: [
@@ -7583,11 +7583,11 @@ Heavy Bag Mash Up
       },
     ],
   },
-  // ── May 13 (Wed) ────────────────────────────────────────────────
+  // ── May 13 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3221-3224)
   {
     title: 'Volume + Find 5 Rep Maxes',
     coachInstructions:
-      'B Block: Athletes remain at station for all 8 Rounds. C Block: Lets find some 5 Rep Maxes we can measure again later. Give athletes 10mins to find their 5 rep maxes in listed movements. D Block: Get em pumped out. Mods: B Block: Class 8-16 split into A, B group. Set Timer: A=:20, P=:10, C=8, F=1:30. C Block: Encourage athletes to record their weights in TH. Use KBs for single arm rows, keep DBs for floor press. 10min cap. D Block: 6min cap.',
+      'B Block: Athletes will remain at their station for all 8 Rounds, then have a minute to rotate stations. C Block: Lets find some 5 Rep Maxes we can measure again later. Give athletes 10mins to find their 5 rep maxes in the listed movements. D Block: Get em pumped out. Mods: B Block: Class 8-16 split class into A, B Group- give B group 10s to rotate in and then hit their 15s work from :35-:20. Classes >16 Have extra athletes on Sleds hop on a bike. Set Timer: A-:20, P-:10, C-8, F-1:30. C Block: Encourage athletes to record their weights in TH here to compare later. Have athletes use KB\'s for sing arm rows, to keep DBs available for floor press. 10min cap! D Block: 6min cap.',
     sections: [
       {
         exercises: [
@@ -7661,11 +7661,11 @@ MAX Suitcase Crunches
       },
     ],
   },
-  // ── May 14 (Thu) ────────────────────────────────────────────────
+  // ── May 14 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3225-3227)
   {
-    title: 'VT Press Volume + HIIT',
+    title: 'SA Landmine OH Press Volume + HIIT',
     coachInstructions:
-      'B Block: Focus on core tension and full overhead range of motion. Lots of volume with 6 sets, so keep weight moderate. D Block: ALL OUT 30s. Set Timer A=:30, P=:15, C=20, F=N/A.',
+      'Mods: B Block: Have athletes focus on core tension and getting full overhead range of motion. Lots of volume with 6 sets, so keep weight moderate. D Block: ALL OUT 30s. Mods: C Block: Set Timer: A=:30, P=:15, C=20, F-N/A.',
     sections: [
       {
         exercises: [
@@ -7731,11 +7731,11 @@ Assault Bike
       },
     ],
   },
-  // ── May 15 (Fri) ────────────────────────────────────────────────
+  // ── May 15 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3228-3231)
   {
-    title: 'Squat Volume',
+    title: 'Squat Volume + Cook The Geese',
     coachInstructions:
-      'B & C Block: Athletes will ONLY PERFORM ONE, either Back Squat or Goblet Squat. Lots of volume with 6 sets, weight they could do for 12 reps. Squats- rest 2:00 between sets. WU: none. If athletes finish before :30 they will perform the D Block. For athletes who finish after :30, prescribe active recovery (rockbacks & walking mobility). D Block: ATHLETES WILL ONLY PERFORM D BLOCK IF THEY FINISH SQUATS EARLY (Before :30 after). Keep them moving. E Block: encourage athletes to add weight to calf raises for lower volume. Max rounds in 8min.',
+      'B & C Block: Athletes will ONLY PERFORM ONE, either Back Squat or Goblet Squat and Core. Lots of volume with 6 sets, so keep weight moderate a weight they could do for 12 reps. Squats- Athletes need to rest 2:00 Between Sets to ensure adequate recovery. WU: none. If athletes finish before :30 after then they will perform the D Block. For athletes who finish after :30, prescribe active recovery (rockbacks & walking Mobility). D Block: ATHLETES WILL ONLY PERFORM D BLOCK IF THEY FINISH SQUATS EARLY (Before :30 after). Keep them moving here. E Block: encourage athletes to add weight to their calf raises for the lower volume. Max rounds in 8min.',
     sections: [
       {
         exercises: [
@@ -7803,11 +7803,11 @@ Max Rounds 8min`,
       },
     ],
   },
-  // ── May 16 (Sat) ────────────────────────────────────────────────
+  // ── May 16 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3232-3233)
   {
     title: 'Saturday Swoll or Aerobic',
     coachInstructions:
-      'Athletes will choose one Swoll Saturday or Aerobic Capacity. A & B Block: Athletes can choose Upper or Lower Body focus based on what they missed during the week.',
+      'Athletes will choose one Swoll Saturday or Aerobic Capacity. A & B Block: Athlete\'s can choose Upper or Lower Body focus based on what they missed during the week.',
     sections: [
       {
         header: 'UPPER FOCUS',
@@ -7834,8 +7834,8 @@ Max Rounds 8min`,
       {
         header: 'DOUBLE MAX ARM FARM',
         exercises: [
-          { letter: 'D1', name: 'Hammer Curl', scheme: '2 x MAX', trackWeight: true },
-          { letter: 'D2', name: 'Hammer Tricep Kickbacks', scheme: '2 x MAX', trackWeight: true },
+          { letter: 'D1', name: 'Hammer Curl', scheme: '2 x MAX @ MAX lb', trackWeight: true },
+          { letter: 'D2', name: 'Hammer Tricep Kickbacks', scheme: '2 x MAX @ MAX lb', trackWeight: true },
         ],
       },
       {
