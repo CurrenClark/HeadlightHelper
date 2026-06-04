@@ -9473,11 +9473,11 @@ MAX Rounds in 25min`,
       },
     ],
   },
-  // ── Jun 11 (Thu) ────────────────────────────────────────────────
+  // ── Jun 11 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3304-3307)
   {
     title: 'Pull + Two-Station + Shoulder Holder',
     coachInstructions:
-      'B Block: ATHLETES WILL ONLY PERFORM ONE- Either Alternating Incline Row OR Chin Ups. Start with weight for 8-12 reps. TECHNICAL FAILURE IS FAILURE. MAX Reps should be no less than 8 reps and no more than 15. 60s Rest between sets. WU- 1x8ea Alt Incline Row or 1x3 Ring Floor Chin Ups. C&D Block: Split into 2 groups, 7min MAX Rounds at each station, 90s to rotate (Goal 3 rnds). E Block: Keep it Light and Tight. Mods: B Block: If athletes can perform more than 8 bodyweight chin ups, suggest add weight via belt or Med Ball. C&D Block: Set Timer A=7:00, P=1:30, C=2, F=N/A.',
+      'B Block: ATHLETES WILL ONLY PERFORM ONE- Either Alternating Incline Row OR Chin Ups. Have athletes start with a weight they can get between 8-12 reps with. TECHNICAL FAILURE IS FAILURE. MAX Reps should be no less than 8 reps and no more than 15. 60s Rest between sets. WU- 1x8ea Alt Incline Row or 1x3 Ring Floor Chin Ups. C&D Block: Split the class into 2 groups, one group will start on "Station 1" the other will start on "Station 2", they will have 7min to complete MAX Rounds at each station then have 90s to rotate stations (Goal 3 rnds). Keep them moving here, quick block. E Block: Keep it Light and Tight. Mods: B Block: ATHLETES ONLY PERFORM ONE either incline Row or Chin Ups. If athletes can perform more than 8 body weight chin ups, suggest they add weight via weight belt or Med Ball. C&D Block: Set Timer: A-7:00, P-1:30, C-2, F-N/A.',
     sections: [
       {
         exercises: [
@@ -9549,11 +9549,11 @@ MAX Rounds in 25min`,
       },
     ],
   },
-  // ── Jun 12 (Fri) ────────────────────────────────────────────────
+  // ── Jun 12 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3308-3310)
   {
-    title: 'Lunge + Z-Press + Ocean Traverse',
+    title: 'DB FFE Split Squat + Z-Press + Ocean Traverse',
     coachInstructions:
-      'B Block: Athletes should aim for 6-10 reps on MAX set, drop 5-10lbs for final set of 12. WU-1x6ea FFE SS. C Block: WU-1x8 DB Z-Press, 1x5ea SL GHR Curl. D Block: 15s Work, 15s switch rower, 3 Rounds. Mods: B Block: Athletes with pre-existing knee issues may perform step up or Split squats in place of FFE SS. C Block: Foam Roller Figure 8s- Athletes can use a Roller or progress to a light Dumbbell (5-10lbs). D Block: Set Timer: A=:15, P=:15, C=12, F=N/A.',
+      'B Block: Athletes should aim for 6-10 reps on their MAX set, drop 5-10lbs for their final set of 12. WU-1x6ea FFE SS. C Block: WU-1x8 DB Z-Press, 1x5ea SL GHR Curl. D Block: 15s Work, 15s switch rower, 3 Rounds. Mods: B Block: Athletes with pre-existing knee issues may perform step up or Split squats in place of FFE SS. C Block: Foam Roller Figure 8\'s- Athletes can use a Roller or progress to a light Dumbbell (5-10lbs). D Block: Set Timer: A-:15, P-:15, C-12, F-N/A.',
     sections: [
       {
         exercises: [
@@ -9615,11 +9615,11 @@ For groups less than 4, have them rotate as if they have a 4th, so there may be 
       },
     ],
   },
-  // ── Jun 13 (Sat) ────────────────────────────────────────────────
+  // ── Jun 13 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3311-3313)
   {
     title: 'Saturday Swoll or Aerobic',
     coachInstructions:
-      'Athletes will Choose either Swoll Saturday or Aerobic Capacity. Athletes will start on either B Block or C Block, then perform D and E Block Together.',
+      'Athletes will Choose either Swoll Saturday or Aerobic Capacity. Athletes will start on either B Block or C Block, then perform the D and E Block Together.',
     sections: [
       {
         exercises: [
@@ -9706,11 +9706,11 @@ MAX Pillar
       },
     ],
   },
-  // ── Jun 15 (Mon) ────────────────────────────────────────────────
+  // ── Jun 15 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3314-3316)
   {
-    title: 'HZ Press + Close Grip Bench + Sisyphus Sleds',
+    title: 'Close Grip Bench + SL Squat + Sisyphus Sleds',
     coachInstructions:
-      'B Block: Start with weight for 10 reps, work up. Drop 10lbs for MAX Set. Technical Failure is FAILURE. WU- 2x5 CG Bench Press, 1x8 Reverse Fly. C Block: If athletes can perform more than 12 reps, progress with a Med Ball between the knees. Progress SL Squat by lower box or add weight. WU- 1x8ea SL LM HT, 1x5ea SL Squat. D Block: Keep it Quick, athletes try to make full 20yds in 10s. Set up sleds (15lbs, 25lbs, 45lbs, 90lbs). Mods: C Block: Athletes can sub Hanging K2C for Lying Reverse Crunches. D Block: Group one will go on Rounds 1, 5, 9, 13, 17. Set Timer: A=:10, P=:10, C=20, F=N/A.',
+      'B Block: Have athletes start with a weight they can do for 10 reps, work up in weight and then drop 10lbs for MAX Set. Technical Failure is FAILURE. WU- 2x5 CG Bench Press, 1x8 Reverse Fly. C Block: If athletes can perform more than 12 reps, progress with a Med Ball between the knees. Progress SL Squat by lowering box or adding weight. WU- 1x8ea SL LM HT, 1x5ea SL Squat. D Block: Keep it Quick, athletes should try to make the full 20yds in 10s. Set up sleds with the following weights (15lbs, 25lbs, 45lbs, 90lbs)- can adjust weights if not needed in smaller classes. Mods: C Block: Athletes can sub Hanging K2C for Lying Reverse Crunches. D Block: Group one will go on Rounds 1, 5, 9, 13, 17. Set Timer: A-:10, P-:10, C-20, F-N/A.',
     sections: [
       {
         exercises: [
@@ -9769,9 +9769,11 @@ MAX Pillar
       },
     ],
   },
-  // ── Jun 16 (Tue) ────────────────────────────────────────────────
+  // ── Jun 16 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3317-3319)
   {
-    title: 'Hinge + Calves + Tabata Core',
+    title: 'Eccentric Hamstring + KB Sumo + Tabata Core',
+    coachInstructions:
+      'B Block: Eccentric Hamstrings- Encourage athletes to challenge their time under tension, shoot for a 4s descent. KB Sumo DL- Keep weight Light and focus on controlled hip drive. 60s Rest between Sets. WU- 1x8 KB Sumo DL. C Block: Lateral Box Step down- athletes with pre-existing knee issues may want to start with Plate step downs. WU- 1x5ea Step down. D Block: Athletes uncomfortable in Bear Crawl Position may sub them for Tibata Pillar. 20s Work, 10s Rest, 8 Rounds. Mods: D Block: Set Timer: A-:20, P-:10, C-8, F-N/A.',
     sections: [
       {
         exercises: [
