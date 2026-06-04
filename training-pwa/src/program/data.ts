@@ -9835,11 +9835,11 @@ MAX Pillar
       },
     ],
   },
-  // ── Jun 17 (Wed) ────────────────────────────────────────────────
+  // ── Jun 17 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3320-3322)
   {
     title: 'Viking Shuffle + Blackjack',
     coachInstructions:
-      'B Block: Have athletes aim for around 30s a station. 4 RFT 20min cap. Mods: B Block: Athletes can progress Rower to 20yd Sled Rope Pull for harder push. Athletes can sub Bear Crawls for 8ea Bird dogs. Load Sleds (15lbs, 25lbs, 45lbs, or 90lbs).',
+      'B Block: Have athletes aim for around 30s a station. 4 RFT 20min cap. Mods: B Block: Athletes can progress Rower to 20yd Sled Rope Pull for a harder push. Athletes can sub Bear Crawls for 8ea Bird dogs. Load the Sleds with the following weights 15lbs, 25lbs, 45lbs, or 90lbs.',
     sections: [
       {
         exercises: [
@@ -9909,11 +9909,11 @@ MAX Pillar
       },
     ],
   },
-  // ── Jun 18 (Thu) ────────────────────────────────────────────────
+  // ── Jun 18 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3323-3326)
   {
     title: 'Pull + Two-Station + Shoulder Holder',
     coachInstructions:
-      'B Block: ATHLETES WILL ONLY PERFORM ONE- Either Incline Row OR Chin Ups. Start with weight for 8-12 reps. TECHNICAL FAILURE IS FAILURE. MAX Reps should be no less than 6 reps and no more than 15. 60s Rest between sets. WU- 1x8ea Incline Row or 1x3 Ring Floor Chin Ups. C&D Block: Split into 2 groups, 7min MAX Rounds at each station, 90s to rotate (Goal 3 rnds). E Block: Keep it Light and Tight. Mods: B Block: If athletes can perform more than 6 bodyweight chin ups, suggest add weight via belt or Med Ball. C&D Block: Athlete can progress push ups by adding band or weight. Set Timer A=7:00, P=1:30, C=2, F=N/A.',
+      'B Block: ATHLETES WILL ONLY PERFORM ONE- Either Incline Row OR Chin Ups. Have athletes start with a weight they can get between 8-12 reps with. TECHNICAL FAILURE IS FAILURE. MAX Reps should be no less than 6 reps and no more than 15. 60s Rest between sets. WU- 1x8ea Incline Row or 1x3 Ring Floor Chin Ups. C&D Block: Split the class into 2 groups, one group will start on "Station 1" the other will start on "Station 2", they will have 7min to complete MAX Rounds at each station then have 90s to rotate stations (Goal 3 rnds). Keep them moving here, quick block. E Block: Keep it Light and Tight. Mods: B Block: ATHLETES ONLY PERFORM ONE either DB Incline Row OR Chin Ups. If athletes can perform more than 6 body weight chins ups, suggest they add weight via weight belt or Med Ball. C&D Block: Athlete can progress push ups by adding band or weight. Set Timer: A-7:00, P-1:30, C-2, F-N/A.',
     sections: [
       {
         exercises: [
@@ -9985,11 +9985,11 @@ MAX Pillar
       },
     ],
   },
-  // ── Jun 19 (Fri) ────────────────────────────────────────────────
+  // ── Jun 19 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3327-3329)
   {
-    title: 'FFE Split Squat + Pick Your Poison',
+    title: 'DB FFE Split Squat + Pick Your Poison',
     coachInstructions:
-      'B Block: Athletes start with weight they could do for 10 reps then work up. WU-1x6ea FFE SS, 1x8ea SA KB Row. C Block: HK SA OH Press- keep it light and tight. WU- 1x8 HK SA OH Press, 1x5ea SL GHR Curl. D Block: Athletes will ONLY PERFORM ONE either Ropes and Bags OR Bikes and Rowers. 15s Work, 15s to rotate Stations, 5 Rounds. Mods: B Block: Athletes with pre-existing knee issues may perform Step Up or Split squats in place of FFE SS. D Block: If more than 8 people want to do each station have extra athletes on bags perform MB Chest Pass into Pillar. Set Timer: A=:15, P=:15, C=10, F=N/A.',
+      'B Block: Athletes start with a weight they could do for 10 reps and then work up in weight. WU-1x6ea FFE SS, 1x8ea SA KB Row. C Block: HK SA OH Press- keep it light and tight. WU- 1x8 HK SA OH Press, 1x5ea SL GHR Curl. D Block: Athletes will ONLY PERFORM ONE either Ropes and Bags OR Bikes and Rowers. 15s Work, 15s to rotate Stations, 5 Rounds. Mods: B Block: Athletes with pre-existing knee issues may perform Step Up or Split squats in place of FFE SS. D Block: If more than 8 people want to do each station have extra athletes on bags perform MB Chest Pass into Pillar. Set Timer: A-:15, P-:15, C-10, F-N/A.',
     sections: [
       {
         exercises: [
@@ -10054,7 +10054,7 @@ Bikes and Rowers
       },
     ],
   },
-  // ── Jun 20 (Sat) ────────────────────────────────────────────────
+  // ── Jun 20 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3330-3332)
   {
     title: 'Saturday Swoll or Aerobic',
     coachInstructions:
@@ -10148,7 +10148,7 @@ MAX 6in Hold
       },
     ],
   },
-  // ── Jun 22 (Mon) ────────────────────────────────────────────────
+  // ── Jun 22 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3333-3335)
   {
     title: 'HZ Press + CG Bench + Boikes',
     coachInstructions:
@@ -10218,7 +10218,7 @@ Assault Bike
       },
     ],
   },
-  // ── Jun 23 (Tue) ────────────────────────────────────────────────
+  // ── Jun 23 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3336-3338)
   {
     title: 'Hinge + Calves + Core Hardest Yet',
     coachInstructions:
@@ -10287,7 +10287,7 @@ Assault Bike
       },
     ],
   },
-  // ── Jun 24 (Wed) ────────────────────────────────────────────────
+  // ── Jun 24 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3339-3342)
   {
     title: 'Keep Er Movin + Arms Or Glutes',
     coachInstructions:
@@ -10388,7 +10388,7 @@ Option 2 Booty Blaster + Calves:
       },
     ],
   },
-  // ── Jun 25 (Thu) ────────────────────────────────────────────────
+  // ── Jun 25 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3343-3346)
   {
     title: 'Pull + Two-Station + Fortified Shoulders',
     coachInstructions:
@@ -10465,7 +10465,7 @@ Option 2 Booty Blaster + Calves:
       },
     ],
   },
-  // ── Jun 26 (Fri) ────────────────────────────────────────────────
+  // ── Jun 26 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3347-3350)
   {
     title: 'Bulgarian Split Squat + Your Poison',
     coachInstructions:
@@ -10537,7 +10537,7 @@ Bikes and Rowers
       },
     ],
   },
-  // ── Jun 27 (Sat) ────────────────────────────────────────────────
+  // ── Jun 27 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3351-3353)
   {
     title: 'Saturday Swoll or Aerobic',
     coachInstructions:
@@ -10595,8 +10595,8 @@ Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 2 Rounds`,
       {
         header: 'DOUBLE MAX ARM FARM',
         exercises: [
-          { letter: 'E1', name: 'Hammer Curl', scheme: '2 x MAX', trackWeight: true },
-          { letter: 'E2', name: 'Hammer Tricep Kickbacks', scheme: '2 x MAX', trackWeight: true },
+          { letter: 'E1', name: 'Hammer Curl', scheme: '2 x MAX @ MAX lb', trackWeight: true },
+          { letter: 'E2', name: 'Hammer Tricep Kickbacks', scheme: '2 x MAX @ MAX lb', trackWeight: true },
         ],
       },
       {
