@@ -6890,11 +6890,11 @@ Sled Sprint (Class >16 put extra's on Assault Bike)
 ]
 
 const MAY: ProgramDay[] = [
-  // ── May 1 (Fri) ────────────────────────────────────────────────
+  // ── May 1 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3190-3192)
   {
     title: 'Squat Strength',
     coachInstructions:
-      'B & C Block: Athletes will ONLY PERFORM ONE, either Back Squat or Goblet Squat and Core. Athletes need to rest 90s between sets for adequate recovery. WU: Squat 1x8. D Block: Keep them moving here. E Block: Max rounds in 6min.',
+      'B & C Block: Athletes will ONLY PERFORM ONE, either Back Squat or Goblet Squat and Core Squats- Athletes need to rest 90s Between Sets to ensure adequate recovery. WU: Squat 1x8. D Block: Keep them moving here. E Block: Max rounds in 6min.',
     sections: [
       {
         exercises: [
@@ -6963,7 +6963,7 @@ Max Rounds 6min`,
       },
     ],
   },
-  // ── May 2 (Sat) ────────────────────────────────────────────────
+  // ── May 2 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3193)
   {
     title: 'Rowathon (Row 4 ALS)',
     coachInstructions: '9th Annual Row 4 ALS!',
@@ -6991,11 +6991,11 @@ MAX meter Row
       },
     ],
   },
-  // ── May 4 (Mon) ────────────────────────────────────────────────
+  // ── May 4 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3194-3196)
   {
-    title: 'Pull + Press',
+    title: 'Pull + Push',
     coachInstructions:
-      'B Block: Focus on keeping a weight athletes can control through full ROM, core needs to stay locked. Prone Plate Press- light and tight. Rest 60s between sets. WU: SA Row 1x6ea. C Block: Pause 3s at peak tension in chest - push with chest not shoulders. WU: Push Up 1x8. D Block: Modify as needed in later rounds.',
+      'B Block: Focus on keeping a weight that athletes can control through full ROM, Core needs to stay locked!! Athletes should rest 60s between sets. Prone Plate Press- Light and Tight. WU: SA Row 1x6ea. C Block: Athletes should pause 3s at the point of peak tension in the chest- focus on making sure athletes are pushing with their chest, not their shoulders. WU: Push Up 1x8. D Block: Athletes may modify as needed in later rounds as they fatigue. Mods: D Block: Have athletes start pallof on separate sides each round. 8min cap - keep em movin.',
     sections: [
       {
         exercises: [
@@ -7025,7 +7025,7 @@ MAX meter Row
       {
         header: 'STRENGTH/POWER',
         exercises: [
-          { letter: 'B1', name: 'SA DB Row', scheme: '3 x 8, MAX, MAX', trackWeight: true },
+          { letter: 'B1', name: 'SA DB Row', scheme: '8, MAX, MAX', trackWeight: true },
           { letter: 'B2', name: 'Prone Plate Press', scheme: '3 x 12', trackWeight: true },
           { letter: 'B3', name: 'SL Alternating V Ups', scheme: '3 x 10', trackWeight: false },
         ],
@@ -7063,11 +7063,11 @@ For Time (8min cap)`,
       },
     ],
   },
-  // ── May 5 (Tue) ────────────────────────────────────────────────
+  // ── May 5 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3197-3200)
   {
-    title: 'SIT Circuit',
+    title: 'SIT — Sprint Interval Training',
     coachInstructions:
-      'B Block: This is a push, prep athletes to get after it. D Block: Keep weight moderate. WU: Split Squat 1x6ea. Mods: B Block: Set Timer A=:08, P=:12, C=20, F=1:30. For classes >16 have extra athletes on Bags perform Battle Rope Waves.',
+      'B Block: This is a push, prep athletes to get after it. D Block: Keep weight moderate. WU: Split Squat Squat 1x6ea. Mods: B Block: Set Timer: A=:08, P=:12, C=20, F=1:30. For classes >16 have extra athletes on Bags perform Battle Rope Waves. Athletes will stay at their station for all 20 rounds, then have 90s to rotate to the next.',
     sections: [
       {
         exercises: [
@@ -7126,13 +7126,27 @@ Heavy Bag Mash Up
           { letter: 'D2', name: 'Eccentric Hamstring', scheme: '3 x MAX', trackWeight: false },
         ],
       },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'E1', name: 'SL Elevated Bridge', scheme: '2 x MAX', trackWeight: false },
+          { letter: 'E2', name: 'Plank w/ Pull Through', scheme: '2 x 10', trackWeight: true },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: 'Seated Goodmorning', scheme: '1 x 10', trackWeight: false },
+          { letter: 'F2', name: 'Quadricep Fascial Release', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
     ],
   },
-  // ── May 6 (Wed) ────────────────────────────────────────────────
+  // ── May 6 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3201-3204)
   {
-    title: 'Sled Volume + CC',
+    title: 'Volume + Acc Strength + Beach Body Boy',
     coachInstructions:
-      'B Block: Athletes remain at station for all 8 Rounds, then 1min to rotate. C Block: Max Rounds in 10min. D Block: Get em pumped out. Set Timer: A=:20, P=:10, C=8, F=1:30.',
+      'B Block: Athletes will remain at their station for all 8 Rounds, then have a minute to rotate stations. C Block: Max Rounds in 10min. D Block: Get em pumped out. Mods: B Block: Class 8-16 split class into A, B Group- give B group 10s to rotate in and then hit their 15s work from :35-:20. Classes >16 Have extra athletes on Sleds hop on a bike. Set Timer: A-:20, P-:10, C-8, F-1:30. C Block: RECOMMEND AN OPTION FOR EACH ATHLETE BASED ON THEIR GOALS AND LIMITATIONS.',
     sections: [
       {
         exercises: [
@@ -7215,11 +7229,11 @@ MAX time Hanging L Sit or 6" hold
       },
     ],
   },
-  // ── May 7 (Thu) ────────────────────────────────────────────────
+  // ── May 7 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3205-3208)
   {
-    title: 'VT Press + HIIT',
+    title: 'SA Landmine OH Press + HIIT',
     coachInstructions:
-      'B Block: Focus on core tension and full overhead range of motion. C Block: Core stays LOCKED during Push up hold. WU- Push Up 1x6. D Block: ALL OUT 30s. Set Timer: A=:30, P=:15, C=20, F=N/A.',
+      'Mods: B Block: Have athletes focus on core tension and getting full overhead range of motion. C Block: Core needs to stay LOCKED during Push up hold. WU- Push Up 1x6. D Block: ALL OUT 30s. Mods: C Block: Group 1 will work on rounds: 1, 5, 9, 13 & 17. Set Timer: A=:30, P=:15, C=20, F-N/A.',
     sections: [
       {
         exercises: [
@@ -7285,11 +7299,11 @@ Assault Bike
       },
     ],
   },
-  // ── May 8 (Fri) ────────────────────────────────────────────────
+  // ── May 8 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3209-3211)
   {
-    title: 'Squat Strength + Calves',
+    title: 'Squat Strength + Cook The Gooses',
     coachInstructions:
-      'B & C Block: Athletes will ONLY PERFORM ONE, either Back Squat or Goblet Squat. Athletes start light, bump up for 8 and decide for last set of 10. Squats- rest 90s between sets. WU: Squat 1x8. D Block: Keep them moving. E Block: encourage athletes to add weight to calf raises for lower volume. Max rounds in 6min.',
+      'B & C Block: Athletes will ONLY PERFORM ONE, either Back Squat or Goblet Squat and Core. Athletes should start light, bump up weight for 8 and then decide if they need to adjust for their last set of 10. Squats- Athletes need to rest 90s Between Sets to ensure adequate recovery. WU: Squat 1x8. D Block: Keep them moving here. E Block: encourage athletes to add weight to their calf raises for the lower volume. Max rounds in 6min.',
     sections: [
       {
         exercises: [
@@ -7357,11 +7371,11 @@ Max Rounds 6min`,
       },
     ],
   },
-  // ── May 9 (Sat) ────────────────────────────────────────────────
+  // ── May 9 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3212-3213)
   {
     title: 'Saturday Swoll or Aerobic',
     coachInstructions:
-      'Athletes choose Swoll Saturday or Aerobic Capacity. A & B Block: Athletes can choose Upper or Lower Body focus based on what they missed during the week.',
+      'Athletes will choose one Swoll Saturday or Aerobic Capacity. A & B Block: Athlete\'s can choose Upper or Lower Body focus based on what they missed during the week.',
     sections: [
       {
         header: 'UPPER FOCUS',
