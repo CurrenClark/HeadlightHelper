@@ -10778,7 +10778,359 @@ RPE 6/10`,
   },
 ]
 
-const JULY: ProgramDay[] = []
+const JULY: ProgramDay[] = [
+  // ── Jul 1 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3378-3380 — mapped from Jul 2 '25 Wed)
+  {
+    title: '60-60 + Core',
+    coachInstructions:
+      'Points of Performance. Athletes will Perform ONLY ONE B or C Block. B Block: Farmer Carry- Have athletes keep weight moderate and move swiftly. For sessions larger than 16 have a different athlete alternate Sled Pushes with Assault Bike and Sledhammer Stikes for Rotational MB Chest Pass into Pillar. Modifications and Notes: B Block: Set Timer: A=1:00, P=1:00, C=12, F=N/A. 24min total. D Block: 8min cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - CONDO',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+Heart Rate Circuit: ~40s ea station
+-10/15cal Bike (conversational pace)
+-30 Jump Ropes or 12ea walking Lunges
+-Quick Feet Circuit (coach led)
+
+5ea HK Dynamic Hip Flexor Stretch
+5 Pike Knee Tuck
+10ea Pillar With Leg Lift
+10 Glute Bridges
+10 Squat Rockbacks
+2x5 Push Ups
+5 Good Mornings
+5 SL RDLs
+10 Jump Squats or 5 Air Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: '60-60',
+            scheme: 'For Completion',
+            detail: `Sled Push (weight for consistent jog)
+Farmer Carry
+Assault Bike
+Sledge Hammer Stikes (Alternating Sides)- may substitute for Rotational MB Chest Pass into wall/pillars
+
+1:00min W, 1:00min Rotate, 3 Rounds
+-Post total Sled Yards to leaderboard`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Core',
+            scheme: 'For Completion',
+            detail: `10 Straight Leg Toe Touches
+5ea 10-2 Banded Russian Twists
+25ea Flutter Kicks
+
+2-3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Jul 2 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3381-3384 — mapped from Jul 3 '25 Thu)
+  {
+    title: 'Hex Bar Deadlift + CC Stations + 30-40-50 Core',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes may perform KB or Hex Bar Deadlift. Ensure athletes use a weight they can keep their core active for all 10 reps. Rest 90s between Sets. Warm Ups- HXB DL 2x8. D&E Block: Split the class into 2 groups, one group will start on "CC Station 1" the other will start on "CC Station 2", they will have 7min to complete MAX Rounds at each station then have 90s to rotate stations. Ensure athletes can maintain neutral spine on Landmine Incline press, or regress to lighter weight or Half Kneeling position. Warm Ups- Landmine Incline Press 1x6ea, SA DB Row 1x8ea. Modifications and Notes: D&E Block: Set Timer: A=7:00, P=1:30, C=2, F=N/A. F Block: If time is limited, have athletes get as far as they can in remaining time, 8min cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Blood Pumpin\'- 3min',
+            scheme: 'For Completion',
+            detail: `Walking Mobility w/ Shuffle Step 1:00, Coach Led Quick Feet progression 1:00
+or
+Assault Bike 1:00, Coach Led Quick feet Progression 1:00
+
+RPE 6/10`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Push (lower) Movement Prep- 7min',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, KB for RDL/DL
+
+20s TA Activation
+20ea Side Pillar
+5ea Dyanmic HK Hip Flexor Stretch
+10 Bridges
+10ea Banded Lateral Walks
+10 Banded Goodmornings
+10 KB Deadlift Complex`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT PUSH- 12MIN',
+        exercises: [
+          { letter: 'C1', name: 'Hex Bar Deadlift', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C2', name: 'ISO Birddog', scheme: '2 x 10 s', trackWeight: false },
+        ],
+      },
+      {
+        header: 'CC STATION 1- 7MIN',
+        exercises: [
+          { letter: 'D1', name: 'SA Landmine Incline Press', scheme: '1 x 10', trackWeight: true },
+          { letter: 'D2', name: 'SL Elevated Bridge', scheme: '1 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'CC STATION 2- 7MIN',
+        exercises: [
+          { letter: 'E1', name: 'Push Up', scheme: '1 x 12', trackWeight: false },
+          { letter: 'E2', name: 'SA DB Row', scheme: '1 x 12', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: '30, 40, 50 Core',
+            scheme: 'For Time',
+            detail: `30 Leg Lifts (progress to V-Ups)
+40 ea Bodyweight Russian Twists
+50 ea Heel Touches
+
+Complete in order.`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'G1', name: 'Foam Roll Quads', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Jul 3 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3385-3388 — mapped from Jul 4 '25 Fri)
+  {
+    title: 'Chin Up Progression + All In One',
+    coachInstructions:
+      'Points of Performance. Athletes will choose from one of the "Blood Pumpin" stations and all athletes will perform movement prep. C Block: Chin Up Progression- Band Lat Pulldown, Ring Floor Assist, Band Assist, Partner Assist, Eccentrics, Full chin up. Warm Ups- Chin Ups 1x3, SL RDL 1x8ea. D Block: If Rowers back up, have athletes hop on a Assault Bike for 12/10/8/or 6cals. 3 RFT, 15 minute cap. Modifications and Notes: D Block: Rower Meters goals based on 2minute sustained 500m Row Pace (250m: <1:50) (200m: 1:50-2:10) (150m: >2:10). E Block: 2-3 Round Time dependent.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Blood Pumpin\'- 3min',
+            scheme: 'For Completion',
+            detail: `Rower 1:00, Speed Ladders 1:00
+OR
+7/11 Run
+
+RPE of 6/10`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Pull (upper) Movement Prep- 7min',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, DB for SA Rows
+
+5ea Ipsilateral Deadbugs
+5 4-Way Deadbugs
+10 Bridges
+2x5 Push Ups
+10 Good Mornings
+10 DB Scap Retractions
+10 SA DB Rows
+1:00 each Banded elbow distraction`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT PULL- 15MIN',
+        exercises: [
+          { letter: 'C1', name: 'Neutral Grip Ring Chin Ups', scheme: '3 x 6', trackWeight: false },
+          { letter: 'C2', name: 'SL RDL', scheme: '3 x 10', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'All In One- 15min',
+            scheme: 'For Time',
+            detail: `12 Ring Rows
+10 Hollow Rocks
+250/200/or 150m Row
+10ea Pallof Press
+20yd Sled Sprint
+
+4 RFT
+15min Cap
+- Post time complete to leaderboard`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Arms And Calves- 8min',
+            scheme: 'For Completion',
+            detail: `12ea SA Supinated Bicep Curl
+12 Banded Tricep Push Downs
+15 Deficit Calf Raises
+
+2-3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: 'Kneeling Lat Stretch', scheme: '1 x 10', trackWeight: false },
+          { letter: 'F2', name: '3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'F3', name: 'Banded Pronation And Supination', scheme: '2 x 10', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Jul 4 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3354-3356 — mapped from Jun 28 '25 Sat)
+  {
+    title: 'Saturday Swoll or Aerobic',
+    coachInstructions:
+      'Athletes can choose SWOLL SATURDAY or Aerobic Capacity workout.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up F',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: None
+
+5ea Contralateral Deadbugs
+5ea Birddogs
+20s ea Side Pillar
+10 Floor Slides
+10 Bridges + 5ea SL Bridge
+10 Good Mornings
+20s ea ISO Airplanes
+10 Squats
+5ea Reverse Lunge w/ Raise
+Quick Feet Progression: 10s work, 5s rest (Scissors, LT Lead Buzzsaw, RT Lead Buzzsaw, Bunny Hops, Lateral Bunny Hops, In Outs, Scissors)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B', name: 'High Bar Back Squat', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Bench Press', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C2', name: 'SA DB Row', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C3', name: 'SL Elevated Bridge', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Beach Body Strength!',
+            scheme: 'For Completion',
+            detail: `12 SA Supinated Bicep Curls
+12 SA Hammer Tricep Kickbacks
+12 ea 3 Way Deficit Calf Raise
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: true,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'E1', name: 'Assault Bike', scheme: '2 x 4:00', trackWeight: false },
+          { letter: 'E2', name: 'Rowing', scheme: '2 x 4:00', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'RESTORE Long',
+            scheme: 'For Completion',
+            detail: `10 Cat Camel
+5 Birddogs
+2 Rounds
+Kneeling Hip Flexor Stretch x 5ea
+Bridge Complex (10 Bridges, 30s ISO Bridge Hold, 5ea SL Bridge)
+Squat Rockbacks x10
+Adductor Rockbacks x 5ea
+Tempo Squats x 5
+Band Distraction Ankle Mob x 15ea
+Banded Hip Flexion x10ea
+Banded Hip Flexion w/ Internal Rotation x 10ea
+Banded Hamstring Flossing x 10ea
+Good Mornings x 10
+Squats x10
+Bar Lat Stretch x 60s ea
+Medball Open Book x 5 ea
+Medball Clocks x 5 ea
+Scap Wall Slides x 10
+Forearm Wall Slides x 10
+Foam Rolling`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+]
 
 const AUGUST: ProgramDay[] = []
 
