@@ -7854,11 +7854,11 @@ MAX yards Sled or MAX Distance Run 10:00`,
       },
     ],
   },
-  // ── May 18 (Mon) ────────────────────────────────────────────────
+  // ── May 18 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3234-3237)
   {
-    title: 'Squat/Hex Bar + Conditioning',
+    title: 'HBBS + Happy Little Intervals',
     coachInstructions:
-      'B Block: Athletes may perform HBBS or Goblet squats w/ Deadbugs. Start with a weight for 12-15 reps then work up. 60s Rest between sets. WU-2x6. C&D Block: Split class into 2 groups, one starts on Station 1 the other on Station 2, 5min to complete MAX Rounds at each station then 90s to rotate. Goal: 3-4 rnds. E Block: For Classes >12 have extra athletes alternate between Jab Sprints and Battle Rope Waves. Athletes stay at station for all 4 Rounds before rotating. Mods: C&D Block: Set Timer A=5:00, P=1:30, C=2, F=N/A. E Block: Set Time A=:15, P=:15, C=4, F=:45.',
+      'B Block: Athlete may perform HBBS or Goblet squats w/ Deadbugs. Ensure athletes are starting using a weight they could do for 12-15 reps, then have them work up in weight. 60s Rest between sets. WU-2x6. C&D Block: Split the class into 2 groups, one group will start on "Station 1" the other will start on "Station 2", they will have 5min to complete MAX Rounds at each station then have 90s to rotate stations. Goal: 3-4 rnds. E Block: For Classes larger than 12- have extra athletes alternate between Jab Sprints and Battle Rope Waves. Athletes will stay at their station for all 4 Rounds before rotating. Mods: C&D Block: Set Timer: A-5:00, P-1:30, C-2, F-N/A. E Block: Set Time: A-:15, P-:15, C-4, F-:45.',
     sections: [
       {
         exercises: [
@@ -7930,11 +7930,11 @@ MB Chest Pass Rotation
       },
     ],
   },
-  // ── May 19 (Tue) ────────────────────────────────────────────────
+  // ── May 19 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3238-3240)
   {
-    title: 'Pull + Hinge + Full CC',
+    title: 'Pull + Hinge + Full-CC',
     coachInstructions:
-      'B Block: Build up weight as they go. WU-1x6ea SA DB Row. C Block: Kneeling Knee Progression-Athletes may use Ring or Band assisted variation. WU- 1x8ea SL RDL. D Block: Athletes have 60s at each station. Set Timer: A=1:00, P=0:00, C=15, F=N/A.',
+      'B Block: Build up weight as they go. WU-1x6ea SA DB Row. C Block: Kneeling Knee Progression-Athletes may use Ring assisted or Band assisted variation. WU- 1x8ea SL RDL. D Block: Athletes will have 60s at each station to complete their work and move to the next station. Mods: D Block: Set Timer: A-1:00, P-0:00, C-15, F-N/A.',
     sections: [
       {
         exercises: [
@@ -8000,11 +8000,11 @@ Set Timer: A=1:00, P=0:00, C=15, F=N/A`,
       },
     ],
   },
-  // ── May 20 (Wed) ────────────────────────────────────────────────
+  // ── May 20 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3241-3243)
   {
     title: 'Aerobic Capacity + Full Body CC',
     coachInstructions:
-      'B & C Block: Athletes ONLY PERFORM EITHER B or C Block. Get B Block group started while C Block warms up. Both groups finish on same timer. C Block: WU- 1x8 DB Hex Press, 1x5ea Walking Lunge, 1x8 Ring Face Pulls. Mods: Set Timer A=3:00, P=1:00, C=6.',
+      'B & C Block: Athletes will ONLY PERFORM EITHER B or C Block. Get B Block group started while having C Block group warms up. Both groups will finish on the same timer. C Block: WU- 1x8 DB Hex Press, 1x5ea Walking Lunge, 1x8 Ring Face Pulls. Mods: Set Timer: A-3:00, P-1:00, C-6.',
     sections: [
       {
         exercises: [
@@ -8089,11 +8089,11 @@ Max Rounds in 20min
       },
     ],
   },
-  // ── May 21 (Thu) ────────────────────────────────────────────────
+  // ── May 21 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3244-3246)
   {
-    title: 'Hinge + Press + Full Body CC',
+    title: 'Hinge + Push + Full Body CC',
     coachInstructions:
-      'B Block: Encourage athletes to start light, focus on tempo/Range of Motion. 60s Rest between Rounds. WU- 1x8 BB Hip Thrust. C Block: Keep athletes moving here, quick block. WU- 1x8 Ring Rows, 1x6ea SA DB FP. D Block: MAX Rounds in 12min. Athletes can change focus from cardio (lighter, faster - 4/5 Rounds) to Strength (heavier, less rounds - 3/4 Rounds). Goal: 3-5 Rounds.',
+      'B Block: Encourage athletes to start light and focus on tempo/Range of Motion. 60s Rest between Rounds. WU- 1x8 BB Hip Thrust. C Block: Keep athletes moving here, quick block. WU- 1x8 Ring Rows, 1x6ea SA DB FP. D Block: MAX Rounds in 12min. Athletes can change the focus of this block from more cardio (by keeping weights lighter and moving quickly-4/5 Rounds) to Strength (going heavier and getting less rounds- 3/4 Rounds). goal: 3-5 Rounds. Mods: C Block: Ensure athletes are maintaining a Neutral Wrist on Ring Rows. Encourage athletes to challenge themselves on Ring Rows by increasing their angle.',
     sections: [
       {
         exercises: [
@@ -8158,11 +8158,11 @@ MAX Rounds 12min`,
       },
     ],
   },
-  // ── May 22 (Fri) ────────────────────────────────────────────────
+  // ── May 22 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3247-3250)
   {
-    title: 'Press + Two-Station Volume',
+    title: 'DB Incline Bench + Two-Station Volume',
     coachInstructions:
-      'B Block: WU-1x10 DB Incline Bench. C&D Block: EVERYONE starts on Station 1, completes 3 rounds then 90s to rotate to Station 2. Group people using similar weights on same bench (ex: This bench is for 30-45lbs). WU- Incline Row 1x10. E Block: Move Rowers to the front of the gym. Set Timer A=:30, P=:15, C=9, F=1:30. Mods: B Block: Athletes may progress to BB Incline Bench as needed. C&D Block: For classes >18, split group, some start at station 2 - benches occupied so perform Supermans on the floor.',
+      'B Block: WU-1x10 DB Incline Bench. C&D Block: EVERYONE will start on Station 1, complete their 3 rounds and then have 90s to Rotate to Station 2. Group people using similar weights on the same bench (ex: This bench is for 30-45lbs). WU- Incline Row 1x10. Mods: B Block: Athletes may progress to BB Incline Bench Press as needed. C&D Block: For classes larger than 18, Split the group and have some start at station 2- in this case the benches will be occupied and we will perform Supermans on the floor. Set Timer: A-:30, P-:15, C-9, F-1:30. E Block: Move Rowers to the front of the gym, for quick rotation time. For Classes Larger than 18 athletes can alternate between Bike and Rower. Set Timer: A-:30, P-:15, C-9, F-1:30.',
     sections: [
       {
         exercises: [
@@ -8254,7 +8254,7 @@ Rest
       },
     ],
   },
-  // ── May 23 (Sat) ────────────────────────────────────────────────
+  // ── May 23 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3251-3253)
   {
     title: 'Saturday Swoll or Aerobic',
     coachInstructions:
@@ -8312,8 +8312,8 @@ Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 2 Rounds`,
       {
         header: 'DOUBLE MAX ARM FARM',
         exercises: [
-          { letter: 'E1', name: 'Hammer Curl', scheme: '2 x MAX', trackWeight: true },
-          { letter: 'E2', name: 'Hammer Tricep Kickbacks', scheme: '2 x MAX', trackWeight: true },
+          { letter: 'E1', name: 'Hammer Curl', scheme: '2 x MAX @ MAX lb', trackWeight: true },
+          { letter: 'E2', name: 'Hammer Tricep Kickbacks', scheme: '2 x MAX @ MAX lb', trackWeight: true },
         ],
       },
       {
