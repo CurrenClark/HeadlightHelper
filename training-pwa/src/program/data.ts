@@ -10622,11 +10622,11 @@ Assault Bike
       },
     ],
   },
-  // ── Jun 29 (Mon) ────────────────────────────────────────────────
+  // ── Jun 29 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3357,3359,3360 — mapped from Jun 30 '25 Mon)
   {
     title: 'Blood Pumpin\' + Exp Sled CP',
     coachInstructions:
-      'B Block: Athletes will choose from ONE of the "Blood Pumpin" stations and all athletes will perform movement prep. C Block: Athletes should keep the same weight from their second working set of 10 to their MAX set, aiming for 8-12 reps. Reverse Flyes- have athletes keep weight light and focus on stability. Warm Ups- DB Incline Bench 1x8, DB Reverse Lunge 1x8ea. D Block: Exp Sled CP- Athletes should choose a weight they can travel 10yds with 4 pushes. Side Pillars are 1 side per round. Mods: D Block: Set Timer: A=:40, P=:20, C=16, F=N/A.',
+      'Points of Performance. Athletes will choose from ONE of the "Blood Pumpin" stations and all athletes will perform movement prep. C Block: Athletes should keep the same weight from their second working set of 10 to their MAX set, aiming for 8-12 reps. Reverse Flyes- have athletes keep weight light and focus on stability. Warm Ups- DB Incline Bench 1x8, DB Reverse Lunge 1x8ea. D Block: Exp Sled CP- Athletes should choose a weight they can travel 10yds with 4 pushes. Side Pillars are 1 side per round. Mods: D Block: Set Timer: A=:40, P=:20, C=16, F=N/A.',
     sections: [
       {
         exercises: [
@@ -10634,10 +10634,144 @@ Assault Bike
             letter: 'A',
             name: 'Blood Pumpin\'- 3min',
             scheme: 'For Completion',
-            detail: `Assault Bike 1:00, Speed Ladders 1:00 (2-Foot Runs x2, Ladder Buzzsaw x2, Icky Shuffle x2)`,
+            detail: `Assault Bike 1:00, Speed Ladders 1:00 (2-Foot Runs x2, Ladder Buzzsaw x2, Icky Shuffle x2)
+OR
+7/11 Run
+
+RPE of 6/10`,
             tag: 'For Completion',
             trackWeight: false,
           },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Push (upper) Movement Prep- 7min',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+5yd Inchworm
+10yd Bear Crawl (or 5ea Birddogs)
+20s Hollow Hold
+20ea Side Pillar
+5ea Dynamic HK Hip Flexor Stretch
+10 Bridges
+2x5 Push Ups
+10 Goodmornings
+5ea Reverse Lunges w/ Raise`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT PUSH- 15MIN',
+        exercises: [
+          { letter: 'C1', name: 'DB Incline Bench Press', scheme: '10, 10, MAX', trackWeight: true },
+          { letter: 'C2', name: 'DB Reverse Lunge', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C3', name: 'Bent Over Band Pull Apart', scheme: '3 x 15', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'All In One- 16min',
+            scheme: 'For Completion',
+            detail: `Explosive Sled Chest Press
+Band Lateral Walks
+Assault Bike
+Side Pillar
+
+40s W, 20s Rotate, 4 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'EXTRA CREDIT',
+        exercises: [
+          { letter: 'E', name: 'Hollow Holds', scheme: '2 x MAX s', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Jun 30 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3375-3377 — mapped from Jul 1 '25 Tue)
+  {
+    title: 'Blood Pumpin\' + Core Lift Hinge',
+    coachInstructions:
+      'Points of Performance. Athletes will choose from one of the "Blood Pumpin" stations and all athletes will perform movement prep. C Block: Have athletes focus on constant core and glute tension. Warm Ups- BB Hip Thrust 1x10. D Block: If Rowers back up, have athletes hop on a Assault Bike for 12/10/8/ or 6cals. Warm Ups- DB Incline Row 1x8, GHR Curls 1x10. E Block: Have athletes keep weights light and focus on stability. Modifications and Notes: D Block: Rower Meters goals based on 2minute sustained 500m Row Pace (250m: <1:50) (200m: 1:50-2:10) (150m: >2:10).',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Blood Pumpin\'- 3min',
+            scheme: 'For Completion',
+            detail: `Rower 1:00, Sled Pull or BW Walking Lunges 1:00
+OR
+Heavy Bags 1:00, Jump Rope 1:00
+
+RPE 6/10`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Pull (lower) Movement Prep- 6min',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband
+
+10ea TA Activation Marches
+5ea Ipsilateral Deadbugs
+5 4-Way Deadbugs
+5ea Worlds Greatest Stretch
+10 Bridges
+10ea Banded Lateral Walks
+10 Banded Good Mornings
+10 Banded Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT HINGE- 15MIN',
+        exercises: [
+          { letter: 'C1', name: 'BB Hip Thrust', scheme: '3 x 12', trackWeight: true },
+          { letter: 'C2', name: '4 Way Dead Bug', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'All In One- 15min',
+            scheme: 'For Time',
+            detail: `12 DB Incline Rows
+15 GHR Curls
+12 Ring Face Pulls
+250/200/ or 150m Row
+
+4 RFT
+15min Cap
+- Post time complete to leaderboard`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'SHOULDER STABILITY- 8MIN',
+        exercises: [
+          { letter: 'E', name: '3 Way Shoulder W/ BPA', scheme: '3 x 12', trackWeight: false },
         ],
       },
     ],
