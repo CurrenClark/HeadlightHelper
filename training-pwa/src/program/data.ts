@@ -8339,11 +8339,11 @@ Assault Bike
       },
     ],
   },
-  // ── May 25 (Mon) ────────────────────────────────────────────────
+  // ── May 25 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3254-3257)
   {
-    title: 'Squat/Hex Bar + Assault Bike Sprints',
+    title: 'HBBS + Go, Go, Go Bike Sprints',
     coachInstructions:
-      'B Block: HBBS or Goblet squats w/ 20s ea Side pillar. Start with 12-15 rep weight, work up. Drop weight for final burnout set. 60s Rest between sets. WU- HBBS 2x6. C&D Block: Split into 2 groups, Station 1 / Station 2, 5min MAX Rounds, 90s rotate. Goal 3 rnds. E Block: Stay on bike for 3 rounds of 10s W, 10s R, then 10s to switch. Once everyone completes 3 Rounds, repeat once more. Mods: C&D Set Timer A=5:00, P=1:30, C=2, F=N/A. E Block: (9min to complete) Set Timer A=:10, P=:10, C=3, F=:10.',
+      'B Block: Athlete may perform HBBS or Goblet squats w/ 20s ea Side pillar. Ensure athletes are starting using a weight they could do for 12-15 reps, then have them work up in weight. Drop weight for final burnout set. 60s Rest between sets. WU- HBBS 2x6. C&D Block: Split the class into 2 groups, one group will start on "Station 1" the other will start on "Station 2", they will have 5min to complete MAX Rounds at each station then have 90s to rotate stations (Goal 3 rnds). E Block: Athletes will stay on their bike for 3 rounds of 10s W, 10s R, then will have 10s to switch who is on the bike. Once everyone has completed their 3 Rounds, repeat once more. Mods: C&D Block: Set Timer: A-5:00, P-1:30, C-2, F-N/A. E Block: (9min to complete) Set Timer: A-:10, P-:10, C-3, F-:10.',
     sections: [
       {
         exercises: [
@@ -8416,11 +8416,11 @@ Up to 4 people per Bike
       },
     ],
   },
-  // ── May 26 (Tue) ────────────────────────────────────────────────
+  // ── May 26 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3258-3260)
   {
     title: 'Pull + Push + Full-CC',
     coachInstructions:
-      'B Block: Drop weight for Final set (use as burnout). Even if athletes are doing pushups from the knees challenge them to add some weight, unless pre-existing shoulder issues. Ensure hand/wrist/elbow positioning is locked in. WU-1x6ea SA DB Row, 1x8 Push Ups. C Block: Kneeling Knee Progression-Athletes may use Ring assisted or Band assisted variation. WU- 1x5ea Step Up, 1x5ea SL RDL. D Block: Athletes keep it light and quick on this block. 4 RFT- 15min cap. Mods: B Block: Push Up Progression- Barbell, Knees, Toes, Weighted.',
+      'B Block: Drop weight for Final set (use as burnout). Even if athletes are doing pushups from the knees I want to challenge them to add some weight, unless they have pre-existing shoulder issues. Ensure hand/wrist/elbow positioning is locked in. WU-1x6ea SA DB Row, 1x8 Push Ups. C Block: Keep athletes moving here, quick block. WU- 1x5ea Step Up, 1x5ea SL RDL. D Block: Have athletes keep it light and quick on this block. 4 RFT- 15min cap. Mods: B Block: Push Up Progression- Barbell, Knees, Toes, Weighted.',
     sections: [
       {
         exercises: [
@@ -8486,11 +8486,11 @@ Up to 4 people per Bike
       },
     ],
   },
-  // ── May 27 (Wed) ────────────────────────────────────────────────
+  // ── May 27 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3261-3264)
   {
     title: 'Aerobic Capacity / HIIT + Core Ladder',
     coachInstructions:
-      'B & C Block: Athletes ONLY PERFORM EITHER B or C Block. Set Timer for HIIT Group, Aerobic Capacity Group will Rotate at the same time as HIIT Group. Set Up Notes: Rowers to front of gym; Assault Bike off edge of carpet; Speed Ladders outside; 4 Ropes on Main floor. Set Timer A=:20, P=:10, C=8, F=1:00. E Block: 20-30-40, 40-30-20. Up and back Down the Ladder For Time.',
+      'B & C Block: Athletes will ONLY PERFORM EITHER B or C Block. Set Timer for HIIT Group, Aerobic Capacity Group will Rotate at the same time as HIIT Group. Mods: Set Up Notes: Rowers to the front of the gym; Assault Bike off the edge of the carpet; Speed Ladders outside; 4 Ropes on Main floor. Set Timer: A-:20, P-:10, C-8, F-1:00. E Block: 20-30-40, 40-30-20. Up and back Down the Ladder For Time.',
     sections: [
       {
         exercises: [
@@ -8577,11 +8577,11 @@ Up and back Down the Ladder For Time (8min cap)`,
       },
     ],
   },
-  // ── May 28 (Thu) ────────────────────────────────────────────────
+  // ── May 28 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3265-3267)
   {
-    title: 'Hip Thrust + Upper CC',
+    title: 'BB Hip Thrust + Full Body CC',
     coachInstructions:
-      'B Block: Encourage athletes to start light and focus on tempo/Range of Motion. 60s Rest between rounds. WU- 1x8 BB Hip Thrust. C Block: Limit ROM on KB Teapots to about 3" or just above the knee. Quick block. D Block: 30s Work, 15s Rotate, 3 Rounds. Mods: C Block: Maintain Neutral Wrist on High Rows. D Block: Front Rack Carry- Keep weight light enough to make 40yds in 30s. Set Timer: A=:30, P=:15, C=12, F=N/A.',
+      'B Block: Encourage athletes to start light and focus on tempo/Range of Motion. 60s Rest between rounds. WU- 1x8 BB Hip Thrust. C Block: Have athletes limit ROM on KB Teapots to about 3" or just above the knee. Keep athletes moving here, quick block. D Block: 30s Work, 15s Rotate, 3 Rounds. Mods: C Block: Ensure athletes are maintaining a Neutral Wrist on High Rows. D Block: Front Rack Carry- Keep weight light enough they can make it 40yds in the 30s. Set Timer: A-:30, P-:15, C-12, F-N/A.',
     sections: [
       {
         exercises: [
@@ -8646,11 +8646,11 @@ KB Front Rack Carry
       },
     ],
   },
-  // ── May 29 (Fri) ────────────────────────────────────────────────
+  // ── May 29 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3268-3271)
   {
-    title: 'Incline Bench + Two-Station + Team Sleds',
+    title: 'DB Incline Bench + Upper/Core + Team Sleds',
     coachInstructions:
-      'B Block: Athletes should aim for no more than 12 reps on their MAX set. WU-1x10 DB Incline Bench. C Block: Rows- pick a challenging weight you could do 10 reps with. EVERYONE starts on Station 1 then 90s to Rotate to Station 2. D Block: Up to 5 people per sled. Teams choose from: 15lbs, 25lbs, 45lbs, or 90lbs. 6min MAX Yards. Have teams record total Yards in NE Corner in Chalk. Mods: B Block: Athletes may progress to BB Incline Bench. C Block: For classes >18, split, some start at station 2 (benches occupied, perform ISO Supermans on floor). Set Timer: A=:30, P=:15, C=9, F=1:30. E Block: Move Rowers to front of gym. For Classes >18 alternate Bike/Rower.',
+      'B Block: Athletes should aim for no more than 12 reps on their MAX set. WU-1x10 DB Incline Bench. C Block: Rows- pick a challenging weight you could do 10 reps with. EVERYONE will start on Station 1 and then have 90s to Rotate to Station 2. D Block: Up to 5 people per sled. Teams get to choose from the following weights: 15lbs, 25lbs, 45lbs, or 90lbs. 6min MAX Yards. -Have athletes record their Teams total Yards in the NE Corner of the gym in Chalk. Mods: B Block: Athletes may progress to BB Incline Bench Press as needed. C Block: For classes larger than 18, Split the group and have some start at station 2- in this case the benches will be occupied and we will perform ISO Supermans on the floor. Set Timer: A-:30, P-:15, C-9, F-1:30.',
     sections: [
       {
         exercises: [
@@ -8727,11 +8727,11 @@ Teams can choose from following weights: 15lbs, 25lbs, 45lbs, or 90lbs
       },
     ],
   },
-  // ── May 30 (Sat) ────────────────────────────────────────────────
+  // ── May 30 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3272-3274)
   {
     title: 'Saturday Swoll or Aerobic',
     coachInstructions:
-      'Athletes Choose either Swoll Saturday or Aerobic Capacity. Athletes start on either B Block or C Block, then perform D and E Block Together.',
+      'Athletes will Choose either Swoll Saturday or Aerobic Capacity. Athletes will start on either B Block or C Block, then perform the D and E Block Together.',
     sections: [
       {
         exercises: [
@@ -8785,8 +8785,8 @@ Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 2 Rounds`,
       {
         header: 'DOUBLE MAX ARM FARM',
         exercises: [
-          { letter: 'E1', name: 'SA Supinated Bicep Curl', scheme: '2 x MAX', trackWeight: true },
-          { letter: 'E2', name: 'Band Tricep Pushdown', scheme: '2 x MAX', trackWeight: true },
+          { letter: 'E1', name: 'SA Supinated Bicep Curl', scheme: '2 x MAX @ MAX lb', trackWeight: true },
+          { letter: 'E2', name: 'Band Tricep Pushdown', scheme: '2 x MAX @ MAX lb', trackWeight: true },
         ],
       },
       {
