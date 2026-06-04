@@ -9111,11 +9111,11 @@ MAX Rounds 10min`,
       },
     ],
   },
-  // ── Jun 5 (Fri) ────────────────────────────────────────────────
+  // ── Jun 5 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3288-3291)
   {
-    title: 'Press + Pull + MB Toss Relay',
+    title: 'DB Incline Bench + MB Toss Relay',
     coachInstructions:
-      'B Block: Athletes should choose a weight they can perform between 8-15 reps. Athletes should get no more than 10 reps on final set. WU-1x10 DB Incline Bench. D Block: Up to 4 people per team. Teams of 4 Race. First person performs 40yd Chest Press Throw, then 15 Suitcase Crunches while next member begins. Every member completes 3 times through. Every team besides the winners owe 20 Push Ups.',
+      'B Block: Athletes should choose a weight that they can perform between 8-15 reps. Athletes should get no more than 10 reps on final set. WU-1x10 DB Incline Bench. D Block: Up to 4 people per team. Mods: B Block: Athletes may progress to BB Incline Bench Press as needed. C Block: Have athletes limit ROM on KB Teapots to about 3" or just above the knee. D Block: If workout is running too long, cut to 2 Rounds. Teams of 4 Race. First person will perform there 40yd Chest Press Throw, and then proceed to their 15 Suitcase Crunches while the next member begins their Chest Press Throw, other to members of the team are resting. Every member of the team will complete this 3 times through. Every team besides the winners owe 20 Push Ups.',
     sections: [
       {
         exercises: [
@@ -9182,11 +9182,11 @@ MAX Rounds 10min`,
       },
     ],
   },
-  // ── Jun 6 (Sat) ────────────────────────────────────────────────
+  // ── Jun 6 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3292-3294)
   {
     title: 'Saturday Swoll or Aerobic',
     coachInstructions:
-      'Athletes will Choose either Swoll Saturday or Aerobic Capacity. Athletes will start on either B Block or C Block, then perform D and E Block Together.',
+      'Athletes will Choose either Swoll Saturday or Aerobic Capacity. Athletes will start on either B Block or C Block, then perform the D and E Block Together.',
     sections: [
       {
         exercises: [
@@ -9241,7 +9241,7 @@ Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 2 Rounds`,
         header: 'DOUBLE MAX ARM FARM',
         exercises: [
           { letter: 'E1', name: 'Eccentric Hammer Curl', scheme: '2 x 8', trackWeight: true },
-          { letter: 'E2', name: 'Ring Tricep Extension', scheme: '2 x 12', trackWeight: false },
+          { letter: 'E2', name: 'Ring Tricep Extension', scheme: '2 x 12 @ MAX lb', trackWeight: true },
         ],
       },
       {
@@ -9267,11 +9267,11 @@ Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 2 Rounds`,
       },
     ],
   },
-  // ── Jun 8 (Mon) ────────────────────────────────────────────────
+  // ── Jun 8 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3295-3297)
   {
-    title: 'HZ Press + CG Bench + Bag/Ball/Bike Triangle',
+    title: 'CG Bench Press + Bag, Ball, Bike & Bermuda Triangle',
     coachInstructions:
-      'B Block: Start with weight for 12 reps and add weight as reps go down. WU- 2x5 CG Bench Press, 1x8 BPA. C Block: Encourage athletes to challenge SL Squat by lower box or add weight. WU- 1x8ea SL LM HT, 1x5ea SL Squat. D Block: Keep it Quick. 10s Work, 10s Rest, 3 Rounds, 45s to Rotate Stations. Mods: C Block: Athletes can sub Rollouts for Ring Fallouts. D Block: Set Timer A=:10, P=:10, C=3, F=:45.',
+      'B Block: Have athletes start with a weight they can do for 12 reps and add weight as reps go down. WU- 2x5 CG Bench Press, 1x8 BPA. C Block: Encourage athletes to challenge their SL Squat by going to a lower box than usual or add weight. WU- 1x8ea SL LM HT, 1x5ea SL Squat. D Block: Keep it Quick. 10s Work, 10s Rest, 3 Rounds, 45s to Rotate Stations. Mods: C Block: Athletes can sub Rollouts for Ring Fallouts. D Block: Keep them moving quick here. Set Timer: A-:10, P-:10, C-3, F-:45.',
     sections: [
       {
         exercises: [
@@ -9331,11 +9331,11 @@ Core Triangle (Rnd 1: Mountain Climbers, Rnd 2: Suitcase Crunches, Rnd 3: Ab Bik
       },
     ],
   },
-  // ── Jun 9 (Tue) ────────────────────────────────────────────────
+  // ── Jun 9 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3298-3300)
   {
-    title: 'Hinge + Calves + Partner Core',
+    title: 'Eccentric Hamstring + KB Sumo + Partner Core',
     coachInstructions:
-      'B Block: Eccentric Hamstrings- Encourage athletes to challenge time under tension, shoot for 4s descent. KB Sumo DL- Keep weight Light and focus on controlled hip drive. 60s Rest between Sets. WU- 1x8 KB Sumo DL. C Block: Lateral Box Step down- athletes with pre-existing knee issues may want to start with Plate step downs. Progress Pillar to Pillar Body Saw as needed. WU- 1x5ea Step down. D Block: One partner completes Pallofs, other partner in Monster hold as long as it takes them to finish. Partners can take a quick breather while Pallof switches sides. 4 RFT 8min cap.',
+      'B Block: Eccentric Hamstrings- Encourage athletes to challenge their time under tension, shoot for 4s descent. KB Sumo DL- Keep weight Light and focus on controlled hip drive. 60s Rest between Sets. WU- 1x8 KB Sumo DL. C Block: Lateral Box Step down- athletes with pre-existing knee issues may want to start with Plate step downs. Have athletes progress Pillar to Pillar Body Saw as needed. WU- 1x5ea Step down. D Block: One partner will complete their Pallofs and the other partner will be in a Monster hold for as long as it takes them to finish. Partners can both take a quick breather while Pallof switches sides. 4 RFT 8min cap. Mods: D Block: Set Timer: A-:20, P-:10, C-8, F-N/A.',
     sections: [
       {
         exercises: [
@@ -9397,9 +9397,11 @@ Monster Hold
       },
     ],
   },
-  // ── Jun 10 (Wed) ────────────────────────────────────────────────
+  // ── Jun 10 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3301-3303)
   {
     title: 'Hybrid Athlete + Show Stopper',
+    coachInstructions:
+      'A Block: Have athletes aim for no more than 2 minutes a station. B Block: Zott\'s Curls- MAX reps should be no more than 15 reps and no less than 8. Ring Tricep Extensions- can be modified to Banded SA Kickbacks for athletes with pre-existing elbow issues. Mods: B Block: Athletes should choose their Bike calories based on their MAX Rpms: 30cal= 110+ rpms, 25cal= 90-110 rpms, 20cal= 80-90 rpms, 15cal= <80 rpms. Load the Sleds with the following weights: 15lbs, 25lbs, 45lbs, or 90lbs.',
     sections: [
       {
         exercises: [
