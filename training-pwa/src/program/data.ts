@@ -8815,11 +8815,11 @@ Rower
 ]
 
 const JUNE: ProgramDay[] = [
-  // ── Jun 1 (Mon) ────────────────────────────────────────────────
+  // ── Jun 1 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3275-3278)
   {
-    title: 'Squat/Hex Bar + Bob and Weave',
+    title: 'HBBS + Bob and Weave',
     coachInstructions:
-      'B Block: Athletes may perform HBBS or Goblet squats w/ 20s ISO Pallof Press ea side. Start with weight for 12-15 reps, work up. Drop 10lbs for Second MAX set - technical Failure is failure - then add weight back for final set. MAX Reps should be no less than 8 reps and no more than 15. 60s Rest between sets. WU-2x6. C Block: WU- 1x8ea SL HT. Mods: D Block: (10min to complete) Classes >12 have extra athletes on Bags perform MB Chest pass into Pillar. Classes >18 Extra athletes on Rowers can use Bikes. Set Time: A=:45, P=:15, C=2, F=1:00.',
+      'B Block: Athlete may perform HBBS or Goblet squats w/ 20s ISO Pallof Press ea side. Ensure athletes are starting using a weight they could do for 12-15 reps, then have them work up in weight. Drop 10lbs for the Second MAX set- technical Failure is failure -then have them add the weight back on for the final set. MAX Reps should be no less than 8 reps and no more than 15. 60s Rest between sets. WU-2x6. C Block: WU- 1x8ea SL HT. Mods: D Block: (10min to complete) Classes Larger than 12 have extra athletes on Bags perform MB Chest pass into Pillar. Classes Larger than 18 Extra athletes on Rowers can use Bikes as well and Extra athletes on Bags will perform MB Chest Pass into Pillar. Set Time: A-:45, P-:15, C-2, F-1:00.',
     sections: [
       {
         exercises: [
@@ -8884,7 +8884,7 @@ Rower (>18 athletes can use Bike or Rower)
       },
     ],
   },
-  // ── Jun 2 (Tue) ────────────────────────────────────────────────
+  // ── Jun 2 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3279-3281)
   {
     title: 'Pull + Hinge + Full-CC',
     coachInstructions:
@@ -8953,11 +8953,11 @@ Rower (>18 athletes can use Bike or Rower)
       },
     ],
   },
-  // ── Jun 3 (Wed) ────────────────────────────────────────────────
+  // ── Jun 3 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3282-3284)
   {
     title: 'Aerobic Capacity + Full Body CC',
     coachInstructions:
-      'B & C Block: Athletes ONLY PERFORM EITHER B or C Block. Get B Block group started while C Block warms up. Both groups finish on same timer. C Block: WU- 1x8 DB Hex Press, 1x5ea Walking Lunge, 1x8 Ring Face Pulls. Mods: B Block: Set Timer A=1:00, P=:30, C=12.',
+      'B & C Block: Athletes will ONLY PERFORM EITHER B or C Block. Get B Block group started while having C Block group warms up. Both groups will finish on the same timer. C Block: WU- 1x8 DB Hex Press, 1x5ea Walking Lunge, 1x8 Ring Face Pulls. Mods: B Block: Set Timer: A-1:00, P-:30, C-12.',
     sections: [
       {
         exercises: [
@@ -9043,9 +9043,9 @@ Max Rounds in 18min
       },
     ],
   },
-  // ── Jun 4 (Thu) ────────────────────────────────────────────────
+  // ── Jun 4 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3285-3287)
   {
-    title: 'Hinge + Pull',
+    title: 'BB Hip Thrust + Pull + Full Body CC',
     coachInstructions:
       'B Block: Encourage athletes to start light and focus on tempo/Range of Motion. TECHNICAL FAILURE IS FAILURE- have athletes keep weight the same for set 1 and 2 and then drop weight for final set, if set 2 was less than 12. 60s Rest between Sets. WU- 1x8 BB Hip Thrust. C Block: WU- 1x8 SA Rows, 1x6 DB Hex Press. D Block: Goal Rounds: 2-3. MAX Rounds in 10min. Mods: C Block: Ensure athletes are maintaining a Neutral Wrist on Rows.',
     sections: [
