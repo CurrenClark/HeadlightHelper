@@ -19698,6 +19698,136 @@ Walking Mobility
       },
     ],
   },
+  // ── Nov 10 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3744-3746 — mapped from Nov 11 '25 Tue)
+  {
+    title: 'Cluster Incline DB Bench Press + SA Landmine Row + Shoulder-Smith',
+    coachInstructions:
+      "Points of Performance. B Block: Athlete's get to choose their approach today, they will have 15min to get as many sets of Cluster Press and Band Pull-Aparts as they would like depending on their goals. If athletes want to focus on STRENGTH: 2-4 heavier sets. If athletes want to focus on CAPACITY/Endurance: 3-5 lighter sets. Warm ups: Cluster Press 1x3. C Block: Ensure athletes are keeping a strong hinge posture on SA Landmine Rows. Warm ups: Landmine Row 1x8ea, HK SA Lat Pull 1x10ea. D Block: Have athletes keep weights light and focus on shoulder stability. Modifications and Notes B Block: Athletes with shoulder issues may perform DB Hex Press or Push Ups for 3x10. C Block: Athletes with pre-existing back issues can sub SA Landmine Rows for box Supported SA DB Row. D Block: 8min Cap.",
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Press',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat, Miniband, Light Dumbbell for HK OH Press
+
+30s Pillar
+5ea Plank Shoulder Taps
+20s ea Side Pillar
+10YD Inchworms
+10 Mini Band OH Press
+10 Mini Band Chest Press
+7 HK SA DB OH Press
+7 DB Scap Retractions
+5 Eccentric Pushups
+5 Good Mornings
+5ea Hip Airplanes`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: '15MIN STRENGTH OR CAPACITY ATHLETE CHOICE',
+        exercises: [
+          { letter: 'B1', name: 'Cluster Incline DB Bench Press', scheme: '1 x 3', trackWeight: true },
+          { letter: 'B2', name: 'SA Band Pull Aparts', scheme: '1 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SA Landmine Row', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C2', name: 'HK SA Band Lat Pull', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C3', name: 'Hollow Rock', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Shoulder-Smith',
+            scheme: 'For Completion',
+            detail: `12 Band Pull Aparts
+20yds ea Bottoms Up KB Carry
+6 Eccentric MA Lateral Raises
+
+Max Rounds in 8min`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Nov 11 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3747-3750 — mapped from Nov 12 '25 Wed)
+  {
+    title: 'Sled Sprint + Ring Row + Renegade Row + KB Deadlift',
+    coachInstructions:
+      "Points of Performance. B Block- E Block: 5 mins to finish each ladder. 10 points for each finished ladder. Teams of 3 at different stations. See Modifications and Notes if there are more than 16 athletes. B Block- Have athletes start a little lighter than they think if they've never done this workout before. Add one plate per 20yds then subtract after 5 down and backs (100yds) 200yds total. (Start with a plate, End with an empty sled). 5, 10, 15, 25, 45 Lbs (the plate that is added). C Block- Ring Rows- Progress athletes who are able to pull ups instead of ring rows. Push Ups- Progress to weighted, sub bar or bench elevated. D Block- Renegade Rows- sub SA DB Row for athletes with wrist issues. Reps are for EACH Side. V-Ups- sub Reverse Crunches or Suitcase Crunches as necessary. E Block- Use DB's for Farmer Carry since KB's will be used for Deadlifts and DB's will be used for Renegade Rows. F Block 6:00 Cap. 10 points under 3min, 8 points under 4min, 6 points under 4.5, 2 points under 5min, 1 point for finishing. If you can't make a team of 3, make a team of 4 OR if they are super heavy hitters, go with a team of 2. Modifications and Notes: B-E Blocks: Set Timer: A-5:00, P-2:30, C-4, F-N/A. B Block- If more than 16 athletes, sleds will be limiting factor, so have the extra athlete perform the following row meters for time: Fastest Rowers- 1300 meters (1:45 pace), Fast Rowers- 1200 meters (2:05 pace), Good Rowers- 1100 meters (2:16 pace), Moderate Rowers- 1000 meters (2:30 pace).",
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up TB',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mini Band
+
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+5ea Birddogs
+5ea Contralateral Deadbugs
+10 Floor Slides
+10 Bridges
+10 Good Mornings
+10 Squats
+5ea Reverse Lunge w/ Raise
+10 Mini Band Chest Press
+Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 1 Round`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B', name: 'Sled Sprint', scheme: '10 x 20 yds', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Ring Row', scheme: '12, 9, 6, 3', trackWeight: false },
+          { letter: 'C2', name: 'Pull Ups', scheme: '12, 9, 6, 3', trackWeight: false },
+          { letter: 'C3', name: 'Push Up', scheme: '24, 18, 12, 6', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'Renegade Row', scheme: '5, 10, 15', trackWeight: true },
+          { letter: 'D2', name: 'V-Ups', scheme: '10, 15, 20', trackWeight: false },
+          { letter: 'D3', name: 'Reverse Crunch', scheme: '10, 15, 20', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'E1', name: 'KB Deadlift', scheme: '12, 16, 20', trackWeight: true },
+          { letter: 'E2', name: 'Farmer Carry', scheme: '3 x 40 yds', trackWeight: true },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F', name: 'Supine Belly Breaths', scheme: '1 x 60', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const DECEMBER: ProgramDay[] = []
