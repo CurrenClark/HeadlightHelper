@@ -13876,6 +13876,250 @@ Band Distraction Ankle Mob x 15ea`,
       },
     ],
   },
+  // ── Aug 10 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3500-3503 — mapped from Aug 11 '25 Mon)
+  {
+    title: 'HBBS + Happy Little Intervals',
+    coachInstructions:
+      'Points of Performance. B Block: Athlete may perform HBBS or Goblet squats w/ Deadbugs. Ensure athletes are starting using a weight they could do for 12-15 reps, then have them work up in weight. 60s Rest between sets. WU-2x6. C&D Block: Split the class into 2 groups, one group will start on "Station 1" the other will start on "Station 2", they will have 5min to complete MAX Rounds at each station then have 90s to rotate stations. Goal: 3-4 rnds. E Block: For Classes larger than 12- have extra athletes alternate between Jab Sprints and Battle Rope Waves. Athletes will stay at their station for all 3 Rounds before rotating. Modifications and Notes: C&D Block: Set Timer: A=5:00, P=1:30, C=2, F=N/A. E Block: Set Time: A=:15, P=:15, C=3, F=:45.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Squat/Hex Bar',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband for walks, 5-10lb weight for Steering Wheel Squats
+
+20s TA Activation
+5 Squat Rock backs
+5ea Adductor Rock backs
+5ea CL Dead bugs
+5 4-Way Dead bugs
+5ea World's Greatest Stretch
+10 Glute Bridges
+5ea Hip Airplanes
+5 Banded Good mornings
+5 Banded Squats
+10ea Banded Lateral Walks
+10 Steering Wheel Squats (10lb max)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B', name: 'High Bar Back Squat', scheme: '3 x 10', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STATION 1',
+        exercises: [
+          { letter: 'C1', name: 'Banded 1 1/4 Squat', scheme: '1 x 6', trackWeight: false },
+          { letter: 'C2', name: 'Band Lateral Walks', scheme: '1 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STATION 2',
+        exercises: [
+          { letter: 'D1', name: 'HK Suitcase Hold', scheme: '1 x 20s', trackWeight: true },
+          { letter: 'D2', name: 'Leg Lifts', scheme: '1 x 15', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Happy Little Intervals',
+            scheme: 'For Calories',
+            detail: `Jab Sprints
+Assault Bike
+MB Chest Pass Rotation
+
+15s Work, 15s Rest, 3 Rounds, 45s Rotation
+-Post total Assault Bike cals to Leaderboard`,
+            tag: 'For Calories',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'F', name: 'Power Athlete Cool Down', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Aug 11 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3504-3506 — mapped from Aug 12 '25 Tue)
+  {
+    title: 'SA DB Row + Floor Press/Flies + Full-CC',
+    coachInstructions:
+      'Points of Performance. B Block: Build up weight as they go. WU-1x6ea SA DB Row. C Block: Kneeling Knee Progression-Athletes may use Ring assisted or Band assisted variation. WU- 1x8ea SL RDL. D Block: Athletes will have 60s at each station to complete their work and move to the next station. Modifications and Notes: If Workout is running way too long, cut D Block to 2 Rounds. D Block: Set Timer: A=1:00, P=0:00, C=15, F=N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Conditioning',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, KB for Pull through and Rows
+
+30s Pillar
+5ea Plank w/shoulder taps
+5ea DB Pull Through
+10 Miniband front lifts
+10 Miniband Chest Press
+5ea Reverse Lunge w/ Leg Raise
+
+2 Rounds
+10 Ring Rows
+8 Zottman Curls
+8 Good Mornings`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'SA DB Row', scheme: '4 x 8', trackWeight: true },
+          { letter: 'B2', name: 'DB Floor Press/Flies', scheme: '4 x 12', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SL RDL', scheme: '3 x 12', trackWeight: true },
+          { letter: 'C2', name: 'Kneeling Knee Extension Progression', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Full-CC',
+            scheme: 'For Completion',
+            detail: `40yd Sled Sprint
+MAX Push Ups
+8ea SS Goblet Squats
+40yd Farmer Carry
+Rest
+
+3 Rounds
+Athletes have 60s to complete the station and get to the next
+Set Timer: A=1:00, P=0:00, C=15, F=N/A`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'E1', name: 'Band Shoulder Mobility', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Aug 12 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3507-3509 — mapped from Aug 13 '25 Wed)
+  {
+    title: 'Aerobic Capacity + Full Body CC + Core Crumper',
+    coachInstructions:
+      'Points of Performance. B & C Block: Athletes will ONLY PERFORM EITHER B or C Block. Get B Block group started while having C Block group warms up. Both groups will finish on the same timer. C Block: WU- 1x8 DB Hex Press, 1x5ea Walking Lunge, 1x8 Ring Face Pulls. Modifications and Notes: Set Timer: A=3:00, P=1:00, C=6.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Condo/Full Body',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat
+
+2:00 Bike/Jump Rope/or 7/11 Run
+then
+Coach Led Quick Feet Circuit
+
+5ea Kneeling T-Spine Rotation
+20s ea Side Pillar
+15s ea Pigeon Stretch
+5ea Plank w/ Shoulder Tap
+8 Push Ups
+10 Bridges
+10 Goodmornings
+5ea Split Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Aerobic Capacity',
+            scheme: 'For Meters',
+            detail: `Assault Bike
+Rower
+Mixed Carry
+
+3:00 Work, 1:00 Rotate, 2 Rounds
+-Post Total Meters Rowed to Leaderboard`,
+            tag: 'For Meters',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Full Body CC',
+            scheme: 'For Rounds',
+            detail: `12 DB Hex Press
+12 Ring Face Pulls
+10ea 30-Degree Walking Lunge
+25ea Heel Touches
+
+Max Rounds in 20min
+-Post Rounds completed to Leaderboard`,
+            tag: 'For Rounds',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Core Crumper',
+            scheme: 'For Completion',
+            detail: `10 Suitcase Crunches
+30s Hollow Hold
+10ea KB Teapots
+
+3 RFT 6min cap`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Coach Discretion Cool-Down',
+            scheme: 'For Completion',
+            detail: `You may use the Cool-down below or tackle any limitations you saw during the session`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 const SEPTEMBER: ProgramDay[] = []
