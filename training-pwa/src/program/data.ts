@@ -21397,6 +21397,236 @@ MAX V-Ups
       },
     ],
   },
+  // ── Dec 7 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3820-3822 — mapped from Dec 8 '25 Mon)
+  {
+    title: 'Bulgarian Split Squat + Capacity CC + Sled Relay',
+    coachInstructions:
+      'Points of Performance. Workout Framing: Work capacity. B Block: BSS Rx weight: 10-25% bodyweight per arm. Warm up: BSS-1x4. C Block: Encourage constant movement and high intensity. Warm up: Ring Row-1x5; SL GHR-1x3ea. Modifications and Notes: B Block: Use low boxes (1/2 tibia height) for athletes w/back issues. C Block: Athletes can modify Pillar KB Slide Out to Pillar Reach. Set up notes: Move bikes in front of heavy bags to allow more room on carpet for Pillar KB Slide Outs. D Block: Athletes will push the sled 20 yards and hand off to the next teammate in line; if more than 16 athletes, teams of 5 work great as well. Set Timer: A-6:00, P-:N/A, C-1, F-N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Hip Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, KB for Goblet Rev lunge
+
+(Split Class into 2 Stations)
+
+Station 1-Hip Release
+10ea Worlds Greatest Stretch
+15s ea Posterior Hip Stretch
+1 Round
+
+Station 2- Glute/core Activation
+5ea SL Bridges
+5 Bridges
+8 4-Way Deadbugs
+2 Rounds
+
+(Everyone Together)
+5 Push Ups
+5ea Lateral Lunge
+5ea Goblet Reverse Lunges
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'UNILATERAL LOWER',
+        exercises: [
+          { letter: 'B1', name: 'Bulgarian Split Squat', scheme: '3 x 12', trackWeight: true },
+          { letter: 'B2', name: 'Dragonflies', scheme: '3 x 8', trackWeight: false },
+          { letter: 'B3', name: 'Prone Plate Press', scheme: '3 x 10', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Capacity CC',
+            scheme: 'For Time',
+            detail: `10 Ring Rows
+8ea SL GHR Curls
+10ea Pillar KB Slide Out
+20 yds SA Front Rack Carry
+
+3 RFT 12min cap`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Sled Relay',
+            scheme: 'For Completion',
+            detail: `Team of 4
+MAX Sled yards
+5 minutes`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Dec 8 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3823-3825 — mapped from Dec 9 '25 Tue)
+  {
+    title: 'Barbell Floor Press + Capacity CC + Arnold Arms',
+    coachInstructions:
+      'Points of Performance. Workout Framing: Pressing strength; Work capacity. B Block: Ensure athletes have spotter for BB Floor Press. BB floor press: 1st set 10 reps moderately difficult; 2nd set MAX reps (12-15 rep range) with same weight; 3rd set MAX reps with same weight. Warm up: Floor Press-1x8, DB Reverse Fly-1x6. C Block: Keep athletes moving and keep heart rates up. Warm up: Crossover Step Up-1x3ea; Bench Pullovers-1x3. D Block: Cue full elbow extension on Incline bench Curls. Modifications and Notes: B Block: Athletes w/shoulder issues can perform DB Floor Bench Press or Push Ups instead of BB Floor Press. Groups of 2 or 3; Group of 3 exercise order: Floor Press→Reverse Fly→Spotter. D Block: Adjust time CAP based on time remaining.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Shoulder Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Full Size band
+
+1:00 Band Shoulder Mobility
+8 OH Rockbacks
+5ea Kneeling lat Stretch
+5ea Birddogs
+30s Pillar
+2x5 Push Ups
+10 Goodmornings
+5ea SL RDL
+10 Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Barbell Floor Press', scheme: '10, MAX, MAX', trackWeight: true },
+          { letter: 'B2', name: 'Incline Bench Reverse Flyes', scheme: '3 x 12', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Capacity CC',
+            scheme: 'For Rounds',
+            detail: `15 MB Squat to Throw
+10 Bench Pull Overs
+10ea Banded Russian Twists
+8ea Crossover Step Up
+8ea Plank Pull Through
+
+MAX Rounds in 15 min`,
+            tag: 'For Rounds',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Arnold Arms',
+            scheme: 'For Completion',
+            detail: `10 Incline Bench DB Curl
+MAX Banded Triceps Press down
+
+3-4 Rounds
+6 Min CAP`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Dec 9 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3826-3828 — mapped from Dec 10 '25 Wed)
+  {
+    title: 'Aerobic Capacity + Bullet Proof Body',
+    coachInstructions:
+      'Points of Performance. Workout Framing: If athletes are beat up from the week encourage them to stay in zone 2 to promote recovery; athletes who are ready to go can push themselves to zone 3 and zone 4. Modification and notes.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Condo/Full Body #2',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat
+
+(Everyone together)
+2:00 Bike/Jump Rope/or Rower
+or
+Coach Led Quick Feet Circuit
+
+5ea Kneeling T-Spine Rotation
+20s ea Side Pillar
+15s ea Pigeon Stretch
+5ea Plank w/ Shoulder Tap
+
+(Split class into 2 stations)
+Station 1
+8 Push Ups
+10 Bridges
+2 Rounds
+
+Station 2
+10 Ring Rows
+5ea Split Squats
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Aerobic Capacity',
+            scheme: 'For Completion',
+            detail: `Row 300/250/200/175/150 meters
+Bike 18/15/12/7 calories
+MAX Rounds- 5ea MB Rotational Throw
+MAX Rounds- 5ea Mountain Climbers, 5 Push Ups, 5 Squat or Squat Jumps
+1 min W, 1 min Rotate, 3 rounds
+90 sec rest/round`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Bullet Proof Body',
+            scheme: 'For Completion',
+            detail: `8 DB Floor Fly
+15ea Single Leg Glute Bridge
+15 Banded Ankle Dorflexion
+10 Scap Wall Slides
+
+2-3 rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D', name: 'Power Athlete Cool Down 2', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 export const MONTH_NAMES = [
