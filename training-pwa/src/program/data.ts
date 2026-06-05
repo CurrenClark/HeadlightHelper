@@ -15481,6 +15481,245 @@ MAX Rounds in 25min`,
       },
     ],
   },
+  // ── Sept 3 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3567-3570 — mapped from Sept 4 '25 Thu)
+  {
+    title: 'DB Alternating Incline Row + Chin Ups + Shoulder Holder',
+    coachInstructions:
+      'Points of Performance. B Block: ATHLETES WILL ONLY PERFORM ONE- Either Alternating Incline Row OR Chin Ups. Have athletes start with a weight they can get between 8-12 reps with TECHNICAL FAILURE IS FAILURE. MAX Reps should be no less than 8 reps and no more than 15. 60s Rest between sets. WU- 1x8ea Alt Incline Row or 1x3 Ring Floor Chin Ups. C&D Block: Split the class into 2 groups, one group will start on "Station 1" the other will start on "Station 2", they will have 7min to complete MAX Rounds at each station then have 90s to rotate stations (Goal 3 rnds). Keep them moving here, quick block. E Block: Keep it Light and Tight. Modifications and Notes: B Block: ATHLETES ONLY PERFORM ONE either incline Row or Chin Ups. If athletes can perform more than 8 body weight chins ups, suggest they add weight via weight belt or Med Ball. C&D Block: Set Timer: A=7:00, P=1:30, C=2, F=N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Conditioning',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, KB for Pull through and Rows
+
+30s Pillar
+5ea Plank w/shoulder taps
+5ea DB Pull Through
+10 Miniband front lifts
+10 Miniband Chest Press
+5 Good Mornings
+5ea Scap Retractions
+5ea SA Rows
+5ea Reverse Lunge w/ Leg Raise
+8 Zottmon Curls`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Alternating Incline Row', scheme: '8, 8, MAX', trackWeight: true },
+          { letter: 'B2', name: 'Chin Ups', scheme: '8, 8, MAX', trackWeight: false },
+          { letter: 'B3', name: 'Leg Lifts', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Push Up', scheme: '1 x 8', trackWeight: false },
+          { letter: 'C2', name: 'Roller Wall Slides', scheme: '1 x 6', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'Incline Bench Reverse Flyes', scheme: '1 x 10', trackWeight: true },
+          { letter: 'D2', name: 'Hollow Rock', scheme: '1 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Shoulder Holder',
+            scheme: 'For Time',
+            detail: `12ea side SA Band Internal Rotations
+15s ISO Miniband External Rotation
+12 Prone Plate Press
+
+3 RFT`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: 'Band Shoulder Mobility', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'F2', name: '3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Sept 4 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3571-3573 — mapped from Sept 5 '25 Fri)
+  {
+    title: 'DB FFE Split Squat + Ocean Traverse',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes should aim for 6-10 reps on their MAX set, drop 5-10lbs for their final set of 12. WU-1x6ea FFE SS. C Block: WU-1x8 DB Z-Press, 1x5ea SL GHR Curl. D Block: 15s Work, 15s to switch rower, 3 Rounds. Modifications and Notes: B Block: Athletes with pre-existing knee issues may perform step up or Split squats in place of FFE SS. C Block: Foam Roller Figure 8\'s- Athletes can use a Roller or progress to a light Dumbbell (5-10lbs). D Block: Set Timer: A=:15, P=:15, C=12, F=N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Lunge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+5ea HK Hip Flexor Stretch
+5ea Plank w/ Shoulder tap
+5ea CL Deadbugs
+20s ISO Glute Bridge
+3ea Birddogs w/ Ankle Circles
+2x5 Push Ups
+20s ea ISO Airplane
+5ea Lateral Lunge
+5ea SL RDL
+10ea Bodyweight Split Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB FFE Split Squat', scheme: '12, MAX, 12', trackWeight: true },
+          { letter: 'B2', name: 'SA KB Row', scheme: '3 x 10', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'DB Z-Press', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C2', name: 'SL GHR Curls', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C3', name: 'Foam Roller Figure 8s', scheme: '3 x 8', trackWeight: false },
+          { letter: 'C4', name: 'Bench Adduction', scheme: '3 x 8', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Ocean Traverse',
+            scheme: 'For Meters',
+            detail: `4 Person Teams
+
+Rower
+
+15s W, 15s switch, 3 Rounds
+
+For groups less than 4, have them rotate as if they have a 4th, so there may be no one going for some intervals.
+-Post Teams total Meters to Leaderboard`,
+            tag: 'For Meters',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Box Adductor Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Sept 5 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3574-3576 — mapped from Sept 6 '25 Sat)
+  {
+    title: 'Saturday Swoll or Aerobic',
+    coachInstructions:
+      'Athletes will Choose either Swoll Saturday or Aerobic Capacity. Athletes will start on either B Block or C Block, then perform the D and E Block Together.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up TB',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mini Band
+
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+5ea Birddogs
+20s ea Side Pillar
+5ea Contralateral Dedabugs
+10 Floor Slides
+10 Bridges + 5ea SL Bridge
+10 Good Mornings
+20s ea ISO Airplanes
+10 Squats
+5ea Reverse Lunge w/ Raise
+10 Mini Band Chest Press
+Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'FFE Reverse Lunge', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B2', name: 'GHR Curls', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Slight Decline DB Bench Press', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C2', name: 'DB Bent Over Row', scheme: '3 x 12', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'SL Elevated Bridge', scheme: '3 x 8', trackWeight: false },
+          { letter: 'D2', name: 'Bent Over DB Y\'s', scheme: '3 x 10', trackWeight: true },
+          { letter: 'D3', name: 'SL RDL', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D4', name: 'MA Lateral Raises', scheme: '3 x 12', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Core Simmer',
+            scheme: 'For Completion',
+            detail: `MAX Hollow Hold
+MAX Pillar
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'Aerobic Capacity',
+            scheme: 'For Completion',
+            detail: `200yd Sled
+2000/1500/or 1000m Row`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'G', name: 'Restore #2', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const OCTOBER: ProgramDay[] = []
