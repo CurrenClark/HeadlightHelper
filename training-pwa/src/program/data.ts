@@ -17313,7 +17313,228 @@ Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 2 Rounds`,
   },
 ]
 
-const OCTOBER: ProgramDay[] = []
+const OCTOBER: ProgramDay[] = [
+  // ── Oct 1 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3643-3645 — mapped from Oct 2 '25 Thu)
+  {
+    title: 'Staggered Stance Goblet Squat + ISO SL Hip Thrust + Total Coretality',
+    coachInstructions:
+      'Points of Performance. B Block: Have the athletes choose a weight they could do for 20 reps on SS Goblet Squat Focus on core activation and stability throughout the movement. Warm Up: SS Goblet Squat-1x10ea. C Block: have athletes hold for 1x10s a side on ISO SL Hip Thrust, have athletes keep weights light and focus on stability at the top of the movement. Warm Ups: ISO SL Hip Thrust-1x8ea (normal tempo), GHR Curls-1x8. Modifications and Notes: C Block: 8min cap on core block.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Squat Day Warm Up',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Band for banded squats
+
+Walking Mobility
+20s TA Activation
+5ea CL Deadbugs
+5 4-Way Deadbugs
+20s ea Side Pillar
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+5ea HK Hip Flexor Stretch
+10 Bridges w/ 1s Pause
+10 Banded Goodmornings
+5 Banded Tempo Squats
+5 Banded 1 1/4 Squats
+
+Goblet Squat 1x10`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Staggered Stance Goblet Squat', scheme: '3 x 10', trackWeight: true },
+          { letter: 'B2', name: 'RFD Step Up', scheme: '3 x 6', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'ISO SL Hip Thrust', scheme: '3 x 10s', trackWeight: true },
+          { letter: 'C2', name: 'GHR Curls', scheme: '3 x 12', trackWeight: false },
+          { letter: 'C3', name: 'Med Ball Squeeze', scheme: '3 x 20s', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Total Coretality',
+            scheme: 'For Completion',
+            detail: `10ea Core Scissors
+5ea ISO Pallof Press Split Squat
+20s 6in Hold
+
+Max Rounds in 8min (3-4)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Quadricep Fascial Release', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Mobility Squat Holds', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Oct 2 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3646-3648 — mapped from Oct 3 '25 Fri)
+  {
+    title: 'Ecc Slight Incline SA DB Bench Press + Compound Conditioner + Shoulder Cooker',
+    coachInstructions:
+      'Points of Performance. B Block: 3s eccentric. Warm Ups: Sl SA DB Bench Press- 1x10ea normal tempo. C Block: Have athletes complete as many rounds as possible in 15min Heavy Sled Push- Ensure athletes choose a weight in which they can keep a stiff ankle and maintain a slow jog Sled weights -25#,45#, 90#, 135# (if needed leave one sled unweighted). D Block: Athletes should keep weight/resistence light to focus on shoulder stability. Modifications and Notes: C Block: Athletes that struggle to maintain nuetral spine should perform Arnold Presses seated on a bench or box.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Press',
+            scheme: 'For Completion',
+            detail: `Equipment needed: 1 dumbbell for OH Press
+
+30s Pillar
+5ea Plank Shoulder Taps
+20s ea Side Pillar
+10YD Inchworms
+7 HK SA DB OH Press
+7 DB Scap Retraction
+5 Eccentric Pushups
+5 Ring Chin Ups
+8 Good Mornings
+20s ea ISO Airplanes`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Ecc Slight Incline SA DB Bench Press', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B2', name: 'Scap Wall Slides', scheme: '2 x 12', trackWeight: false },
+          { letter: 'B3', name: 'Pillar', scheme: '2 x 30s', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Compound Conditioner',
+            scheme: 'For Rounds',
+            detail: `8 Floor Pullovers
+40yd MB Squat to Chest Press Throw
+12ea SA DB Row
+15 Reverse Crunches
+20yd Heavy Sled Push
+
+-Post total rounds to leaderboard
+15min AMRAP`,
+            tag: 'For Rounds',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Shoulder Cooker',
+            scheme: 'For Completion',
+            detail: `12 DB Arnold Press
+10 Plate Shoulder V-Raise
+12ea SA Band Pull Aparts
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'LAX Ball Pec/Anterior Delt', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Banded OH Lat Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Oct 3 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3649-3651 — mapped from Oct 4 '25 Sat)
+  {
+    title: 'Saturday Swoll or Aerobic',
+    coachInstructions:
+      'Athletes can Choose either Swoll Saturday or Aerobic Capacity. Points of Performance. B Block: Warm Ups: Hex Bar Deadlift 1x10. C Block: Warm Ups: GHR Curls-1x10, DB Incline Row 1x10.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, 2 Light Dumbbells for Lateral Raise
+
+10 Cat Camels
+5ea Bird Dogs w/ Ankle Circles
+5ea Pillar Reach
+5ea Plank Shoulder Taps
+5ea stationary Bear Crawl
+2x5 Pushup
+10 arm cirlces forward and backward
+7 Standing DB OH Press
+7 DB Lateral Raise
+7 Double arm floor fly`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B', name: 'Hex Bar Deadlift', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'GHR Curls', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C2', name: 'DB Incline Row', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C3', name: 'Ring Face Pulls', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'Hammer Curls', scheme: '2 x MAX', trackWeight: true },
+          { letter: 'D2', name: 'Neutral Grip DB Skull Crushers', scheme: '2 x 15', trackWeight: true },
+          { letter: 'D3', name: 'Deficit Calf Raise', scheme: '2 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'CONDITIONING',
+        exercises: [
+          { letter: 'E1', name: 'Rower', scheme: '2 x 1500 m', trackWeight: false },
+          { letter: 'E2', name: 'Assault Bike', scheme: '2 x 6:00', trackWeight: false },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F', name: 'Restore #2', scheme: '1 x 8:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+]
 
 const NOVEMBER: ProgramDay[] = []
 
