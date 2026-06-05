@@ -21180,6 +21180,223 @@ MAX Rounds- Toe touches x 20, leg lifts x 5, core scissors x 10ea
       },
     ],
   },
+  // ── Dec 3 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3809-3812 — mapped from Dec 4 '25 Thu)
+  {
+    title: 'BB Hip Thrust + KB RDL + EDT SA KB Front Squat/HK SA OH Press + Shoulder Finisher',
+    coachInstructions:
+      'Points of Performance. Workout Framing: Improve total body aerobic capacity as well as local work capacity for the posterior chain and shoulders. B Block: Athletes will perform BB hip thrust OR the KB RDL & FWD/BWD band walk superset. Athletes 2nd set of 10 should be an RPE 9-10. Drop weight weight about 10% for 3rd set of BB hip thrust & KB RDL. Warm up BB HT-1x8; KB RDL-1x8. C Block: Split class into 2 groups; group A performs front rack squats & bench reverse crunches while group B performs HK SA DB OH press & Ecc. hamstring curl; perform as many rounds as possible in 7 minutes. Warm up: have the whole class perform the warm up together; front rack sq-1x3ea, HK SA OH press-1x5e. Modification and Notes C Block: Athletes can modify Ecc. Hammy for Ecc. GHR curls-1x5; athletes with limited shoulder mobility can perform LM press. Set Timer A-:7:00, P-1:30, C-2, F- N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU-Squat Mobility #2',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat, DB for Goblet Squat and Floor Press
+
+(Everyone together)
+15s ea Pigeon Stretch
+20s TA Activation
+5ea HK Hip Flexor Stretch
+
+(Split class into 2 stations)
+Station 1
+5 4-Way DeadBugs
+5ea SL Bridges
+8ea SA DB Floor press w/ ISO Bridge
+
+Station 2
+10 Ring Rows
+5 Good Mornings
+12 Goblet Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'BILATERAL HINGE',
+        exercises: [
+          { letter: 'B', name: 'BB Hip Thrust', scheme: '10, 10, 15', trackWeight: true },
+        ],
+      },
+      {
+        header: 'BILATERAL HINGE',
+        exercises: [
+          { letter: 'C1', name: 'KB RDL', scheme: '10, 10, 15', trackWeight: true },
+          { letter: 'C2', name: 'Banded Forward And Reverse Walks', scheme: '3 x 20', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ESCALATING DENSITY TRAINING',
+        exercises: [
+          { letter: 'D1', name: 'SA KB Front Squat', scheme: '1 x 5', trackWeight: true },
+          { letter: 'D2', name: 'Incline Bench Reverse Crunch', scheme: '1 x 8', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ESCALATING DENSITY TRAINING',
+        exercises: [
+          { letter: 'E1', name: 'HK SA OH Press', scheme: '1 x 7', trackWeight: true },
+          { letter: 'E2', name: 'Eccentric Hamstring', scheme: '1 x 5', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'Shoulder Finisher',
+            scheme: 'For Completion',
+            detail: `10 DB Lateral Raises
+10 KB Front Raises
+10ea SA Band Pull Aparts
+
+2-3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'G1', name: "World's Greatest Stretch", scheme: '1 x 1:00', trackWeight: false },
+          { letter: 'G2', name: 'Banded Chest Opener', scheme: '1 x 1:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Dec 4 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3813-3817 — mapped from Dec 5 '25 Fri)
+  {
+    title: 'Chin Ups / DB Incline Row + KB Sumo Deadlift + Team Medley Or Core',
+    coachInstructions:
+      'Points of Performance. Workout Framing: Improve athletes ability to perform more work per set in the chin up or DB row exercises. Block B: Athlete will ONLY PERFORM ONE either Chin ups OR DB Incline Row both with core superset. Chin Ups: athletes should aim for 8 reps in their 1st set using the same intensity (i.e. band or weight) as last week; 2nd & 3rd set athletes try to maintain same intensity as set 1 and perform at least 6 reps per set. Incline DB Row: 1st set athlete should aim for 10 rep MAX; Set 2&3 have the athletes keep the same weight from set 1 and push them to get at least 8 reps. Warm up: Chin ups-1x3; DB incline row-1x5. C Block: Keep athletes very tall on the Y raises to ensure good mechanics. Warm up: Sumo Deadlift-1x5; SA Alt Bench Press-1x5e. Modifications and Notes B Block: Encourage athletes who are close to performing 6 reps to use partner assist; athletes can also perform floor assisted chin ups 3x6; athlete w/elbow issues can perform straight arm banded pulldowns 3x8. C Block: Athletes can progress to use barbells instead of KB\'s for sumo deadlift. D Block: Each team gets 1 bike, 1 rower, and 1 set of ropes to share; each member of the team is working at the same time but on different exercises; goal is to have athletes finish each exercise 3-4x. Set Timer: A-8:00, P-N/A, F-N/A, C-N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Press Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment needed: DB for SA Row, Band for Pull Aparts
+
+30s OH Ring OH Lat Stretch
+10 Scap Wall Slides
+5 inch worms
+5ea Plank w/ KB pull through
+2x5 Push Ups
+10 Goodmornings
+10 Squats
+8ea SA DB Floor Press
+8ea SA Row`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'UPPER PULL',
+        exercises: [
+          { letter: 'B1', name: 'Chin Ups', scheme: 'MAX, 6, 6', trackWeight: true },
+          { letter: 'B2', name: 'DB Incline Row', scheme: 'MAX, 8, 8', trackWeight: true },
+          { letter: 'B3', name: 'GHR Rollout', scheme: '3 x 8', trackWeight: false },
+          { letter: 'B4', name: 'Banded Wall Slides', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'TOTAL BODY STRENGTH',
+        exercises: [
+          { letter: 'C1', name: 'KB Sumo Deadlift', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C2', name: 'DB Alternating Bench Press', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C3', name: 'Ring Y Raises', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Team Medley Or Core',
+            scheme: 'For Time',
+            detail: `Teams of 4
+
+Assault 10/7/or 5cals
+Rower 15/10/or 5cals
+Ropes 50/40/or 30 slams
+Rest
+
+4 RFT
+
+8 Minute CAP
+
+OR
+
+10 Suitcase Crunches
+20ea Heel Touches
+40yd ea Suitcase Carry
+
+Max Rounds 8min`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Biceps Fascial Release', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: '3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Dec 5 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3818-3819 — mapped from Dec 6 '25 Sat)
+  {
+    title: 'Bench Press + High Bar Back Squat + Arms Or Core',
+    coachInstructions: 'Athletes ONLY PERFORM ONE Back Squat or Bench Press.',
+    sections: [
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'A', name: 'Bench Press', scheme: '12, 10, 8', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B', name: 'High Bar Back Squat', scheme: '12, 10, 8', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'DB Bent Over Row', scheme: '3 x 12', trackWeight: true },
+          { letter: 'C2', name: 'Staggered Stance Goblet Squat', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C3', name: 'Partner Hamstring Curls', scheme: '3 x 8', trackWeight: false },
+          { letter: 'C4', name: 'Incline Bench Reverse Flyes', scheme: '3 x 10', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Arms Or Core',
+            scheme: 'For Completion',
+            detail: `1x Bicep 21s
+MAX Banded Triceps Pushdown
+
+or
+
+MAX V-Ups
+30s Side Pillar
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 export const MONTH_NAMES = [
