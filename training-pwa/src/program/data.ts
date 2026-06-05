@@ -13415,6 +13415,193 @@ Max Rounds 6min`,
       },
     ],
   },
+  // ── Aug 4 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3482-3485 — mapped from Aug 5 '25 Tue)
+  {
+    title: 'SA Landmine Row + Partner Cardio',
+    coachInstructions:
+      'C Block: Warm Ups- SA Landmine Row 1x8ea. D Block: KB Suitcase DL- Ensure athletes keep weight light enough to keep core control over all 16 reps. GHR Rollouts can be subed for Ring Fallouts or Hollow Holds. Warm Ups-KB Suitcase DL 1x6ea. E Block: Teams can split up calories however they see fit. One partner must be at each station at all times. For teams less than 3, have them hold the pillar and rest until a counterpart from another team is finished with their turn on the Assault Bike. Modifications and Notes: C Block: Landmine Rows Rows-Have athletes focus on maintaining a nuetral spine.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Movement Prep Pull- 6min',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, MB or Foam Roller, DB for SA Row
+
+5ea Open Books/Clocks
+10 Leg Lifts
+10 Bridges
+5ea Adductor Rockbacks
+5 Miniband Frontlifts
+5 Miniband Chest Press
+5 Goodmornings
+5 Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Row Complex- 4min',
+            scheme: 'For Completion',
+            detail: `10 Ring Rows
+5ea SA DB Scap Retractions
+5ea SA DB Row
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT ROW- 12MIN',
+        exercises: [
+          { letter: 'C1', name: 'SA Landmine Row', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C2', name: 'Pause Push Up', scheme: '3 x 6', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ALLINONE- 15MIN',
+        exercises: [
+          { letter: 'D1', name: 'KB Suitcase Deadlift', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D2', name: 'Meadows Spider Walk', scheme: '3 x 8', trackWeight: false },
+          { letter: 'D3', name: 'SL Elevated Bridge', scheme: '3 x 6', trackWeight: false },
+          { letter: 'D4', name: 'GHR Rollout', scheme: '3 x 8', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Partner Cardio + Core - 6min',
+            scheme: 'For Completion',
+            detail: `3 Person Teams
+
+200 or 150cal Assault Bike
+Pillar
+Rest
+
+Teams can split up calories however they see fit. One partner must be at each station at all times. For teams less than 3, have them hold the pillar and rest until a counterpart from another team is finished with their turn on the Assault Bike`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: 'Kneeling Lat Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'F2', name: '3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Aug 5 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3486-3489 — mapped from Aug 6 '25 Wed)
+  {
+    title: 'Fireman Sprint Ladder + Aerobic Capacity',
+    coachInstructions:
+      'B&C Block: Athletes will ONLY PERFORM ONE either A or B Block. B Block: Run the Timer for the Reverse Tabata Bikes and Rowers, all athletes will rotate together. For Classes Larger than 16 members athletes can team up on the Sled Ladder with a partner who uses similar weight. C Block: Athletes will complete the prescribed number of calories/meters then have 2min to rotate to their next station. Cap them at 8:00 per station. Use Assault Bike and Row tier list at front desk to prescibe calories and meters. Modifications and Notes: NO MORE THAN 6 Per Station. B Block: For Classes Larger than 16, members can team up on the Sled Ladder with a partner who uses similar weight. Set Timer: A=:10, P=:20, C=8, F=N/A. D Block: Set Timer: A=:30, P=:15, C=3, F=N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - CONDO',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+Heart Rate Circuit: ~40s ea station
+-10/15cal Bike (conversational pace)
+-30 Jump Ropes or 12ea walking Lunges
+-Quick Feet Circuit (coach led)
+
+5ea Worlds Greatest Stretch
+5 Pike Knee Tuck
+10ea Pillar With Leg Lift
+10 Glute Bridges
+10 Squat Rockbacks
+2x5 Push Ups
+5 Good Mornings
+5 SL RDLS
+10 Jump Squats or 5 Air Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Fireman - Sprint Ladder Carry',
+            scheme: 'For Time',
+            detail: `Assault Bike - 10s W, 20s R, 8 Rounds
+Sled Ladder- add a plate every 20yds up to 4, then remove every 20yds
+Rower- 10s W, 20s R, 8 Rounds
+SA KB Front Rack Carry- switch every 20yds
+
+4:00 W, 1:30 R, 1 Round
+Set Timer: A=:10, P=:20, C=8, F=1:30
+
+-Post Row meters to Leaderboard`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Aerobic Capacity',
+            scheme: 'For Time',
+            detail: `2000/1600/or 1200 meter Row
+2:00 Rest
+160/130/100/or 70cal Assault Bike
+
+-Post time completed to Leaderboard`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'ARMSSS',
+            scheme: 'For Completion',
+            detail: `SA Hammer Tricep Kickback RT
+SA Hammer Tricep Kickback LT
+DB Alternating Hammer Curl
+
+30s W, 15s Rotate, 3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Coach\'s Cool Down',
+            scheme: 'For Completion',
+            detail: `Coaches Discretion
+
+8-10 Cool Down Flow Progression`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 const SEPTEMBER: ProgramDay[] = []
