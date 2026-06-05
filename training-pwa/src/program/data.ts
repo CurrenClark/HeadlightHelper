@@ -15855,6 +15855,167 @@ MAX Pillar
       },
     ],
   },
+  // ── Sept 9 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3583-3585 — mapped from Sept 10 '25 Wed)
+  {
+    title: 'Viking Shuffle + Blackjack',
+    coachInstructions:
+      'Points of Performance. B Block: Have athletes aim for around 30s a station. 4 RFT 20min cap. Modifications and Notes: B Block: Athletes can progress Rower to 20yd Sled Rope Pull for a harder push. Athletes can sub Bear Crawls for 8ea Bird dogs. Load the Sleds with the following weights 15lbs, 25lbs, 45lbs, or 90lbs.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - CONDO',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+2:00 Bike, Rower, 7-11 Run, or Coach led Quick Feet
+
+5ea Worlds Greatest Stretch
+5 Pike Knee Tuck
+10ea Pillar With Leg Lift
+10 Glute Bridges
+10 Squat Rockbacks
+2x5 Push Ups
+5 Good Mornings
+5 SL RDLS
+10 Jump Squats or 5 Air Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Viking Shuffle',
+            scheme: 'For Time',
+            detail: `6ea SA Ring Row (Give option to progress to 20yd Sled Rope Pull)
+20yd Bear Crawl (or 8ea Bird dogs)
+6ea Goblet Walking Lunge (or Bodyweight)
+200/150/ or 100m Row
+5ea Kneeling T-Spine Rotations
+
+4 RFT 20min Cap`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Blackjack',
+            scheme: 'For Completion',
+            detail: `1 Bicep 21's
+21 Band Tricep Pushdowns
+21ea Side Heel Touches`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Coaches Discretion Cool-Down',
+            scheme: 'For Completion',
+            detail: `You may use the Cool-down below or tackle any limitations you saw during the session`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Adductor Rockback', scheme: '1 x 10', trackWeight: false },
+          { letter: 'E2', name: 'HK Dynamic Hip Flexor Stretch', scheme: '1 x 10', trackWeight: false },
+          { letter: 'E3', name: 'Door Overhead Stretch', scheme: '1 x 1:00', trackWeight: false },
+          { letter: 'E4', name: 'Kneeling Lat Stretch', scheme: '1 x 10', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Sept 10 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3586-3589 — mapped from Sept 11 '25 Thu)
+  {
+    title: 'DB Incline Row + Chin Ups + Shoulder Holder',
+    coachInstructions:
+      'Points of Performance. B Block: ATHLETES WILL ONLY PERFORM ONE- Either Incline Row OR Chin Ups. Have athletes start with a weight they can get between 8-12 reps with TECHNICAL FAILURE IS FAILURE. MAX Reps should be no less than 6 reps and no more than 15. 60s Rest between sets. WU- 1x8ea Incline Row or 1x3 Ring Floor Chin Ups. C&D Block: Split the class into 2 groups, one group will start on "Station 1" the other will start on "Station 2", they will have 7min to complete MAX Rounds at each station then have 90s to rotate stations (Goal 3 rnds). Keep them moving here, quick block. E Block: Keep it Light and Tight. Modifications and Notes: B Block: ATHLETES ONLY PERFORM ONE either DB Incline Row OR Chin Ups. If athletes can perform more than 6 body weight chins ups, suggest they add weight via weight belt or Med Ball. C&D Block: Athlete can progress push ups by adding band or weight. Set Timer: A=7:00, P=1:30, C=2, F=N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Conditioning',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, KB for Pull through and Rows
+
+30s Pillar
+5ea Plank w/shoulder taps
+5ea DB Pull Through
+10 Miniband front lifts
+10 Miniband Chest Press
+5 Good Mornings
+5ea Scap Retractions
+5ea SA Rows
+5ea Reverse Lunge w/ Leg Raise
+8 Zottmon Curls`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Incline Row', scheme: '10, MAX, 10', trackWeight: true },
+          { letter: 'B2', name: 'Chin Ups', scheme: 'MAX, 6, 6', trackWeight: false },
+          { letter: 'B3', name: 'Seated Cone Leg Lifts', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Push Up', scheme: '1 x 8', trackWeight: false },
+          { letter: 'C2', name: 'Quadruped Banded Shoulder Clocks', scheme: '1 x 6', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'Bent Over Band Pull Apart', scheme: '1 x 12', trackWeight: false },
+          { letter: 'D2', name: 'Banded SL Reverse Crunch', scheme: '1 x 8', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Shoulder Holder',
+            scheme: 'For Completion',
+            detail: `12ea SA Band External Rotation
+12 DB Floor Fly
+10 Prone Plate Press
+
+2-3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: 'Band Shoulder Mobility', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'F2', name: 'Posterior Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const OCTOBER: ProgramDay[] = []
