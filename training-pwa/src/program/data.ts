@@ -22106,6 +22106,246 @@ A-1:00, P-:00, C-4, F-1:30`,
       },
     ],
   },
+  // ── Dec 17 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3850-3852 — mapped from Dec 18 '25 Thu)
+  {
+    title: 'Hex Bar Deadlift + EDT Goblet Squat/SA Landmine Press + DeFranco Shoulder Shocker',
+    coachInstructions:
+      'Points of Performance. Workout Framing: Work capacity; Strengthening posterior chain. B Block: Athletes will choose ONE either Hex Bar Deadlifts OR KB Deficit Deadlifts w/glute superset. Warm up: Hex Bar DL-1x10; KB Deficit DL-1x10. C Block: Split class into 2 groups; Group 1 performs Squat/Incline Bench Reverse Crunch superset while Group 2 performs the LM Press/SL RDL superset; MAX rounds in 7 minutes. Warm up: LM Press-1x4ea, Goblet SQ SQ-1x4, SL RDL-1x4ea. Modification and Notes: B Block: Athletes with limited ROM can perform traditional KB Deadlifts. C Block: Set Timer: A-7:00, P-:90, C-N/A, F-N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Squat Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat, Miniband for Monster Hold, DB for Goblet Squat and Floor Press
+
+15s ea Pigeon Stretch
+20s TA Activation
+5ea HK Hip Flexor Stretch
+8 4-Way DeadBugs
+8ea SL Bridges
+10 Bridges
+8ea SA DB Floor press
+10 Banded Goodmornings
+20s Monster Hold
+12 Goblet Squats (Band optional)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'BILATERAL HINGE',
+        exercises: [
+          { letter: 'B1', name: 'Hex Bar Deadlift', scheme: '3 x 15', trackWeight: true },
+          { letter: 'B2', name: 'KB Deficit Deadlift', scheme: '3 x 15', trackWeight: true },
+          { letter: 'B3', name: 'Banded Fire Hydrant', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ESCALATING DENSITY TRAINING',
+        exercises: [
+          { letter: 'C1', name: 'Goblet Squat', scheme: '1 x 5', trackWeight: true },
+          { letter: 'C2', name: 'Incline Bench Reverse Crunch', scheme: '1 x 8', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ESCALATING DENSITY TRAINING',
+        exercises: [
+          { letter: 'D1', name: 'SA Landmine Press', scheme: '1 x 7', trackWeight: true },
+          { letter: 'D2', name: 'SL RDL', scheme: '1 x 5', trackWeight: true },
+        ],
+      },
+      {
+        header: 'CONDITIONING',
+        exercises: [
+          { letter: 'E', name: 'DeFranco Shoulder Shocker 1.0', scheme: '2 x 10', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'F1', name: "World's Greatest Stretch", scheme: '1 x 1:00', trackWeight: false },
+          { letter: 'F2', name: 'Banded Chest Opener', scheme: '1 x 1:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Dec 18 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3853-3856 — mapped from Dec 19 '25 Fri)
+  {
+    title: 'Eccentric Chin Ups / SA DB Row + LM Sumo Deadlift + Team Chipper Or Core',
+    coachInstructions:
+      "Points of Performance. Workout Framing: Building strength in upper pulling muscles; total body work capacity. B Block: Athlete will ONLY PERFORM ONE either Eccentric Chin ups OR SA DB Row both with core superset; Ecc. Chin Ups: Athletes should lower down for 3-5 seconds per rep; GHR Rollout: Have athletes perform these with eccentric tempo of 3-5 seconds. Warm up: Chin ups-1x3; OR SA DB Row-1x4ea; GHR Rollout-1x2. C Block: Warm up: LM Sumo Deadlift -1x5; Slight Decline DB Bench-1x4. Modifications and Notes: B Block: Athletes with elbow issues can perform Eccentric Straight Arm Banded Pulldowns-3x5. Athletes can modify GHR Rollouts Ring Fall Outs. C Block: Athletes can progress to use barbells instead of landmine for sumo deadlift. Ensure athletes keep core braced on Y Raises. D Block: Each team gets 1 bike, 1 rower tro share; groups of 4 have one athlete resting while the others work; Set Timer: A-8:00, P-N/A, F-N/A, C-N/A.",
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Press Mobility #2',
+            scheme: 'For Completion',
+            detail: `Equipment needed: DB for SA Row, Band for Pull Aparts
+
+(Everyone together)
+30s OH Lat Stretch
+10 Scap Wall Slides
+5 inch worms
+5ea Plank w/ KB pull through
+
+(Split class into 2 Stations)
+Station 1
+5 Good mornings
+5ea Lateral Split Squat
+2 Rounds
+
+Station 2
+5 Push Ups
+10 Band Pull Aparts
+2 Round`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'UPPER PULL',
+        exercises: [
+          { letter: 'B1', name: 'Chin Ups', scheme: '3 x 5', trackWeight: true },
+          { letter: 'B2', name: 'SA DB Row', scheme: '3 x 12', trackWeight: true },
+          { letter: 'B3', name: 'GHR Rollout', scheme: '3 x 5', trackWeight: false },
+        ],
+      },
+      {
+        header: 'TOTAL BODY STRENGTH',
+        exercises: [
+          { letter: 'C1', name: 'LM Sumo Deadlift', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C2', name: 'Slight Decline DB Bench Press', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C3', name: "Ring T's", scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Team Chipper Or Core',
+            scheme: 'For Time',
+            detail: `Teams of 4
+
+Assault 3/2.5/2 miles
+Rower 2,000/1,500, 1,000 m
+Farmer Carry 400 yards
+Rest
+
+8 Minute CAP
+
+OR
+
+10 Suitcase Crunches
+20 Heel Touches
+40yd ea Suitcase Carry
+
+MAX Rounds 8min`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Dec 19 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3857-3859 — mapped from Dec 20 '25 Sat)
+  {
+    title: 'High Bar Back Squat + Close Grip Bench Press + Glutes/Arm/Shoulders + Aerobic Capacity',
+    coachInstructions:
+      'Athletes will either perform either Strength or Aerobic Capacity then can come together for Arms or Core. Athletes ONLY PERFORM ONE Back Squat or Bench Press. B Block: Warm Up-1x8, DB Incline Bench Press-1x8. C Block. Modification and Notes: Aerobic Capacity-Have athletes try to beat 10 min score from last week.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: '212 Warm Up',
+            scheme: 'For Completion',
+            detail: `Walking Mobility
+World greatest stretch x20s
+Pigeon hold x20s
+Pillar x20s
+Plank w/ Tap x20s
+ISO Floor Superman 1x20s
+Push-ups x5
+Bridge x10
+Good Mornings x10
+Squats x5
+Lunges x 5ea`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B', name: 'High Bar Back Squat', scheme: '3 x 10', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C', name: 'Close Grip Bench Press', scheme: '3 x 10', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'DB Incline Row', scheme: '3 x 10', trackWeight: true },
+          { letter: 'D2', name: 'DB FFE Split Squat', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D3', name: 'Partner Hamstring Curls', scheme: '3 x 5', trackWeight: false },
+          { letter: 'D4', name: 'Pallof Press', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Glutes, Arm, Or Shoulders',
+            scheme: 'For Completion',
+            detail: `10 DB Front Raises
+10 DB Lateral Raises
+10 DB Reverse Fly
+3 rounds
+
+or
+
+15ea Single Leg Glute Bridge
+20 Banded Bridge w/Pulse
+3 Rounds
+
+or
+
+15 DB Biceps Curls
+20 Banded Triceps Press Down
+3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'Aerobic Capacity',
+            scheme: 'For Completion',
+            detail: `Bike 150/125/100/75 cals
+2 min rest
+Rower 2,000/1,500/1,000 meters
+
+10 minute time cap on each exercise.`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 export const MONTH_NAMES = [
