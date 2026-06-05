@@ -13214,7 +13214,208 @@ Max Rounds 6min`,
   },
 ]
 
-const AUGUST: ProgramDay[] = []
+const AUGUST: ProgramDay[] = [
+  // ── Aug 1 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3475-3477 — mapped from Aug 2 '25 Sat)
+  {
+    title: 'Saturday Swoll or Aerobic',
+    coachInstructions: 'Athletes will choose Swoll Saturday or Aerobic Capacity.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Press',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, DB for SA Rows
+
+30s Pillar
+5ea Plank Shoulder Taps
+20s ea Side Pillar
+10YD Inchworms
+7 Mini Band OH Press
+7 Mini Band Chest Press
+7 HK SA DB OH Press
+7 DB Scap Retractions
+5 Eccentric Pushups
+5 Good Mornings
+20s ea ISO Airplanes`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Cluster Incline DB Bench Press', scheme: '3 x 6', trackWeight: true },
+          { letter: 'B2', name: 'SA Band Pull Aparts', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'KB Sumo Deadlift', scheme: '3 x 12', trackWeight: true },
+          { letter: 'C2', name: 'Ring Row', scheme: '3 x 12', trackWeight: false },
+          { letter: 'C3', name: 'SL Hip Thrust', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Accessory',
+            scheme: 'For Completion',
+            detail: `Option 1 ARM FARM + Calves
+
+12 Banded Hammer Curls
+10 Banded Tricep Pushdowns
+10ea 3-way Deficit Calf Raises
+3 RDS
+
+Option 2 Booty Blaster + Calves
+
+12ea Banded Lateral Walks
+10 Banded Bridges
+10ea 3-way Deficit Calf Raises
+
+3-4 RDS (Time Dependent)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Aerobic Capacity',
+            scheme: 'For Completion',
+            detail: `Assault Bike
+Rower
+
+5:00 W, 2:00 Rotate, 2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'RESTORE Long',
+            scheme: 'For Completion',
+            detail: `10 Cat Camel
+5 Birddogs
+2 Rounds
+Kneeling Hip Flexor Stretch x 5ea
+Bridge Complex (10 Bridges, 30s ISO Bridge Hold, 5ea SL Bridge)
+Squat Rockbacks x10
+Adductor Rockbacks x 5ea`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Aug 3 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3478-3481 — mapped from Aug 4 '25 Mon)
+  {
+    title: 'HBBS or Goblet + Arms Or Glutes',
+    coachInstructions:
+      'Points of Performance. C Block: Athlete will ONLY PERFORM ONE, either HBBS or Goblet Squats and Deadbugs. If athletes finish early with their high bar back squats you can have them do Deadbugs as well. Rest Pause- Athletes will complete 6 reps, rest 20s then complete the last 4 reps each set. Ensure athletes choose a weight that their core can handle for all 3 sets. Athletes will Rest 60s between sets. D Block: Have athletes keep weights LIGHT. For athletes with pre-existing knee issues, modify to standard split squats. Keep Athletes moving through this Block, minimal rest. E Block: Warm Ups-SA DB Row 1x6ea, DB Z-Press 1x8. F Block: Max Rounds 6min cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Movement Prep Push- 6min',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband
+
+5ea TA Activation Marches
+5ea Dynamic HK Hip Flexor Stretch
+5 Bridges
+5ea SL Bridges
+10 Reverse Crunches
+5 OH Rockbacks
+5ea Plank Shoulder taps
+8 Push Ups
+10 Good Mornings`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Squat Complex- 4min',
+            scheme: 'For Completion',
+            detail: `8 Banded Goblet Squats
+5 Banded 1 1/4 Squats
+5ea Banded Lateral Walks
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT SQUAT- 15MIN',
+        exercises: [
+          { letter: 'C1', name: 'High Bar Back Squat', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C2', name: 'Goblet Squat', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C3', name: '4 Way Dead Bug', scheme: '3 x 8', trackWeight: false },
+        ],
+      },
+      {
+        header: 'LOWER BURNER- 6MIN',
+        exercises: [
+          { letter: 'D1', name: 'Bulgarian Split Squat', scheme: '2 x 6', trackWeight: true },
+          { letter: 'D2', name: 'SL Hip Thrust', scheme: '2 x 6', trackWeight: true },
+        ],
+      },
+      {
+        header: 'ACC UPPER- 8MIN',
+        exercises: [
+          { letter: 'E1', name: 'DB Z-Press', scheme: '3 x 10', trackWeight: true },
+          { letter: 'E2', name: 'Side Pillar W/ Leg Raises', scheme: '3 x 6', trackWeight: false },
+          { letter: 'E3', name: 'SA DB Row', scheme: '3 x 12', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'Arms Or Glutes + Core- 6min',
+            scheme: 'For Rounds',
+            detail: `10ea SA Supinated Bicep Curls
+12 SA Banded Tricep Kickback
+6ea SL Alternating V Ups
+or
+5 Banded 1¼ Squats
+8 Banded Bridge w/ Pulse
+6ea SL Alternating V Ups
+
+Max Rounds 6min`,
+            tag: 'For Rounds',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'G1', name: 'Wall Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'G2', name: 'LAX Ball Pec/Anterior Delt', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+]
 
 const SEPTEMBER: ProgramDay[] = []
 
