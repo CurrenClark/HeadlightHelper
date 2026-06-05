@@ -14800,6 +14800,241 @@ Rower
       },
     ],
   },
+  // ── Aug 24 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3538-3541 — mapped from Aug 25 '25 Mon)
+  {
+    title: 'HBBS + Stations + Bob And Weave',
+    coachInstructions:
+      'Points of Performance. B Block: Athlete may perform HBBS or Goblet squats w/ 20s ISO Pallof Press ea side. Ensure athletes are starting using a weight they could do for 12-15 reps, then have them work up in weight. Drop 10lbs for the Second MAX set- technical Failure is failure -then have them add the weight back on for the final set. MAX Reps should be no less than 8 reps and no more than 15. 60s Rest between sets. WU-2x6. C Block: WU- 1x8ea SL HT. Modifications and Notes: D Block: (10min to complete). Classes Larger than 12 have extra athletes on Bags perform MB Chest pass into Pillar. Classes Larger than 18 Extra athletes on Rowers can use Bikes as well and Extra athletes on Bags will perform MB Chest Pass into Pillar. Set Time: A=:45, P=:15, C=2, F=1:00.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Squat/Hex Bar',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband for walks, 5-10lb weight for Steering Wheel Squats
+
+20s TA Activation
+5 Squat Rock backs
+5ea Adductor Rock backs
+5ea CL Dead bugs
+5 4-Way Dead bugs
+5ea World's Greatest Stretch
+10 Glute Bridges
+5ea Hip Airplanes
+5 Banded Good mornings
+5 Banded Squats
+10ea Banded Lateral Walks
+10 Steering Wheel Squats (10lb max)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B', name: 'High Bar Back Squat', scheme: '8, MAX, 8', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STATION 1',
+        exercises: [
+          { letter: 'C1', name: 'SL Hip Thrust', scheme: '1 x 12', trackWeight: true },
+          { letter: 'C2', name: 'Miniband Side Lying Hip Abductions', scheme: '1 x 10', trackWeight: false },
+          { letter: 'C3', name: 'GHR Rollout', scheme: '1 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Bob And Weave',
+            scheme: 'For Meters',
+            detail: `Heavy Bag Mash Up (>12 give MB Chest Pass into Pillar option)
+Duck Unders
+Rower (>18 athletes can use Bike or Rower)
+
+45s Work, 15s Rest, 2 Rounds, 1:00 Rotate (~10min)`,
+            tag: 'For Meters',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E', name: 'Power Athlete Cool Down', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Aug 25 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3542-3544 — mapped from Aug 26 '25 Tue)
+  {
+    title: 'SA Landmine Row + Lateral Split Squat + Full-CC',
+    coachInstructions:
+      'Points of Performance. B Block: Have athletes pick a weight they can get between 8-15 reps with TECHNICAL FAILURE IS FAILURE. MAX Reps should be no less than 8 reps and no more than 15. 60s Rest between sets. WU-1x6ea SA LM Row. C Block: Keep them moving here, quick block. WU- 1x5ea Lateral SS, 1x5ea SL RDL. D Block: Keep it light and keep moving. 3 RFT- 10min cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Conditioning',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, KB for Pull through and Rows
+
+30s Pillar
+5ea Plank w/shoulder taps
+5ea DB Pull Through
+10 Miniband front lifts
+10 Miniband Chest Press
+5 Good Mornings
+5ea Scap Retractions
+5ea SA Rows
+5ea Reverse Lunge w/ Leg Raise
+8 Zottmon Curls`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'SA Landmine Row', scheme: '10, 10, MAX', trackWeight: true },
+          { letter: 'B2', name: 'DB Floor Fly', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Lateral Split Squat', scheme: '2 x 8', trackWeight: true },
+          { letter: 'C2', name: 'SL RDL', scheme: '2 x 6', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Full-CC',
+            scheme: 'For Time',
+            detail: `20yd Sled Pull
+6ea Renegade Row w/Push up
+10ea Stationary Bear Crawl (or 40yd Bear Crawl)
+10ea SL Elevated Bridge
+
+3 RFT - 10min cap`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Band Shoulder Mobility', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: '3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Aug 26 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3545-3547 — mapped from Aug 27 '25 Wed)
+  {
+    title: 'Aerobic Capacity + Full Body CC + Core Debilitator',
+    coachInstructions:
+      'Points of Performance. B & C Block: Athletes will ONLY PERFORM EITHER B or C Block. Get B Block group started while having C Block group warms up. Both groups will finish on the same timer. C Block: WU- 1x8 DB Hex Press, 1x5ea Walking Lunge, 1x8 Ring Face Pulls. Modifications and Notes: B Block: Set Timer: A=1:00, P=:30, C=12.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Condo/Full Body',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat
+
+2:00 Bike/Jump Rope/or 7/11 Run
+then
+Coach Led Quick Feet Circuit
+
+5ea Kneeling T-Spine Rotation
+20s ea Side Pillar
+15s ea Pigeon Stretch
+5ea Plank w/ Shoulder Tap
+8 Push Ups
+10 Bridges
+10 Goodmornings
+5ea Split Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Aerobic Capacity',
+            scheme: 'For Meters',
+            detail: `Assault Bike
+Rower
+Sled Sprint
+
+1:00 Work, 30s Rotate, 4 Rounds
+-Post Total Meters Rowed to Leaderboard`,
+            tag: 'For Meters',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Full Body CC',
+            scheme: 'For Rounds',
+            detail: `10 Push Ups
+12 Straight Arm Lat Pull
+10ea Split Squats
+40yd Farmer Carry
+
+Max Rounds in 18min
+-Post Rounds completed to Leaderboard`,
+            tag: 'For Rounds',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Core Debilitator',
+            scheme: 'For Completion',
+            detail: `10ea Banded Mountain Climbers
+12ea DB Pass Under
+10ea side Pallof Press
+5 Hanging K2C (progress to Toes to Bar)
+
+3 RFT (8min cap)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Coach Discretion Cool-Down',
+            scheme: 'For Completion',
+            detail: `You may use the Cool-down below or tackle any limitations you saw during the session`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 const SEPTEMBER: ProgramDay[] = []
