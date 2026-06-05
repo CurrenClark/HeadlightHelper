@@ -16665,6 +16665,149 @@ Assault Bike
       },
     ],
   },
+  // ── Sept 21 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3617-3619 — mapped from Sept 22 '25 Mon)
+  {
+    title: 'DB Reverse Lunge + SL Elevated Bridge + Bikes And Ropes',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes should focus on finding stability with a moderate weight. Warm Ups: DB Reverse Lunge- 1x8ea, SL Elevated Bridge- 1x8ea. C Block: Have athletes who struggle with lateral flexion, elevated KB on box or plate. Warm Ups: KB Suitcase DL-1x8ea. Modifications and Notes: B Block: Athletes with preexisting knee issues may perform Split squats or Body Weight Reverse Lunges. D Block: Set Timer: A=:20, P=1:00, C=6, F: N/A. For Classes larger than 12, split class into A and B Group. A Group starts each station at A=0:00 and B Group will start at P=00:20.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Lunge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+2:00 Speed Ladder
+
+20s ea Static Worlds Greatest Stretch
+5ea CL Deadbugs
+5 4-way Deadbugs
+5ea HK Hip Flexor Stretch
+10 Glute Bridge + 10s ISO Hold
+3ea Birddogs w/ Ankle Circles
+20s ea ISO Airplane
+10 YD Walking Lunges
+5ea Lateral Lunge
+5ea SL RDL
+5ea Bodyweight Split Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Reverse Lunge', scheme: '3 x 10', trackWeight: true },
+          { letter: 'B2', name: 'SL Elevated Bridge', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'KB Suitcase Deadlift', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C2', name: 'Pillar', scheme: '3 x 30', trackWeight: false },
+          { letter: 'C3', name: 'Deficit Calf Raise', scheme: '3 x 15', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Bikes And Ropes',
+            scheme: 'For Completion',
+            detail: `Assault Bikes
+Battle Rope Slams
+
+20s W, 60s Rotate, 3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Foam Roll Quads', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: '3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Sept 22 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3620-3622 — mapped from Sept 23 '25 Tue)
+  {
+    title: 'SA DB Row + Push Up + ALF/AF/AE',
+    coachInstructions:
+      'Points of Performance. B Block: Warm ups: SA DB Row-1x8ea, HK SA Lat Pull-1x10ea. C Block: Atheltes can go slightly heavier on MA Lateral Raises but have athletes focus on constant tension through each rep. Athletes can progress Push Ups to Banded or weighted variations. Modifications and Notes: C Block: For those with shoulder issues they may perform Barbell Elevated Push Ups. D Block: Set Timer: A=20, P=:15, C=12, F=N/A. Athletes with Shoulder or Wrist issue may perform Bird Dogs in place of Bear Crawls.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Pull',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Miniband, KB, Light DB for Zott's Curls
+
+10ea Suitcase Carry Marches
+5ea IL Deadbugs
+5 4-Way Deadbugs
+5ea Plank w/ KB Pull through
+5 Good Mornings
+10 Miniband Front Lifts
+10 Miniband Chest Press
+5 Hanging Scap Retractions OR Banded Scap Retraction
+5ea Reverse Lunge w/ Leg Raise
+5 Zott's Curls`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'SA DB Row', scheme: '3 x 10', trackWeight: true },
+          { letter: 'B2', name: 'HK SA Band Lat Pull', scheme: '3 x 10', trackWeight: false },
+          { letter: 'B3', name: 'Mini Band External Rotation', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Push Up', scheme: '3 x 12', trackWeight: false },
+          { letter: 'C2', name: 'MA Lateral Raises', scheme: '3 x 12', trackWeight: true },
+          { letter: 'C3', name: 'SA Band Pull Aparts', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'ALF/AF/AE',
+            scheme: 'For Time',
+            detail: `Side Pillar LT
+Side Pillar RT
+ISO Bench Superman
+Stationary Bear Crawl
+
+20s Work, 15s Rotate, 3 Rounds
+Set Timer: A=20, P=:15, C=12, F=N/A`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Kneeling Lat Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Quadruped Wrist Mobility', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const OCTOBER: ProgramDay[] = []
