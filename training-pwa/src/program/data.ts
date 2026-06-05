@@ -16808,6 +16808,297 @@ Set Timer: A=20, P=:15, C=12, F=N/A`,
       },
     ],
   },
+  // ── Sept 23 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3623-3625 — mapped from Sept 24 '25 Wed)
+  {
+    title: 'Conditioning Stations + Kneehab',
+    coachInstructions:
+      'Points of Performace. B Block: Farmer Carry-Have athletes keep weight moderate and move swiftly. For sessions larger than 16 have a different athlete alternate Sled Pushes with Assault Bike and Sledhammer Stikes for Rotational MB Chest Pass into Pillar. Modifications and Notes: B Block: Set Timer: A=1:00, P=1:00, C=12, F=N/A. 24min total. C Block: For athletes with existing knee issues, have them skip Kneeling knee Extensions and do an extra round of the other 2 movements.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up TB',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mini Band
+
+2 Minutes on: Bike/Rower/Jump Rope
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+5ea Birddogs
+20s ea Side Pillar
+10 Good Mornings
+20s ea ISO Airplanes
+10 Squats
+5ea Reverse Lunge w/ Raise
+Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Conditioning',
+            scheme: 'For Completion',
+            detail: `Sled Push (weight for consistent jog)
+Farmer Carry
+Rower
+Sledge Hammer Stikes (Alternating Sides)- may substitute for Ratational MB Chest Pass into wall/pillars
+
+1:00min W, 1:00min Rotate, 3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Kneehab',
+            scheme: 'For Completion',
+            detail: `12 Wall Tib Raises (add weight as needed)
+12ea side Banded TKE
+10 Kneeling Knee Extension Progression
+
+2-3 Rounds time permitting`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D', name: 'Restore #2', scheme: '1 x 8:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Sept 24 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3626-3628 — mapped from Sept 25 '25 Thu)
+  {
+    title: 'HBBS or Goblet + RFD Step Up + Sore Core',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes will ONLY PERFORM ONE, either HBBS or Goblet Squat Giant set. Have athletes rest 60s between sets. Warm Up: HHBS-2x8. C Block: Warm Ups: SL Hip Thrust-1x8ea, GHR Curls-1x8. Modifications and Notes: C Block: Have athletes aim for about 3 Rounds.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Squat Day Warm Up',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Band for banded squats
+
+Walking Mobility
+20s TA Activation
+5ea CL Deadbugs
+5 4-Way Deadbugs
+20s ea Side Pillar
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+5ea HK Hip Flexor Stretch
+10 Bridges w/ 1s Pause
+10 Banded Goodmornings
+5 Banded Tempo Squats
+5 Banded 1 1/4 Squats
+
+Goblet Squat 1x10`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'High Bar Back Squat', scheme: '3 x 12', trackWeight: true },
+          { letter: 'B2', name: 'RFD Step Up', scheme: '3 x 6', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Goblet Squat', scheme: '3 x 12', trackWeight: true },
+          { letter: 'C2', name: 'RFD Step Up', scheme: '3 x 6', trackWeight: true },
+          { letter: 'C3', name: 'Pillar', scheme: '2 x 20s', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'SL Hip Thrust', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D2', name: 'GHR Curls', scheme: '3 x 10', trackWeight: false },
+          { letter: 'D3', name: 'Banded Hip Adduction', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Sore Core',
+            scheme: 'For Rounds',
+            detail: `12ea Figure 8s
+10ea Banded Mountain Climbers
+15ea Heel Touches
+
+Max Rounds 8min`,
+            tag: 'For Rounds',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: 'Wall Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'F2', name: 'Foam Roll Hamstrings', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Sept 25 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3629-3631 — mapped from Sept 26 '25 Fri)
+  {
+    title: 'Bench Press + Compound Conditioner',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes will spot one another on BB Bench Press, then complete the other 2 movements together. Have athletes going heavier on bench skip hollow hold station. Warm Ups: BB Bench Press- 1x10. C Block: Athletes will perform each prescribed movement for 4 rounds. 15min cap. D Block: Have athletes keep weight light and focus on shoulder stability.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Press',
+            scheme: 'For Completion',
+            detail: `Equipment needed: 1 Light dumbbell (5-15lbs), 1 dumbbell for OH Press
+
+30s Pillar
+5ea Plank Shoulder Taps
+20s ea Side Pillar
+10YD Inchworms
+7 HK SA DB OH Press
+7 DB Scap Retraction
+5 Eccentric Pushups
+5 Ring Chin Ups
+5 Good Mornings
+20s ea ISO Airplanes
+Quick feet progression`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Bench Press', scheme: '3 x 10', trackWeight: true },
+          { letter: 'B2', name: 'SA Roller Wall Slides', scheme: '2 x 10', trackWeight: false },
+          { letter: 'B3', name: 'Hollow Holds', scheme: '2 x 30s', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Compound Conditioner',
+            scheme: 'For Time',
+            detail: `10 Floor Pullovers
+20yd Explosive Sled Chest Press
+12 Ring Rows
+20yd ea side Front Rack Carry
+10/8/ or 6 Cals Assault Bike (15s)
+
+4 RFT (15min cap)`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D', name: 'Bulletproof Shoulders', scheme: '1 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Banded Chest Opener', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Triceps Fascial Release', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Sept 26 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3632-3634 — mapped from Sept 27 '25 Sat)
+  {
+    title: 'Saturday Swoll or Aerobic',
+    coachInstructions:
+      'Athletes can Choose either Swoll Saturday or Aerobic Capacity. Points of Performance. B Block: Athletes will CHOOSE ONLY ONE, BB Bench Press or DB Hex Press. Athletes also have the option of GHR Rollouts OR Ring Fallouts. Warm up- 2x5 BB Bench, 2x5 DB Hex Press. 60s rest between Rollouts and next set of Press. C Block: Warm Ups- 1x5ea DB SS 1x8 DB Incline Row.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, 2 Light Dumbbells for Lateral Raise
+
+10 Cat Camels
+5ea Bird Dogs w/ Ankle Circles
+5ea Pillar Reach
+5ea Plank Shoulder Taps
+5ea stationary Bear Crawl
+2x5 Pushup
+10 arm cirlces forward and backward
+7 Standing DB OH Press
+7 DB Lateral Raise
+7 Double arm floor fly`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Bench Press', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B2', name: 'DB Hex Press', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B3', name: 'GHR Rollout', scheme: '3 x 10', trackWeight: false },
+          { letter: 'B4', name: 'Ring Fallouts', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'DB Split Squat', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C2', name: 'DB Incline Row', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C3', name: 'Ring Face Pulls', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'Bicep 21s', scheme: '2 x 21', trackWeight: true },
+          { letter: 'D2', name: 'Band Tricep Kickbacks', scheme: '2 x 16', trackWeight: false },
+          { letter: 'D3', name: 'DB Single Leg Deficit Calf Raise', scheme: '2 x 12', trackWeight: true },
+        ],
+      },
+      {
+        header: 'CONDITIONING',
+        exercises: [
+          { letter: 'E1', name: 'Rower', scheme: '2 x 1500 m', trackWeight: false },
+          { letter: 'E2', name: 'Assault Bike', scheme: '2 x 6:00', trackWeight: false },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F', name: 'Restore #2', scheme: '1 x 8:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const OCTOBER: ProgramDay[] = []
