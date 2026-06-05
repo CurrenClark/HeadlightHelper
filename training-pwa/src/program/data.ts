@@ -15720,6 +15720,141 @@ MAX Pillar
       },
     ],
   },
+  // ── Sept 7 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3577-3579 — mapped from Sept 8 '25 Mon)
+  {
+    title: 'CG Bench + SL Squat + Sisyphus Sled',
+    coachInstructions:
+      'Points of Performance. B Block: Have athletes start with a weight they can do for 10 reps, work up in weight and then drop 10lbs for MAX Set Technical Failure is Failure. WU- 2x5 CG Bench Press, 1x8 Reverse Fly. C Block: If athletes can perform more than 12 reps, progress with a Med Ball between the knees. Progress SL Squat by lowering box or adding weight. WU- 1x8ea SL LM HT, 1x5ea SL Squat. D Block: Keep it Quick, athletes should try to make the full 20yds in 10s. Set up sleds with the following weights (15lbs, 25lbs, 45lbs, 90lbs)- can adjust weights if not needed in smaller classes. Modifications and Notes: C Block: Athletes can sub Hanging K2C for Reverse Crunches. D Block: Group one will go on Rounds 1, 5, 9, 13, 17. Set Timer: A=:10, P=:10, C=20, F=N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - HZ Press',
+            scheme: 'For Completion',
+            detail: `Equipment: Miniband, Dumbbell for lateral raise
+
+10yd A Skips
+10yd Lunge w Twist
+5 Ipsilateral Deadbugs
+5 4-Way Deadbugs
+5ea Plank Shoulder Tap
+20s ea Side Pillar
+10 Mini Band Front Lift
+10 Mini Band Chest Press
+10yd or 6rep Inchworm
+10 DB Front Raise
+10 DB Floor Fly`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Close Grip Bench Press', scheme: '8, 8, MAX', trackWeight: true },
+          { letter: 'B2', name: 'Reverse Fly', scheme: '3 x 12', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SL Squat To Box', scheme: '3 x 6', trackWeight: true },
+          { letter: 'C2', name: 'SL LM Hip Thrust', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C3', name: 'Hanging Knees To Chest', scheme: '3 x MAX', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Sisyphus',
+            scheme: 'For Completion',
+            detail: `4 People per sled (more than 16, have extras hop on the bike)
+
+20yd Sled Sprints
+
+10s W, 10s switch, 5 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'LAX Ball Pec/Anterior Delt', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Sept 8 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3580-3582 — mapped from Sept 9 '25 Tue)
+  {
+    title: 'Eccentric Hamstring + Lateral Box Step Down + Tabata Core',
+    coachInstructions:
+      'Points of Performance. B Block: Eccentric Hamstrings- Encourage athletes to challenge their time under tension, shoot for a 4s descent. KB Sumo DL- Keep weight Light and focus on controlled hip drive. 60s Rest between Sets. WU- 1x8 KB Sumo DL. C Block: Lateral Box Step down- athletes with pre-existing knee issues may want to start with Plate step downs. WU- 1x5ea Step down. D Block: Athletes uncomfortable in Bear Crawl Position may sub them for Tibata Pillar. 20s Work, 10s Rest, 8 Rounds. Modifications and Notes: D Block: Set Timer: A=:20, P=:10, C=8, F=N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Hip Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband for Fwd/Rev Walks, KB for Goblet Rev lunge
+
+5ea HK Hip Flexor Stretch
+10 ea Worlds Greatest Stretch
+15s ea Posterior Hip Stretch
+5ea SL Bridges
+5 Bridges
+8 4-Way Deadbugs
+5ea Lateral Lunge
+10ea Banded Forward & Reverse Walks
+10ea Goblet Reverse Lunges`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Eccentric Hamstring', scheme: '3 x 8', trackWeight: false },
+          { letter: 'B2', name: 'KB Sumo Deadlift', scheme: '3 x 15', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Lateral Box Step Down', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C2', name: 'Banded Ankle Dorsiflexion', scheme: '3 x 15', trackWeight: false },
+          { letter: 'C3', name: 'Hollow Holds', scheme: '3 x 30s', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Tabata Core',
+            scheme: 'For Completion',
+            detail: `Banded Stationary Bear Crawl (or Pillar)
+
+20s W, 10s R, 8 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Wall Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Quadruped Wrist Mobility', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const OCTOBER: ProgramDay[] = []
