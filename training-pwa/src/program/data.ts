@@ -21020,7 +21020,167 @@ Rower 2,000/1,500/1,000 meters
   },
 ]
 
-const DECEMBER: ProgramDay[] = []
+const DECEMBER: ProgramDay[] = [
+  // ── Dec 1 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3802-3805 — mapped from Dec 2 '25 Tue)
+  {
+    title: 'Weighted Push Ups + Capacity CC + Johnson\'s Arm Routine',
+    coachInstructions:
+      'Points of Performance. Workout Framing: Building total body aerobic capacity as well using weighted push ups to challenge the athletes core strength. B Block: Athletes will perform weighted push ups on toes or knees; partner will help load and unload the weight; set 1 of push ups should be moderately challenging; adjust weight for set 2 to hit a 8-12 rep max; use same weight for set 3 and perform drop set by taking weight off athlete. Warm-up: Push up-1x6, DB high row-1x8. C Block: Keep athletes heart rates up by encouraging constant movement or increasing intensity of lifts (i.e. tempo, resistance). Warm-up: Hex or KB deadlift-1x5, banded pull down-1x5ea. Modification and Notes B Block: Set up notes: Groups of 2 or 3; one bench per group; groups of 3 exercise order: Push ups → reverse fly → spotter. Athletes with wrist issues can try holding dumbbells for the their push ups or elevate their hands on the barbells. C Block: Set up notes: Move bikes in front of heavy bags; perform deadlifts on carpet, SA band lat pull down inside the cage, pallof press outside the cage, dynamic step ups in front of db/kb racks, & pillar w/reach in front of the room. D Block: Set Timer: A-:30, P-:15, C-8, F-N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Shoulder Mobility #2',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Full Size band
+
+(Split Class into 2 Stations)
+
+Station 1
+1:00 Band Shoulder Mobility
+
+Station 2
+10 Push Ups
+5ea Kneeling lat Stretch
+2 Rounds
+
+(All together)
+5ea Birddogs
+8 OH Rockbacks
+30s Pillar
+5ea Staggered Stance Good Mornings
+5ea SL RDL
+5 Squats
+2x5 KB Deadlifts`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Weighted Push Ups', scheme: '8, MAX, MAX', trackWeight: true },
+          { letter: 'B2', name: 'DB Incline High Row', scheme: '3 x 12', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Capacity CC',
+            scheme: 'For Rounds',
+            detail: `15 KB Deadlift or Hex Bar Deadlift
+10 Floor Pullover
+10ea Half Kneeling Pallof Press
+8ea Crossover Step Up
+8ea Pillar w/ Reach
+
+MAX Rounds in 15min`,
+            tag: 'For Rounds',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: "Johnson's Arm Routine",
+            scheme: 'For Completion',
+            detail: `Plate Curls
+DB Skull Crushers
+
+30s W, 15s Rotate`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Band Shoulder Mobility', scheme: '1 x 1:00', trackWeight: false },
+          { letter: 'E2', name: 'Posterior Hip Stretch', scheme: '1 x 1:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Dec 2 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3806-3808 — mapped from Dec 3 '25 Wed)
+  {
+    title: 'Aerobic Capacity + Bullet Proof Body',
+    coachInstructions:
+      'Points of Performance. Workout Framing: If athletes are beat up from the week encourage them to stay in zone 2 to promote recovery; athletes who are ready to go can push themselves to zone 3 and zone 4. Modification and notes: B Block Set up notes: Rowers on the rug; bikes just off the rugs; abs in front of room; perform squats in front of DB/KB racks. Set Time A-2:00min, P-:60s, C-4, F-:90s. C Block.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Condo/Full Body',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat
+
+2:00 Bike/Jump Rope/
+or
+Coach Led Quick Feet Circuit
+
+5ea Kneeling T-Spine Rotation
+20s ea Side Pillar
+15s ea Pigeon Stretch
+5ea Plank w/ Shoulder Tap
+8 Push Ups
+10 Bridges
+10 Goodmornings
+5ea Split Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Aerobic Capacity',
+            scheme: 'For Completion',
+            detail: `Row 600/500/400/350/300 meters
+Bike 35/30/25/15 calories
+MAX Rounds- 30ea Jab Sprints, 10 Air Squats
+MAX Rounds- Toe touches x 20, leg lifts x 5, core scissors x 10ea
+2 min W, 60 sec Rotate, 2 rounds
+90 sec rest/round`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Bullet Proof Body',
+            scheme: 'For Completion',
+            detail: `8 Kneeling Knee Extensions
+12ea Banded Fire Hydrants
+8 DB Floor Fly
+10e SL Deficit Calf Raises
+
+2-3 rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D', name: 'Power Athlete Cool Down 2', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+]
 
 export const MONTH_NAMES = [
   'January', 'February', 'March', 'April', 'May', 'June',
