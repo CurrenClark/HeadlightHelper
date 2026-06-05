@@ -14337,6 +14337,251 @@ Assault Bike
       },
     ],
   },
+  // ── Aug 17 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3519-3522 — mapped from Aug 18 '25 Mon)
+  {
+    title: 'HBBS + Stations + Go, Go, Go Assault Bike',
+    coachInstructions:
+      'Points of Performance. B Block: Athlete may perform HBBS or Goblet squats w/ 20s ea Side pillar. Ensure athletes are starting using a weight they could do for 12-15 reps, then have them work up in weight. Drop weight for final burnout set. 60s Rest between sets. WU-2x6. C&D Block: Split the class into 2 groups, one group will start on "Station 1" the other will start on "Station 2", they will have 5min to complete MAX Rounds at each station then have 90s to switch to Station (Goal 3 rnds). E Block: Athletes will stay on their bike for 3 rounds of 10s W, 10s R, then will have 10s to switch who is on the bike. Once everyone has completed their 3 Rounds repeat once more. Modifications and Notes: C&D Block: Set Timer: A=5:00, P=1:30, C=2, F=N/A. E Block: (9min to complete). Set Time: A=:10, P=:10, C=3, F=:10.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Squat/Hex Bar',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband for walks, 5-10lb weight for Steering Wheel Squats
+
+20s TA Activation
+5 Squat Rock backs
+5ea Adductor Rock backs
+5ea CL Dead bugs
+5 4-Way Dead bugs
+5ea World's Greatest Stretch
+10 Glute Bridges
+5ea Hip Airplanes
+5 Banded Good mornings
+5 Banded Squats
+10ea Banded Lateral Walks
+10 Steering Wheel Squats (10lb max)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B', name: 'High Bar Back Squat', scheme: '8, 8, 12', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STATION 1',
+        exercises: [
+          { letter: 'C1', name: 'SL Hip Thrust', scheme: '1 x 8', trackWeight: true },
+          { letter: 'C2', name: 'Banded Forward And Reverse Walks', scheme: '1 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STATION 2',
+        exercises: [
+          { letter: 'D1', name: '4 Way Dead Bug', scheme: '1 x 10', trackWeight: false },
+          { letter: 'D2', name: 'Pallof Press', scheme: '1 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Go, Go, Go - Assault Bike Sprints',
+            scheme: 'For Calories',
+            detail: `Assault Bike Sprints
+
+Up to 4 people per Bike
+
+10s Work, 10s Rest, 3 Rounds, 10s for the next person to hop on
+
+2 Rounds (~9min)
+-Post total Calories to Leaderboard`,
+            tag: 'For Calories',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'F', name: 'Power Athlete Cool Down', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Aug 18 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3523-3525 — mapped from Aug 19 '25 Tue)
+  {
+    title: 'SA DB Row + Weighted Push Ups + Full-CC',
+    coachInstructions:
+      'Points of Performance. B Block: Drop weight for Final set (use as burnout). Even if athletes are doing pushups from the knees I want to challenge them to add some weight, unless they have pre-existing shoulder issues. Ensure hand/wrist/elbow positioning is locked in. WU-1x6ea SA DB Row, 1x8 Push Ups. C Block: Keep athletes moving here, quick block. WU- 1x5ea Step Up, 1x5ea SL RDL. D Block: Have athletes keep it light and quick on this block. 4 RFT- 15min cap. Modifications and Notes: B Block: Push Up Progression- Barbell, Knees, Toes, Weighted.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Conditioning',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, KB for Pull through and Rows
+
+30s Pillar
+5ea Plank w/shoulder taps
+5ea DB Pull Through
+10 Miniband front lifts
+10 Miniband Chest Press
+5 Good Mornings
+5ea Scap Retractions
+5ea SA Rows
+5ea Reverse Lunge w/ Leg Raise
+8 Zottmon Curls`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'SA DB Row', scheme: '6, 6, 12', trackWeight: true },
+          { letter: 'B2', name: 'Weighted Push Ups', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Step Up', scheme: '2 x 8', trackWeight: true },
+          { letter: 'C2', name: 'SL RDL', scheme: '2 x 8', trackWeight: true },
+          { letter: 'C3', name: 'Monster Holds', scheme: '2 x 20s', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Full-CC',
+            scheme: 'For Time',
+            detail: `20yd Explosive Sled Chest Press
+10ea SL Elevated Bridge
+40yd MB Squat to Chest Pass (intermittent weather- 20 MB Chest Pass in to Pillar)
+12 Ring Row
+
+4 RFT - 15min cap`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'E1', name: 'Band Shoulder Mobility', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: '3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Aug 19 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3526-3528 — mapped from Aug 20 '25 Wed)
+  {
+    title: 'Aerobic Capacity + HIIT + Core Ladder',
+    coachInstructions:
+      'Points of Performance. B & C Block: Athletes will ONLY PERFORM EITHER B or C Block. Set Timer for HIIT Group, Aerobic Capacity Group will Rotate at the same time as HIIT Group. Modifications and Notes: Set Up Notes: Rowers to the front of the gym; Assault Bike off the edge of the carpet; Speed Ladders outside; 4 Ropes on Main floor. Set Timer: A=:20, P=:10, C=8, F=1:00. E Block: 20-30-40, 40-30-20. Up and back Down the Ladder For Time.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Condo/Full Body',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat
+
+2:00 Bike/Jump Rope/or 7/11 Run
+then
+Coach Led Quick Feet Circuit
+
+5ea Kneeling T-Spine Rotation
+20s ea Side Pillar
+15s ea Pigeon Stretch
+5ea Plank w/ Shoulder Tap
+8 Push Ups
+10 Bridges
+10 Goodmornings
+5ea Split Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Aerobic Capacity',
+            scheme: 'For Calories',
+            detail: `Rower
+Suitcase Carry (switch every 20yds)
+Speed Ladder (Coaches choice, give 4-5 different options)
+MB Squat to Chest Pass (intermittent weather- Chest pass into pillar)
+
+4:00 Work, 1:00 Rotate, 1 Round
+-Post Assault Bike calories to Leaderboard`,
+            tag: 'For Calories',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'HIIT',
+            scheme: 'For Completion',
+            detail: `Assault Bike
+Sled Push
+Rope Slams
+Jab Sprints
+
+20s Work, 10s Rest, 8 Rounds, 1:00 Rotate
+-Post Sled distance to Leaderboard`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Core Ladder 2.0',
+            scheme: 'For Time',
+            detail: `20 V-Ups (or Leg Lifts)
+30 Suitcase Crunches
+40 Reverse Crunches
+
+Up and back Down the Ladder For Time (8min cap)`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Coach Discretion Cool-Down',
+            scheme: 'For Completion',
+            detail: `You may use the Cool-down below or tackle any limitations you saw during the session`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 const SEPTEMBER: ProgramDay[] = []
