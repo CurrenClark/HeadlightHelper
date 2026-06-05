@@ -17677,6 +17677,145 @@ If more than 18 athletes, groups of 4 and set timer for A=:20, P=:15, C=16, F=N/
       },
     ],
   },
+  // ── Oct 7 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3658-3659 — mapped from Oct 8 '25 Wed)
+  {
+    title: 'Push Or Be Pushed + Kneehab 2',
+    coachInstructions:
+      'Points of Performance. B Block: For sessions larger than 12 have one athlete at sled station alternate and complete 20 total Duck Unders if Sleds back up. Max Rounds in 20min cap, have athletes aim for 3-4 rounds. C Block: Have athletes keeps weights/resistence light to focus on stability and tension. Have athletes with preexisting knees issues perform Squat Rockbacks.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up TB',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mini Band
+
+2 Minutes on: Bike/Rower/Jump Rope
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+5ea Birddogs
+20s ea Side Pillar
+10 Good Mornings
+20s ea ISO Airplanes
+10 Squats
+5ea Reverse Lunge w/ Raise
+Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Push Or Be Pushed',
+            scheme: 'For Rounds',
+            detail: `80yd Sled Push (consistent jog weight)
+40yd ea side Suitcase Carry
+30/24/ or 18 cal Bike (~2min)
+20 4-Way Deadbugs
+
+Max Rounds in 20min`,
+            tag: 'For Rounds',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Kneehab 2',
+            scheme: 'For Completion',
+            detail: `10ea side Prone SL Band Hamstring Curls
+10ea Lateral Box Step Down
+10ea BW Deep Lunges or Squat Rockback
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Oct 8 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3660-3662 — mapped from Oct 9 '25 Thu)
+  {
+    title: 'HBBS + Goblet Squat + Core Cramper',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes will ONLY PERFORM ONE, either HBBS or Goblet Squat Giant set. Have athletes drop weight (~10%) for final set of 12, treat as a burn out set. Progress RFD Step Up to Agility Scissor Jumps. Warm Up: HBBS-2x8. C Block: Warm Ups: SL hip Thrust- 1x8ea. Modifications and Notes: C Block: 8min cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Squat Day Warm Up',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Band for banded squats
+
+Walking Mobility
+20s TA Activation
+5ea CL Deadbugs
+5 4-Way Deadbugs
+20s ea Side Pillar
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+5ea HK Hip Flexor Stretch
+10 Bridges w/ 1s Pause
+10 Banded Goodmornings
+5 Banded Tempo Squats
+5 Banded 1 1/4 Squats
+
+Goblet Squat 1x10`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'High Bar Back Squat', scheme: '8, 8, 12', trackWeight: true },
+          { letter: 'B2', name: 'RFD Step Up', scheme: '3 x 6', trackWeight: true },
+          { letter: 'B3', name: 'Agility Scissor Jump Progression', scheme: '3 x 6', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Goblet Squat', scheme: '8, 8, 12', trackWeight: true },
+          { letter: 'C2', name: 'RFD Step Up', scheme: '3 x 6', trackWeight: true },
+          { letter: 'C3', name: 'Wall Pillar', scheme: '2 x 20s', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'SL Hip Thrust', scheme: '3 x 10', trackWeight: true },
+          { letter: 'D2', name: 'SL GHR Curls', scheme: '3 x 10', trackWeight: false },
+          { letter: 'D3', name: 'Med Ball Squeeze Pike-Up', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Core Cramper',
+            scheme: 'For Completion',
+            detail: `12 Leg Lifts or V-Ups as progression
+8ea side Foam Roller Figure 8s
+12 Reverse Crunches or 12 Hanging Knees to Chest
+
+3 RFT (8min cap)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 const NOVEMBER: ProgramDay[] = []
