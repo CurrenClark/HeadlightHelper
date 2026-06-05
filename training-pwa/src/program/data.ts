@@ -20461,6 +20461,238 @@ Station 3
       },
     ],
   },
+  // ── Nov 23 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3776-3779 — mapped from Nov 24 '25 Mon)
+  {
+    title: 'DB Split Squat + Capacity CC + Team Bike Sprints',
+    coachInstructions:
+      "Points of Performance. Workout Framing: Goal today is to use high reps, short rest times, and moderate weight to induce fatigue; encourage the athlete to challenge themselves with intensity but also encourage them to keep moving and keep heart rates up. B Block: Rest 30 seconds between sets. Warm Up: Split squats-1x5ea. C Block: Barbell Bridge: If class is 12 people or less use 4 barbells; greater than 12 use 6 barbells with the following weights inside the rack: 65#, 75#, 95#, 135#- add lower weight barbells as needed- Progress to Barbell Elevated Bridge w/ box. Warm Up: Ring Row-1x5, Barbell Bridge-1x6. D Block: Groups of 4 will compete with themselves to get as many calories a group as possible. Group calorie goals: 100/150/or 200+. Modifications and Notes B Block: Athletes with preexisting knee issues may perform Step Ups. Encourage athletes to keep sets to about 3 minutes. If athletes finish early have them work on wrist mobility. C Block: Set up Notes: Set up Barbells on safety arms w/ prescribed weights inside the rack; can use back racks as needed. Bear crawl- athletes with wrist issues may perform bird-dogs x10ea. D Block: Athletes will work for 10s and then have 10s to rotate to the next teammate; complete 5 Rounds per athlete. Set Timer: A-:10, P-:10, C-20, F-N/A. Have each group write total Calories in NW Corner of gym in chalk.",
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Hip Mobility #2',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, KB for Goblet Rev lunge
+
+(Split class into 2 Stations)
+
+Station 1-Hip Release
+10ea Worlds Greatest Stretch
+15s ea Posterior Hip Stretch
+1 Round
+
+Station 2- Glute/core Activation
+5ea SL Bridges
+5 Bridges
+8 4-Way Deadbugs
+2 Rounds
+
+(Everyone Together)
+5 Push Ups
+5ea Lateral Lunge
+5ea Goblet Reverse Lunges
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'UNILATERAL LOWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Split Squat', scheme: '3 x 10', trackWeight: true },
+          { letter: 'B2', name: 'Dragonflies', scheme: '3 x 8', trackWeight: false },
+          { letter: 'B3', name: 'Meadows Spider Walk', scheme: '3 x 8', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Capacity CC',
+            scheme: 'For Time',
+            detail: `10 Ring Rows
+10 BB Bridge- Progress to Elevated BB Bridge
+10ea Banded Stationary Bear Crawl
+20yds ea Suitcase Carry
+
+4 RFT 12min cap`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Team Bike Sprints',
+            scheme: 'For Calories',
+            detail: `Assault Bike
+(Groups of 4)
+
+10s Work, 10s switch, 5 Rounds
+
+-Have each group write total Calories in NW Corner of gym in chalk`,
+            tag: 'For Calories',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Nov 24 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3780-3782 — mapped from Nov 25 '25 Tue)
+  {
+    title: 'Weighted Push Ups + Capacity CC + Arms',
+    coachInstructions:
+      'Points of Performance. Workout Framing: Building total body aerobic capacity as well using weighted push ups to challenge the athletes core strength. B Block: Athletes will perform weighted push ups on toes or knees; partner will help load and unload the weight Adjust weight to hit 8-12 rep max on 3rd set of push ups. Warm-up: Push up-1x6, reverse flyes-1x8. C Block: Keep athletes heart rates up by encouraging constant movement or increasing intensity of lifts (i.e. tempo, resistance). Warm-up: Hex or KB deadlift-1x5, banded pull down-1x5ea. Modification and Notes B Block: Set up notes: Groups of 2 or 3; one bench per group; groups of 3 exercise order: Push ups → reverse fly → split squats. Athletes with wrist issues can try dumbbells for their push ups or elevate their hands on the barbells. C Block: Set up notes: Move bikes in front of heavy bags; perform deadlifts on carpet, SA band lat pull down inside the cage, pallof press outside the cage, dynamic step ups in front of db/kb racks, & pillar w/reach in front of the room. D Block: Set Timer: A-:30, P-:15, C-8, F-N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Shoulder Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Full Size band, KB for deadlifts
+
+1:00 Band Shoulder Mobility
+8 OH Rockbacks
+5ea Kneeling lat Stretch
+5ea Birddogs
+30s Pillar
+10 Goodmornings
+5ea SL RDL
+10 Squats
+10 KB Deadlifts`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'UPPER PUSH',
+        exercises: [
+          { letter: 'B1', name: 'Weighted Push Ups', scheme: '8, 8, MAX', trackWeight: true },
+          { letter: 'B2', name: 'Incline Bench Reverse Flyes', scheme: '3 x 10', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Capacity CC',
+            scheme: 'For Time',
+            detail: `15 KB Deadlift or Hex Bar Deadlift
+10ea HK SA Banded Lat Pull Down
+10ea Pallof Press
+8ea Dynamic KB Step Up
+8ea Pillar w/ Reach
+
+3 RFT 15 minute AMRAP`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Arms',
+            scheme: 'For Completion',
+            detail: `Alternating DB Hammer Curl
+Banded Triceps Push-down
+
+30s W, 15s Rotate, 4 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Nov 25 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3783-3785 — mapped from Nov 26 '25 Wed)
+  {
+    title: 'Aerobic Capacity + Bulletproof Body',
+    coachInstructions:
+      'Points of Performance. Workout Framing: Goal to is to stay between zone 2 and zone 3 cardio; if athletes are beat up from the week encourage them to stay in zone 2 to promote recovery; athletes who are ready to go can push themselves to zone 3. Modification and notes B Block: Set up notes: Rowers on the rug; bikes just off the rugs; side pillars in front of cages; v-ups performed in front of room. Set Time A-4:00min, P-:90s, C-4. C Block.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Condo/Full Body #2',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat
+
+(Everyone together)
+2:00 Bike/Jump Rope/or Rower
+or
+Coach Led Quick Feet Circuit
+
+5ea Kneeling T-Spine Rotation
+20s ea Side Pillar
+15s ea Pigeon Stretch
+5ea Plank w/ Shoulder Tap
+
+(Split class into 2 stations)
+Station 1
+8 Push Ups
+10 Bridges
+2 Rounds
+
+Station 2
+10 Ring Rows
+5ea Split Squats
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Aerobic Capacity',
+            scheme: 'For Completion',
+            detail: `Row 1200/1000/800/700/600 meters
+Bike 70/60/50/40/30 calories
+MAX Rounds- 10ea Side pillar w/ SA band row , 5ea SL RDL
+MAX Rounds- 10 MB Chest Pass, 10 V-ups
+
+4 min W, 90 sec Rotate, 1 rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Bulletproof Body',
+            scheme: 'For Completion',
+            detail: `DB Floor Flyes x8
+Prone Plate press x10
+Adductor Variation x10ea
+Wall tib raises x15
+
+3 rounds 10 min CAP`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'D', name: 'Power Athlete Cool Down', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const DECEMBER: ProgramDay[] = []
