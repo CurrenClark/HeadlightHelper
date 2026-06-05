@@ -17955,6 +17955,77 @@ Goblet Squat 1x10`,
       },
     ],
   },
+  // ── Oct 12 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3669-3671 — mapped from Oct 13 '25 Mon)
+  {
+    title: 'BB Hip Thrust + DB FFE Split Squat + Bike Bash',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes with knee pain may perform Standard Split Squats for same rep count. Warm Ups: FFE Split Squats- 1x8ea, BB Hip Thrust- 1x10. C Block: Warm ups: SL Elevated Bridge-1x6ea. Modifications and Notes: B Block: Athletes with preexisting knee issues may perform Split squats or Body Weight Reverse Lunges. D Block: Groups of 3- set timer for A=:10, P=:10, C=12, F=N/A. For sessions larger than 18; Extra groups will perform Sled Sprints for the same intervals.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Lunge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+5ea HK Hip Flexor Stretch
+20s ea Static Worlds Greatest Stretch
+5ea CL Deadbugs
+5 Way Deadbug
+10 Glute Bridge + 10s ISO Hold
+3ea Birddogs w/ Ankle Circles
+20s ea ISO Airplane
+10 YD Walking Lunges
+5ea Lateral Lunge
+5ea SL RDL
+5ea Bodyweight Split Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'BB Hip Thrust', scheme: '3 x 10', trackWeight: true },
+          { letter: 'B2', name: 'DB FFE Split Squat', scheme: '3 x 10', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SL Elevated Bridge', scheme: '3 x 12', trackWeight: false },
+          { letter: 'C2', name: 'KB Supported Deadbug Hands', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C3', name: 'Wall Tib Raise', scheme: '3 x 15', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Bike Bash',
+            scheme: 'For Completion',
+            detail: `Assault Bike
+
+10s sprint, 50 rest, 4 rounds
+Groups of 3- set timer for A=:10, P=:10, C=12, F=N/A
+
+For sessions larger than 18; Extra groups will perform Sled Sprints for the same intervals`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Spinal Wave', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Wall Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const NOVEMBER: ProgramDay[] = []
