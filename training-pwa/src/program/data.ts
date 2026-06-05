@@ -18679,6 +18679,142 @@ Goblet Squat 1x10`,
       },
     ],
   },
+  // ── Oct 23 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3700-3702 — mapped from Oct 24 '25 Fri)
+  {
+    title: 'Close Grip Bench Press + Compound Conditioner + 3 Way Shoulder W/ BPA',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes will spot one another on Close Grip Bench Press, then complete the other 2 movements together. Warm Ups: Close Grip Bench Press- 1x10. C Block: Warm Up: HK SA OH Press 1x8ea. Xmin Cap. D Block: Athletes will grab a set of weights in the following order- Front Raises (moderate weight), Lateral Raise (light weight), and a band for Band pull Aparts.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Press',
+            scheme: 'For Completion',
+            detail: `Equipment needed: 1 Light dumbbell (5-15lbs), 1 dumbbell for OH Press
+
+30s Pillar
+5ea Plank Shoulder Taps
+20s ea Side Pillar
+10YD Inchworms
+7 DB External Rotations
+7 HK SA DB OH Press
+7 DB Scap Retraction
+5 Eccentric Pushups
+5 Ring Chin Ups
+5 Good Mornings
+20s ea ISO Airplanes`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Close Grip Bench Press', scheme: '3 x 10', trackWeight: true },
+          { letter: 'B2', name: 'Quadruped Banded Shoulder Clocks', scheme: '3 x 6', trackWeight: false },
+          { letter: 'B3', name: 'Heel Touches', scheme: '2 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Compound Conditioner',
+            scheme: 'For Time',
+            detail: `10ea HK SA OH Press
+12/10/ or 8cal Assault Bike
+10 Ring T's
+20yd ea Mixed Carry
+
+4 RFT (15min cap)`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D', name: '3 Way Shoulder W/ BPA', scheme: '2 x 10', trackWeight: true },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Banded Chest Opener', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Kneeling Lat Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Oct 24 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3703-3705 — mapped from Oct 25 '25 Sat)
+  {
+    title: 'High Bar Back Squat + SL Hip Thrust + Sled Sprint/Rower',
+    coachInstructions:
+      'Athletes can Choose either Swoll Saturday or Aerobic Capacity. Points of Performance. B Block: Warm Ups: HBBS 1x10. C Block: Warm Ups: SL Hip Thrust-1x10, DB Incline Row 1x10.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, 2 Light Dumbbells for Lateral Raise
+
+10 Cat Camels
+5ea Bird Dogs w/ Ankle Circles
+5ea Pillar Reach
+5ea Plank Shoulder Taps
+5ea stationary Bear Crawl
+2x5 Pushup
+10 arm circles forward and backward
+7 Standing DB OH Press
+7 DB Lateral Raise
+7 Double arm floor fly`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B', name: 'High Bar Back Squat', scheme: '3 x 10', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SL Hip Thrust', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C2', name: 'DB Incline Row', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C3', name: 'Seated Banded Low Row', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'SA Supinated Bicep Curl', scheme: '2 x 15', trackWeight: true },
+          { letter: 'D2', name: 'Band Tricep Pushdown', scheme: '2 x 15', trackWeight: false },
+          { letter: 'D3', name: '3 Way Deficit Calf Raise', scheme: '2 x 12', trackWeight: true },
+        ],
+      },
+      {
+        header: 'CONDITIONING',
+        exercises: [
+          { letter: 'E1', name: 'Sled Sprint', scheme: '2 x 5:00', trackWeight: false },
+          { letter: 'E2', name: 'Rower', scheme: '2 x 5:00', trackWeight: false },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F', name: 'Restore #2', scheme: '1 x 8:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const NOVEMBER: ProgramDay[] = []
