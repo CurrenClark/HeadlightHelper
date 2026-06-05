@@ -16181,6 +16181,76 @@ MAX 6in Hold
       },
     ],
   },
+  // ── Sept 14 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3596-3598 — mapped from Sept 15 '25 Mon)
+  {
+    title: 'CG Bench + Step Up + Boikes',
+    coachInstructions:
+      'Points of Performance. B Block: Have athletes start with a weight they can do for 10 reps, work up in weight. WU- 2x5 CG Bench Press, 1x8 DB Y. C Block: If athletes can perform more than 12 reps, progress with a Med Ball between the knees. WU- 1x8ea SL LM HT, 1x5ea SL Squat. Modifications and Notes: C Block: Step Ups- Focus on Balance and control on the way down. Athletes can sub V-Ups for Leg Lifts. D Block: Group one will go on Rounds 1, 5, 9, 13, 17. Set Timer: A=:10, P=:10, C=20, F=N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - HZ Press',
+            scheme: 'For Completion',
+            detail: `Equipment: Miniband, Dumbbell for lateral raise
+
+10yd A Skips
+10yd Lunge w Twist
+5 Ipsilateral Deadbugs
+5 4-Way Deadbugs
+5ea Plank Shoulder Tap
+20s ea Side Pillar
+10 Mini Band Front Lift
+10 Mini Band Chest Press
+10yd or 6rep Inchworm
+10 DB Front Raise
+10 DB Floor Fly`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Close Grip Bench Press', scheme: '4 x 8', trackWeight: true },
+          { letter: 'B2', name: 'Bent Over DB Y\'s', scheme: '3 x 12', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Step Up With Knee Raise', scheme: '3 x 6', trackWeight: true },
+          { letter: 'C2', name: 'SL LM Hip Thrust', scheme: '3 x 6', trackWeight: true },
+          { letter: 'C3', name: 'V-Ups', scheme: '3 x MAX', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Boikes',
+            scheme: 'For Completion',
+            detail: `4 People per Bike
+
+Assault Bike
+
+10s W, 10s switch, 5 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'LAX Ball Pec/Anterior Delt', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Posterior Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const OCTOBER: ProgramDay[] = []
