@@ -18815,6 +18815,162 @@ Goblet Squat 1x10`,
       },
     ],
   },
+  // ── Oct 26 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3706-3709 — mapped from Oct 27 '25 Mon)
+  {
+    title: 'Bulgarian Split Squat + SL Elevated Bridge + Partner Slam And Carry',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes with knee pain may perform Standard Split Squats for same rep count. Have athletes use boxes or saety arms to elevate foot on Bulgarian SS. Warm Ups: Bulgarian SS 1x6ea, BB Hip Thrust- 1x8ea. C Block: Warm ups: SL Elevated Bridge-1x6ea. D Block: 12 or less athletes Partner Work-share Battle Rope and Farmer Carry weights. 20 Battle Rope Slams. 20yd ea side Suitcase Carry- post # to LB. 5 Rounds for Time. 8min cap. 13 or more athletes Sessions larger than 12 - teams of 4 add 10ea side Pillar w/ Reach Station and 3 or 5 cal Assault Bike station. 3 RFT. 8min cap. Modifications and Notes D Block: Sessions larger than 12 - teams of 4 add 10ea side Pillar w/ Reach Station and 3 or 5 cal Assault Bike station. 8min cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Lunge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+2:00 Speed Ladder
+
+5ea HK Hip Flexor Stretch
+20s ea Static Worlds Greatest Stretch
+5ea CL Deadbugs
+5 Way Deadbug
+10 Glute Bridge + 10s ISO Hold
+3ea Birddogs w/ Ankle Circles
+20s ea ISO Airplane
+10 YD Walking Lunges
+5ea Lateral Lunge
+5ea SL RDL
+5ea Bodyweight Split Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Bulgarian Split Squat', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B2', name: 'BB Hip Thrust', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SL Elevated Bridge', scheme: '3 x 8', trackWeight: false },
+          { letter: 'C2', name: 'Pillar W/ Leg Lifts', scheme: '3 x 8', trackWeight: false },
+          { letter: 'C3', name: 'Partner Resisted Ankle Dorsiflexion', scheme: '3 x 12s', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Partner Slam And Carry',
+            scheme: 'For Time',
+            detail: `Partner Work-share Battle Rope and Farmer Carry weights
+20 Battle Rope Slams
+20yd ea side Suitcase Carry-post # to LB
+5 Rounds for Time
+8min cap
+
+13 or more athletes
+Sessions larger than 12 - teams of 4 add 10ea side Pillar w/ Reach Station and 3 or 5 cal Assault Bike station
+3 RFT
+8min cap`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Squat Rock Back', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Posterior Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Oct 27 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3710-3713 — mapped from Oct 28 '25 Tue)
+  {
+    title: 'Neutral Grip Ring Chin Ups + DB Bent Over Row + ALF/AF/AE',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes will perform ONLY ONE either Straight arm Pull Down Giant Set or Neutral Grip Ring Chin Ups. 10 Leg Lifts each side. Warm Ups: NG Ring Chin Up-1x5. 60s Rest. C Block: Start athletes mostly upright on DB Bent Over Rows with a weight they could do for 15 reps, and emphasize core engagement throughout the entire movement. Warm Ups: DB Bent Over Row-1x8, Push Up- 1x8. Modifications and Notes D Block: Set Timer: A-:20, P-:15, C-12, F-N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Pull',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Miniband, KB
+
+10ea Suitcase Carry Marches
+5ea IL Deadbugs
+5 4-Way Deadbugs
+5ea Plank w/ KB Pull through
+5 Good Mornings
+10 Miniband Front Lifts
+10 Miniband Chest Press
+5 Hanging Scap Retractions OR Banded Scap Retraction
+5ea Reverse Lunge w/ Leg Raise
+8 Zottmon Curls`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Neutral Grip Ring Chin Ups', scheme: '2 x MAX', trackWeight: false },
+          { letter: 'B2', name: 'Seated Cone Leg Lifts', scheme: '3 x 10', trackWeight: false },
+          { letter: 'B3', name: 'Banded Wall Slides', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Straight Arm Pulldown', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C2', name: 'Seated Cone Leg Lifts', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C3', name: 'Banded Wall Slides', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'DB Bent Over Row', scheme: '3 x 10', trackWeight: true },
+          { letter: 'D2', name: 'Push Up', scheme: '10, 10, MAX', trackWeight: false },
+          { letter: 'D3', name: 'Band Pull Aparts', scheme: '3 x 15', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'ALF/AF/AE',
+            scheme: 'For Time',
+            detail: `ISO Vertical Pallof Press RT
+ISO Vertical Pallof Press LT
+ISO Bench Superman
+Pillar Body Saw
+
+20s Work, 15s Rotate, 3-4 Rounds`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: 'Ring/Box Assist Dead Hang', scheme: '1 x 1:00', trackWeight: false },
+          { letter: 'F2', name: 'Shoulder Myofascial Release', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const NOVEMBER: ProgramDay[] = []
