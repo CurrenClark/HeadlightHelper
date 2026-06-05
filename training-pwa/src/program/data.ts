@@ -16016,6 +16016,171 @@ MAX Pillar
       },
     ],
   },
+  // ── Sept 11 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3590-3592 — mapped from Sept 12 '25 Fri)
+  {
+    title: 'DB FFE Split Squat + Pick Your Poison',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes start with a weight they could do for 10 reps and then work up in weight. WU-1x6ea FFE SS, 1x8ea SA KB Row. C Block: HK SA OH Press- keep it light and tight. WU- 1x8 HK SA OH Press, 1x5ea SL GHR Curl. D Block: Athletes will ONLY PERFORM ONE either Ropes and Bags OR Bikes and Rowers. 15s Work, 15s to rotate Stations, 5 Rounds. Modifications and Notes: B Block: Athletes with pre-existing knee issues may perform Step Up or Split squats in place of FFE SS. D Block: If more than 8 people want to do each station have extra athletes on bags perform MB Chest Pass into Pillar. Set Timer: A=:15, P=:15, C=10, F=N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Lunge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+5ea HK Hip Flexor Stretch
+5ea Plank w/ Shoulder tap
+5ea CL Deadbugs
+20s ISO Glute Bridge
+3ea Birddogs w/ Ankle Circles
+2x5 Push Ups
+20s ea ISO Airplane
+5ea Lateral Lunge
+5ea SL RDL
+10ea Bodyweight Split Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB FFE Split Squat', scheme: '4 x 6', trackWeight: true },
+          { letter: 'B2', name: 'SA KB Row', scheme: '3 x 12', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SL GHR Curls', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C2', name: 'HK SA OH Press', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C3', name: 'SL Alternating V Ups', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C4', name: 'Bench Adduction', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Pick Your Poison',
+            scheme: 'For Meters',
+            detail: `Battle Rope Squat w/ Waves and Jab Sprints
+
+or
+
+Bikes and Rowers
+
+15s W, 15s rotate, 5 Rounds`,
+            tag: 'For Meters',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Box Adductor Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Sept 12 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3593-3595 — mapped from Sept 13 '25 Sat)
+  {
+    title: 'Saturday Swoll or Aerobic',
+    coachInstructions:
+      'Athletes will Choose either Swoll Saturday or Aerobic Capacity. Athletes will start on either B Block or C Block, then perform the D and E Block Together.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up TB',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mini Band
+
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+5ea Birddogs
+20s ea Side Pillar
+5ea Contralateral Dedabugs
+10 Floor Slides
+10 Bridges + 5ea SL Bridge
+10 Good Mornings
+20s ea ISO Airplanes
+10 Squats
+5ea Reverse Lunge w/ Raise
+10 Mini Band Chest Press
+Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'High Bar Back Squat', scheme: '4 x 8', trackWeight: true },
+          { letter: 'B2', name: 'Band Lateral Walks', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Slight Decline DB Bench Press', scheme: '10, 8, 6, MAX', trackWeight: true },
+          { letter: 'C2', name: 'SA DB Row', scheme: '12, 10, 8, MAX', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'DB Reverse Lunge', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D2', name: 'Reverse Fly', scheme: '3 x 12', trackWeight: true },
+          { letter: 'D3', name: 'Banded 1¼ Squat', scheme: '3 x 8', trackWeight: false },
+          { letter: 'D4', name: 'Ring Row', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Abs Of Steel',
+            scheme: 'For Completion',
+            detail: `MAX Suitcase Crunches
+MAX Heel Touches
+MAX 6in Hold
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'Aerobic Capacity',
+            scheme: 'For Completion',
+            detail: `8:00 Assault Bike
+8:00 Rower
+
+1 Round`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'G', name: 'Restore #2', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const OCTOBER: ProgramDay[] = []
