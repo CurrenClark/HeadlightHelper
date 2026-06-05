@@ -20008,6 +20008,235 @@ Max Rounds in 15min`,
       },
     ],
   },
+  // ── Nov 16 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3758-3760 — mapped from Nov 17 '25 Mon)
+  {
+    title: 'Cluster Incline DB Bench Press + Ring Row + 3 Way Shoulder',
+    coachInstructions:
+      'Points of Performance. B Block: Have athletes Keep the same weight from set 1 for set 2, drop 5lbs for set 3. Warm ups: Cluster Press 1x3. C Block: Ensure athletes are keeping a strong hinge posture on SA Landmine Rows. Warm ups: Ring Row 1x8, Straight Arm Lat Pull 1x10ea. D Block: Have athletes keep weights light and focus on shoulder stability. Modifications and Notes B Block: Athletes with shoulder issues may perform DB Hex Press. D Block: 8min Cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Press',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat, Miniband, Light Dumbbell for HK OH Press
+
+30s Pillar
+5ea Plank Shoulder Taps
+20s ea Side Pillar
+10YD Inchworms
+10 Mini Band OH Press
+10 Mini Band Chest Press
+7 HK SA DB OH Press
+7 DB Scap Retractions
+5 Eccentric Pushups
+5 Good Mornings
+5ea Hip Airplanes`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Cluster Incline DB Bench Press', scheme: '3, MAX, 5', trackWeight: true },
+          { letter: 'B2', name: 'SA Band External Rotation', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Ring Row', scheme: '3 x MAX', trackWeight: false },
+          { letter: 'C2', name: 'Straight Arm Pulldown', scheme: '3 x 8', trackWeight: false },
+          { letter: 'C3', name: 'Wall Pillar', scheme: '3 x 30 s', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D', name: '3 Way Shoulder W/ BPA', scheme: '3 x 10', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'E1', name: 'Bar Lat Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Door Overhead Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Nov 17 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3761-3763 — mapped from Nov 18 '25 Tue)
+  {
+    title: 'B Stance SL RDL + SL LM Hip Thrust + Core Cramper',
+    coachInstructions:
+      'Points of Performance. B Block: B Stance RDL- Have athletes Keep the same weight from set 1 for set 2, drop 5lbs for set 3. On Suitcase KB DL ensure athletes use a weight they can maintain for all 16 total reps. Warm up: SL RDL 1x8ea, KB Suitcase DL 1x6ea. C Block: Keep athletes moving through this block as the Hip Thrust tend to take some time for weight adjustments. Warm Ups: Hip Thrust 1x10, Step Up 1x8ea. D Block: Athletes will have 8 min to complete 3 Rounds of the core finisher. Modifications and Notes B Block: For athletes that struggle to maintain neutral spin on Suitcase DL, have them elevate their weight on a box or plate. D Block: Athletes may progress Leg Lifts to V Ups. 8min cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Hinge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Large Band- banded rows,
+
+Walking Mobility
+30s Pillar
+20s ea ISO Birddogs
+30s TA Activation
+5ea Worlds Greatest Stretch
+10 Glute Bridges
+5 360 Breath Good Mornings
+10 ea Banded Kelso Shrugs
+10 ea Banded Rows
+5ea Walking SL RDLs`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'B Stance SL RDL', scheme: '8, MAX, 10', trackWeight: true },
+          { letter: 'B2', name: 'KB Suitcase Deadlift', scheme: '3 x 6', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SL LM Hip Thrust', scheme: '3 x 12', trackWeight: true },
+          { letter: 'C2', name: 'SL Squat To Box', scheme: '3 x 6', trackWeight: true },
+          { letter: 'C3', name: 'Banded Ankle Dorsiflexion', scheme: '3 x 15', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Core Cramper',
+            scheme: 'For Completion',
+            detail: `12 Leg Lifts or V-Ups as progression
+16 Total Roller Figures 8s
+12 Reverse Crunches or 12 Hanging Knees to Chest
+3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'E1', name: 'Foam Roll Hamstrings', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'HK 3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Nov 18 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3764-3766 — mapped from Nov 19 '25 Wed)
+  {
+    title: 'CONDO + Movin And Groovin + Shoulders/Glutes/Arms + Core',
+    coachInstructions:
+      'B Block: Ensure Athletes maintain neutral spine on Rower as they get into later rounds. C Block: Athletes can choose from any of the 3 Giant Sets. Modifications and Notes B Block: Set Timer: A-:40, P-:40, C-16, F-N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - CONDO',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+Heart Rate Circuit: ~40s ea station
+-10/15cal Bike (conversational pace)
+-30 Jump Ropes or 12ea walking Lunges (low impact)
+-Quick Feet Circuit (coach led)
+
+5ea Worlds Greatest Stretch
+5 Pike Knee Tuck
+10ea Pillar With Leg Lift
+10 Glute Bridges
+10 Squat Rockbacks
+2x5 Push Ups
+5 Good Mornings
+5 SL RDLS
+10 Jump Squats or 5 Air Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Movin And Groovin',
+            scheme: 'For Calories',
+            detail: `Assault Bike
+Rower
+MB Squat to Chest Pass Throw
+Sled Sprint
+Rest
+
+60s W, 45s Rotate, 3 Rounds
+-Post Bike calories to leaderboard`,
+            tag: 'For Calories',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Shoulders, Glutes, Or Arms + Core',
+            scheme: 'For Completion',
+            detail: `Shoulders
+-10 Lateral Raises
+-10 Band Pull Aparts
+-15s 6in Hold
+
+Glutes
+-8ea Banded Bridge Marches
+-8ea SL Banded Hip Extensions
+-15s 6in Hold
+
+Arms
+-10 Supinated Bicep Curls
+-10 SA Hammer Tricep Kickbacks
+-15s 6in Hold
+
+3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'RESTORE Long',
+            scheme: 'For Completion',
+            detail: `10 Cat Camel
+5 Birddogs
+2 Rounds
+Kneeling Hip Flexor Stretch x 5ea
+Bridge Complex (10 Bridges, 30s ISO Bridge hold, 5ea SL Bridge)
+Squat Rockbacks x10
+Adductor Rockbacks x 5ea
+Tempo Squats x5
+Band Distraction Ankle Mob x 15ea`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 const DECEMBER: ProgramDay[] = []
