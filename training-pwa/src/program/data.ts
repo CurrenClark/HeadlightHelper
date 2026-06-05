@@ -16251,6 +16251,184 @@ Assault Bike
       },
     ],
   },
+  // ── Sept 15 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3599-3601 — mapped from Sept 16 '25 Tue)
+  {
+    title: 'Hinge + Calves + Core Hardest Yet',
+    coachInstructions:
+      'Points of Performance. B Block: KB Sumo DL- Keep weight Light and focus on controlled hip drive. 60s Rest between Sets. WU-1x3 Partner Hamstring Curls, 1x8 KB Sumo DL. C Block: KB Suitcase DL- Ensure athletes are choosing a weight their core can handle for all 16 reps (8ea side). WU- 1x5ea Step down.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Hip Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband for Fwd/Rev Walks, KB for Goblet Rev lunge
+
+5ea HK Hip Flexor Stretch
+10 ea Worlds Greatest Stretch
+15s ea Posterior Hip Stretch
+5ea SL Bridges
+5 Bridges
+8 4-Way Deadbugs
+5ea Lateral Lunge
+10ea Banded Forward & Reverse Walks
+10ea Goblet Reverse Lunges`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Partner Hamstring Curls', scheme: '3 x MAX', trackWeight: false },
+          { letter: 'B2', name: 'KB Sumo Deadlift', scheme: '3 x 20', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'KB Suitcase Deadlift', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C2', name: 'Weighted 2 Foot Deficit Calf Raise', scheme: '3 x MAX', trackWeight: true },
+          { letter: 'C3', name: 'Wall Tib Raise', scheme: '3 x MAX', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Core Hardest Yet',
+            scheme: 'For Completion',
+            detail: `15ea Core Scissors
+15ea Russian Twist
+10 Suitcase Crunch or V-Ups
+12ea Heel Touches
+
+3 RFT 9min Cap`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Wall Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Quadruped Wrist Mobility', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Sept 16 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3602-3605 — mapped from Sept 17 '25 Wed)
+  {
+    title: 'Keep Er Movin + Arms Or Glutes',
+    coachInstructions:
+      'B Block: Athletes will choose ONE OF THE FOUR cardio stations. Groups of 3, One person working at all times. MAX Rounds in 15min. C Block: 15s Work, 15s to rotate, 3 Rounds. D Block: Athletes WILL ONLY PERFORM ONE wither Arm Work and calfs or Glute Work and calfs. Mods: Groups of 3 will PICK ONE of the 4 cardio stations, One group member must be working at all times. There goal is as a team to acquire MAX Rounds of their chosen station in 15min. MAX Rounds in 15min. C Block: Set Timer: A=:15, P=:15, C=12, F=N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - CONDO',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+2:00 Bike, Rower, 7-11 Run, or Coach led Quick Feet
+
+5ea Worlds Greatest Stretch
+5 Pike Knee Tuck
+10ea Pillar With Leg Lift
+10 Glute Bridges
+10 Squat Rockbacks
+2x5 Push Ups
+5 Good Mornings
+5 SL RDLS
+10 Jump Squats or 5 Air Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Keep Er Movin',
+            scheme: 'Max Rounds 15 min',
+            detail: `Groups of 3
+
+12/10/ or 8cal Assault Bike
+or
+200/150/ or 100m Rower
+or
+20yd Sled Push
+or
+20yd ea side Carries (SA KB Front Rack Carry, Suitcase Carry or Mixed Carry- Choose One)
+
+Groups pick ONE station; one group member working at all times.
+
+MAX Rounds in 15min`,
+            tag: 'For Rounds',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Core Stability',
+            scheme: 'For Completion',
+            detail: `Pillar
+Hollow Hold
+ISO Pallof Press RT
+ISO Pallof Press LT
+
+15s W, 15s Rotate, 3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Arms Or Glutes',
+            scheme: 'For Completion',
+            detail: `Option 1 ARM FARM + Calves
+
+10 DB Hammer Curls
+10 DB Neutral Grip Skull Crushers
+12 KB Deficit Calf Raises
+3 RDS
+
+Option 2 Booty Blaster + Calves
+
+12 Frog Pumps
+10ea Banded Lateral Walks
+12 KB Deficit Calf Raises
+3 RDS`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Coaches Discretion Cool-Down',
+            scheme: 'For Completion',
+            detail: `You may use the Cool-down below or tackle any limitations you saw during the session`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 const OCTOBER: ProgramDay[] = []
