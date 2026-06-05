@@ -18026,6 +18026,226 @@ For sessions larger than 18; Extra groups will perform Sled Sprints for the same
       },
     ],
   },
+  // ── Oct 13 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3672-3674 — mapped from Oct 14 '25 Tue)
+  {
+    title: 'NG Ring Chin Ups + SA Landmine Row + ALF/AF/AE',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes will perform ONLY ONE either Straight arm Pull Down Giant Set or Neutral Grip Ring Chin Ups. Warm Ups: NG Ring Chin Up-1x3. Athletes may also perform normal chin-ups, eccentric chin ups or partner assisted chin ups. 60s Rest between Rounds. C Block: 2s pause on pause push up. Warm Ups: SA Landmine Row-1x8ea, Push Up- 1x8. Modifications and Notes: D Block: Set Timer: A=:20, P=:15, C=12, F=N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Pull',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Miniband, KB
+
+10ea Suitcase Carry Marches
+5ea IL Deadbugs
+5 4-Way Deadbugs
+5ea Plank w/ KB Pull through
+10 Push ups
+10 Good Mornings
+10 Miniband Front Lifts
+10 Miniband OH Press
+10 Miniband Chest Press
+5 Hanging Scap Retractions OR 10 Banded Scap Retraction
+5ea Reverse Lunge w/ Leg Raise
+8 Zottmon Curls`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Neutral Grip Ring Chin Ups', scheme: '6, 6, MAX', trackWeight: false },
+          { letter: 'B2', name: 'Heel Touches', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Straight Arm Pulldown', scheme: '3 x 12', trackWeight: false },
+          { letter: 'C2', name: 'Heel Touches', scheme: '3 x 12', trackWeight: false },
+          { letter: 'C3', name: 'Miniband OH Press', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'SA Landmine Row', scheme: '4 x 10', trackWeight: true },
+          { letter: 'D2', name: 'Pause Push Ups', scheme: '4 x 10', trackWeight: false },
+          { letter: 'D3', name: 'Meadows Spider Walk', scheme: '4 x 8', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'ALF/AF/AE',
+            scheme: 'For Time',
+            detail: `HK ISO Pallof Press RT
+HK ISO Pallof Press LT
+ISO Bench Superman
+Wall Pillar
+
+20s Work, 15s Rotate, 3 Rounds`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Oct 14 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3675-3676 — mapped from Oct 15 '25 Wed)
+  {
+    title: 'Row, Pop, Wiggle + Shoulder Holder',
+    coachInstructions:
+      'Points of Performance. B Block: Ensure athletes maintain strong posture in later rounds on Rower. C Block: Have athletes keeps weights light to focus on stability and tension. Modifications and Notes: B Block: Set Timer: A=:50, P=:60, C=16, F=N/A. For sessions larger than 12, split groups into A and B Group and have B Group work while A group Rests.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up TB',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mini Band
+
+2 Minutes on: Bike/Rower/Jump Rope
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+5ea Birddogs
+20s ea Side Pillar
+10 Good Mornings
+20s ea ISO Airplanes
+10 Squats
+5ea Reverse Lunge w/ Raise
+Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Row, Pop, Wiggle',
+            scheme: 'For Completion',
+            detail: `Rower
+Cross Body Punches (Alternate sides each round)
+Battle Rope Mash Up
+Sled Push/Pull
+
+50s Work, 60s Rotate, 4 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Shoulder Holder',
+            scheme: 'For Completion',
+            detail: `12ea side SA Band Internal Rotations
+15s ISO Miniband External Rotation
+12 Prone Plate Press
+
+2-3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Oct 15 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3677-3680 — mapped from Oct 16 '25 Thu)
+  {
+    title: 'Hex Bar Deadlift + Lateral Step Up + Core Hardest Yet',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes will ONLY PERFORM ONE, either HB DL or KB DL Giant set. Progress RFD Lateral Step Up to Agility Side Shuffle Progression. Warm Up: HB DL or KB DL-2x8. Rest 60s between sets. D Block: Ensure athletes find stability at the top of each rep trying to remain on a single leg. Warm Ups: Stability Step Up-1x8ea. Modifications and Notes: C Block: 8min cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Squat Day Warm Up',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Band for banded squats
+
+Walking Mobility
+20s TA Activation
+5ea CL Deadbugs
+5 4-Way Deadbugs
+20s ea Side Pillar
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+5ea HK Hip Flexor Stretch
+10 Bridges w/ 1s Pause
+10 Banded Goodmornings
+5 Banded Tempo Squats
+5 Banded 1 1/4 Squats
+
+Goblet Squat 1x10`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Hex Bar Deadlift', scheme: '3 x 12', trackWeight: true },
+          { letter: 'B2', name: 'Lateral Step Up', scheme: '3 x 6', trackWeight: true },
+          { letter: 'B3', name: 'Agility Side Shuffle Progression', scheme: '3 x 6', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'KB Deadlift', scheme: '3 x 12', trackWeight: true },
+          { letter: 'C2', name: 'Lateral Step Up', scheme: '3 x 6', trackWeight: true },
+          { letter: 'C3', name: 'ISO Birddog', scheme: '2 x 20s', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'Eccentric Hamstring', scheme: '3 x 6', trackWeight: false },
+          { letter: 'D2', name: 'Step Up With Knee Raise', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D3', name: 'SL Band Hip Abduction', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Core Hardest Yet',
+            scheme: 'For Completion',
+            detail: `15ea Core Scissors
+10ea Pallof Press
+12 Leg Lifts
+12ea Heel Touches
+
+3 RFT 9min Cap`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: '3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'F2', name: 'Quadricep Fascial Release', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const NOVEMBER: ProgramDay[] = []
