@@ -17099,6 +17099,218 @@ Quick feet progression`,
       },
     ],
   },
+  // ── Sept 28 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3635-3637 — mapped from Sept 29 '25 Mon)
+  {
+    title: 'DB Split Squat + BB Hip Thrust + Push, Pass, Jab',
+    coachInstructions:
+      'Points of Performance. Keep warm up quick as A block takes some time. B Block: Athletes will push the weight today to focus strength in these two movement patterns. 60s rest between sets. Warm Ups: DB Split Squat- 1x8ea, BB Hip Thrust- 1x8. C Block: SL RDL-Have athletes use a moderate weight and finding stability for 1s pause at the top of each rep. Warm Ups: SL RDL-1x8ea. Modifications and Notes: B Block: Athletes with preexisting knee issues may perform Split squats or Body Weight Reverse Lunges. C Block: Have athletes that struggle with balance perform ring assissted or supported SL RDL. D Block: Set Timer: A=0:10, P=0:20, C=3, F=1:00. Sled Sprints- have athletes choose a weight they can complete 20yd with in the 10s. For Classes larger than 12, split class into A and B Group. A Group starts at 0 and B Group starts as soon as A group Finishes.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Lunge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: mat
+
+Quick feet progression
+5ea Worlds Greatest Stretch
+5ea CL Deadbugs
+5ea HK Hip Flexor Stretch
+10 Glute Bridge + 10s ISO Hold
+3ea Birddogs w/ Ankle Circles
+10 YD Walking Lunges
+5ea Lateral Lunge
+5ea SL RDL
+5ea Bodyweight Split Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Split Squat', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B2', name: 'BB Hip Thrust', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SL RDL', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C2', name: '4 Way Dead Bug', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C3', name: 'Banded Ankle Dorsiflexion', scheme: '3 x 15', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Push, Pass, Jab',
+            scheme: 'For Yards',
+            detail: `Sled Sprint - add total yards to leaderboard
+MB Chest Pass into pillar
+Jab Sprints
+
+10s W, 20s Rest, 4 Rounds, 60s Rotate`,
+            tag: 'For Yards',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Sept 29 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3638-3640 — mapped from Sept 30 '25 Tue)
+  {
+    title: 'DB Incline Row + MA Lateral Raises + ALF/AF/AE',
+    coachInstructions:
+      'Points of Performance. B Block: Warm Ups: Incline row-1x8, Lat Pull-1x8ea. C Block: Atheltes can go slightly heavier on MA Lateral Raises but have athletes shoot for 3s eccentrics. Athletes can progress Push Ups to Banded or weighted variations. Modifications and Notes: C Block: For those with shoulder issues they may perform Barbell Elevated Push Ups. D Block: Athletes with Shoulder or Wrist issue may perform Bird Dogs in place of Bear Crawls for 3x10ea side.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Pull',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Miniband, KB, light set of dumbbells for Zot curls
+
+10ea Suitcase Carry Marches
+5ea IL Deadbugs
+5 4-Way Deadbugs
+5ea Plank w/ KB Pull through
+5 Good Mornings
+10 Miniband Front Lifts
+10 Miniband Chest Press
+5 Hanging Scap Retractions OR Banded Scap Retraction
+5ea Reverse Lunge w/ Leg Raise
+8 Zottmon Curls`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Incline Row', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B2', name: 'Banded Wall Slides', scheme: '3 x 12', trackWeight: false },
+          { letter: 'B3', name: 'HK SA Band Lat Pull', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Push Up', scheme: '3 x 12', trackWeight: false },
+          { letter: 'C2', name: 'Eccentric MA Lateral Raise', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C3', name: 'Band Pull Aparts', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'ALF/AF/AE',
+            scheme: 'For Time',
+            detail: `20s ea HK Suitcase Hold
+20s ISO Bench Superman
+20yd Bear Crawl
+
+4 RFT`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Forearm Fascial Release', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Band Overhead Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Sept 30 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3641-3642 — mapped from Oct 1 '25 Wed)
+  {
+    title: 'Conditioning + Bulletproof Elbows',
+    coachInstructions:
+      'Points of Performace. B Block: Athletes with EITHER choose 7-11 run or 60yd ea side Suitcase Carry. 20min cap. C Block: Have athletes keeps weights light to focus on stability and tension.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up TB',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mini Band
+
+2 Minutes on: Bike/Rower/Jump Rope
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+5ea Birddogs
+20s ea Side Pillar
+10 Good Mornings
+20s ea ISO Airplanes
+10 Squats
+5ea Reverse Lunge w/ Raise
+Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Conditioning',
+            scheme: 'For Completion',
+            detail: `40/30/ or 20 cals Assault Bike (Roughly 3 minutes)
+7-11 Run or 60yd ea side Suitcase Carry
+600m/500m/ or 400m Rower (Roughly 3min)
+
+2 Rounds, 20min cap`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Bulletproof Elbows',
+            scheme: 'For Weight',
+            detail: `Light set of DB's or Plates (5#-15#)
+
+15 Zott's Curls
+15 Lying Tricep Extension with Twist
+15 Wrist Extension
+15 Wrist Flexion
+
+2 Rounds`,
+            tag: 'For Weight',
+            trackWeight: true,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'RESTORE Long',
+            scheme: 'For Completion',
+            detail: `10 Cat Camel
+5 Birddogs
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 const OCTOBER: ProgramDay[] = []
