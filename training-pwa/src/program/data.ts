@@ -11746,6 +11746,108 @@ Foam Rolling`,
       },
     ],
   },
+  // ── Jul 13 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3415-3418 — mapped from Jul 14 '25 Mon)
+  {
+    title: 'DB Incline Bench + Rower/Heavy Bag/Bike',
+    coachInstructions:
+      'Points of Performance. Athletes will choose from one of the "Blood Pumpin" stations and all athletes will perform movement prep. C Block: Athletes should start light and build up weight each set. Atheltes may progress to BB Incline Bench if needed. Warm Ups- DB Incline Bench 1x10, DB Reverse Lunge 1x8ea. Reverse Flyes- Ensure athletes keep weight light and focus on controlling the eccentric. D Block: For Classes Larger than 12 alternate extra athletes on Heavy Bags to Mountain Climbers. Modifications and Notes: D Block: Set Timer: A=:40, P=:20, C=3, F=:45. E Block: 2 Rounds Time permitting. Assign Recovery as Homework/can complete in class if time permits.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Blood Pumpin\'- 3min',
+            scheme: 'For Completion',
+            detail: `Assault Bike 1:00, Speed Ladders 1:00 (2-Foot Runs x2, Ladder Buzzsaw x2, Ladder Scissors x2, Icky Shuffle x2)
+OR
+7/11 Run
+
+RPE of 6/10`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Push (upper) Movement Prep- 7min',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, MB or Foam Roller for Open Books
+
+5ea Open Books/Clocks
+5ea Kneeling T-Spine Rotations
+20s Hollow Hold
+20ea Side Pillar
+5ea Dyanmic HK Hip Flexor Stretch
+10 Bridges
+8 Push Up Pike Ups
+10 Goodmornings
+5ea Reverse Lunges w/ Raise`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT PUSH- 15MIN',
+        exercises: [
+          { letter: 'C1', name: 'DB Incline Bench Press', scheme: '12, 10, 8', trackWeight: true },
+          { letter: 'C2', name: 'DB Split Squat', scheme: '3 x 12', trackWeight: true },
+          { letter: 'C3', name: 'Reverse Fly', scheme: '3 x 15', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'All In One- 14min',
+            scheme: 'For Yards',
+            detail: `Rower
+Heavy Bag Mash Up
+Assault Bike
+
+40s W, 20s Rest, 3 Rounds, 45s Rotate
+-Post Sled distance to Leaderboard`,
+            tag: 'For Yards',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Acc + Core- 5min',
+            scheme: 'For Completion',
+            detail: `15ea Ab Bikes
+20ea Banded Suitcase Marches (10ea leg per side)
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'Homework Recovery',
+            scheme: 'For Completion',
+            detail: `Assign Athletes the following at home cooldown if class time runs out.
+
+1x10ea HK Dynamic Hip Flexor Stretch
+1x8ea
+10min Walk`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 const AUGUST: ProgramDay[] = []
