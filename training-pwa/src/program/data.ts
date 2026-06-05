@@ -16429,6 +16429,242 @@ Option 2 Booty Blaster + Calves
       },
     ],
   },
+  // ── Sept 17 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3606-3609 — mapped from Sept 18 '25 Thu)
+  {
+    title: 'DB Alternating Incline Row + Chin Ups + Fortified Shoulders',
+    coachInstructions:
+      'Points of Performance. B Block: ATHLETES WILL ONLY PERFORM ONE- Either Alternating Incline Row OR Chin Ups. Have athletes start with a weight they can get between 8-12 reps with, then work up TECHNICAL FAILURE IS FAILURE. Chin Ups- If athletes can complete more than 5 body-weight Chin ups, encourage them to add weight with either the weight belt or MB between the knees. 60s Rest between sets. WU- 1x8ea Incline Row or 1x3 Ring Floor Chin Ups. C&D Block: Split the class into 2 groups, one group will start on "Station 1" the other will start on "Station 2", they will have 7min to complete MAX Rounds at each station then have 90s to rotate stations (3 rnds). Keep them moving here, quick block. E Block: Keep it Light and Tight. Modifications and Notes: B Block: ATHLETES ONLY PERFORM ONE either DB Incline Row OR Chin Ups. If athletes can perform more than 5 body weight chins ups, suggest they add weight via weight belt or Med Ball. C&D Block: Athlete can sub hanging leg raises for Leg Lifts. Set Timer: A=7:00, P=1:30, C=2, F=N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Conditioning',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, KB for Pull through and Rows
+
+30s Pillar
+5ea Plank w/shoulder taps
+5ea DB Pull Through
+10 Miniband front lifts
+10 Miniband Chest Press
+5 Good Mornings
+5ea Scap Retractions
+5ea SA Rows
+5ea Reverse Lunge w/ Leg Raise
+8 Zottmon Curls`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Alternating Incline Row', scheme: '4 x 5', trackWeight: true },
+          { letter: 'B2', name: 'Chin Ups', scheme: '4 x 5', trackWeight: false },
+          { letter: 'B3', name: 'Toe Touches', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SA DB Floor Press', scheme: '1 x 10', trackWeight: true },
+          { letter: 'C2', name: 'Meadows Spider Walk', scheme: '1 x 6', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'Banded Kelso Row', scheme: '1 x 12', trackWeight: false },
+          { letter: 'D2', name: 'Hanging Leg Raise', scheme: '1 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Fortified Shoulders',
+            scheme: 'For Completion',
+            detail: `10ea DB External Rotations
+8 DB Internal Rotations
+10 DB Floor Fly
+10 Ring Face Pulls
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: 'Band Shoulder Mobility', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'F2', name: 'Posterior Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Sept 18 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3610-3613 — mapped from Sept 19 '25 Fri)
+  {
+    title: 'Bulgarian Split Squat + Your Poison Has Been Picked',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes should aim for 6-10 reps on their first MAX set, drop 5-10lbs for their final MAX set aiming for 10-12 reps. WU-1x8ea Bulgarian SS, 1x6ea SA LM Row. C Block: Arnold Press & HK MB Chops- Keep it light and tight. WU- 1x8 Arnold Press, 1x5ea SL GHR Curl. D Block: Athletes will ONLY PERFORM ONE either Bags and Ropes or Bikes and Rowers. Have athletes choose whichever station they did not complete last week. 15s Work, 10s to switch stations, 6 Rounds. Modifications and Notes: B Block: Athletes with pre-existing knee issues may perform step up or Split squats in place of Bulgarian SS. C Block: Athletes who struggle to maintain a neutral spine may perform Arnold Press seated. D Block: If more than 8 people want to do each station have extra athletes on bags perform MB Chest Pass into Pillar. Set Timer: A=:15, P=:10, C=12, F=N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Lunge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+5ea HK Hip Flexor Stretch
+5ea Plank w/ Shoulder tap
+5ea CL Deadbugs
+20s ISO Glute Bridge
+3ea Birddogs w/ Ankle Circles
+2x5 Push Ups
+20s ea ISO Airplane
+5ea Lateral Lunge
+5ea SL RDL
+10ea Bodyweight Split Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Bulgarian Split Squat', scheme: '2 x MAX', trackWeight: true },
+          { letter: 'B2', name: 'SA Landmine Row', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'B Stance SL RDL', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C2', name: 'DB Standing Arnold Press', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C3', name: 'HK MB Chops', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C4', name: 'Adductor Variations', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Your Poison Has Been Picked',
+            scheme: 'For Meters',
+            detail: `Have athletes perform whichever station they did not do last week
+
+Battle Rope Squat w/ Waves and Jab Sprints
+
+or
+
+Bikes and Rowers
+
+15s W, 10s rotate, 6 Rounds`,
+            tag: 'For Meters',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Box Adductor Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Hip Flexor Stretch W/ Streamline', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Sept 19 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3614-3616 — mapped from Sept 20 '25 Sat)
+  {
+    title: 'Saturday Swoll or Aerobic',
+    coachInstructions:
+      'Athletes will Choose either Swoll Saturday or Aerobic Capacity. Athletes will start on either B Block or C Block, then perform the D and E Block Together.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up TB',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mini Band
+
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+5ea Birddogs
+20s ea Side Pillar
+5ea Contralateral Dedabugs
+10 Floor Slides
+10 Bridges + 5ea SL Bridge
+10 Good Mornings
+20s ea ISO Airplanes
+10 Squats
+5ea Reverse Lunge w/ Raise
+10 Mini Band Chest Press
+Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Barbell Floor Press', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B2', name: 'Chin Ups', scheme: '3 x MAX', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Hex Bar Deadlift', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C2', name: 'Elevated Bridges', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'Ring Face Pulls', scheme: '3 x 8', trackWeight: false },
+          { letter: 'D2', name: 'Band Lateral Walks', scheme: '3 x 10', trackWeight: false },
+          { letter: 'D3', name: 'DB V Raise', scheme: '3 x 12', trackWeight: true },
+          { letter: 'D4', name: 'V-Ups', scheme: '3 x 15', trackWeight: false },
+        ],
+      },
+      {
+        header: 'DOUBLE MAX ARM FARM',
+        exercises: [
+          { letter: 'E1', name: 'Hammer Curl', scheme: '2 x MAX @ MAX lb', trackWeight: true },
+          { letter: 'E2', name: 'Hammer Tricep Kickbacks', scheme: '2 x MAX @ MAX lb', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'Aerobic Capacity',
+            scheme: 'For Completion',
+            detail: `Rower
+Assault Bike
+
+2:00 Work, 1:00 Rotate, 3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'G', name: 'Restore #2', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const OCTOBER: ProgramDay[] = []
