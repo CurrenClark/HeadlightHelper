@@ -19382,6 +19382,125 @@ Walking Mobility
       },
     ],
   },
+  // ── Nov 4 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3731-3732 — mapped from Nov 5 '25 Wed)
+  {
+    title: 'H.O.P.! (House Of Pain Workout)',
+    coachInstructions:
+      'Points of Performance. B Block: This is the "House Of Pain Workout" - Some of the H.O.P. stations may seem like an impossible task to complete- treat these stations as a max distance/ max rounds in 4 minutes. No Warm Up Sets as these were addressed in the General Warm Up with Floor Presses, Push Ups, SA Rows and Rowing Prep (Deadlifts and Seated Band Rows). Total Block Time is 28 minutes once you start the timer. Modifications and Notes D Block: Set Timer for A-4:00, P-2:00, C-5, F-N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up',
+            scheme: 'For Completion',
+            detail: `Equipment Needed:
+
+Walking Mobility
+5ea Birddog
+30s Pillar
+5ea Plank with Shoulder Tap
+20s ea Side Pillar
+7ea DB Floor Press
+7 Push Ups
+15 DB Deadlifts
+15 Seated Band Rows
+7ea SA DB Row
+5ea Reverse Lunges w/ Raise
+10 ea Quick Feet Scissors
+10 Quick Feet In-Outs`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'H.O.P.!',
+            scheme: 'For Completion',
+            detail: `250 Yard Sled Push (45#/25#)
+12 Ring Rows, 12 Push Ups, 4 Rounds
+200/150 Flutter Kicks, 10 Squats every time feet drop to ground
+1100/950 m Row (1:49 pace to complete 1100, 2:06 pace to complete 950)
+10 Hex Press/10 SA DB Row, each arm, 4 Rounds (Have coach prescribe -40#/20#)
+4:00 Stations, 2:00 Rotate`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Nov 5 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3733-3735 — mapped from Nov 6 '25 Thu)
+  {
+    title: 'SA DB Row + Push Up + Arms + Core',
+    coachInstructions:
+      'Points of Performance. B Block: Warm up: SA DB Row 1x6ea, Face Pulls 1x8. C Block: Warm up: Push Up 1x5, Reverse Flyes 1x10. D Block: 3-4 Rounds time permitting. Modifications and Notes D Block: Set Timer: A-:20, P-:15, C-16, F: N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Pull',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, KB for marches and pull thoughs
+
+10ea Suitcase Carry Marches
+5ea IL Deadbugs
+5 4-Way Deadbugs
+5ea KB Pull Through
+10 Good Mornings
+8 Bent Over Banded Pull-Aparts
+5 Hanging Scap Retractions OR Banded Scap Retraction
+5ea Reverse Lunge w/ Leg Raise
+8 Zottmon Curls`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'SA DB Row', scheme: '4 x 10', trackWeight: true },
+          { letter: 'B2', name: 'Ring Face Pulls', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Push Up', scheme: '3 x 8', trackWeight: false },
+          { letter: 'C2', name: 'Incline Bench Reverse Flyes', scheme: '3 x 12', trackWeight: true },
+          { letter: 'C3', name: 'Ring Row', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Arms + Core',
+            scheme: 'For Completion',
+            detail: `Alternating Hammer Curls
+Ring Tricep Extensions
+Flutter Kicks
+Hollow Hold
+
+20s W, 15s Rotate, 3-4 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'E', name: 'Power Athlete Cool Down', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const DECEMBER: ProgramDay[] = []
