@@ -18317,6 +18317,140 @@ Goblet Squat 1x10`,
       },
     ],
   },
+  // ── Oct 17 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3684-3686 — mapped from Oct 18 '25 Sat)
+  {
+    title: 'Bench Press / DB Hex Press + Bulgarian Split Squat + Rower/Assault Bike',
+    coachInstructions:
+      'Athletes can Choose either Swoll Saturday or Aerobic Capacity. Points of Performance. B Block: Athletes will CHOOSE ONLY ONE, BB Bench Press or DB Hex Press. Athletes also have the option of GHR Rollouts OR Ring Fallouts. Warm Up- 2x5 BB Bench, 2x5 DB Hex Press. 60s rest between Rollouts and next set of Press. C Block: Warm Ups- 1x5ea DB SS 1x8 DB Incline Row.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, 2 Light Dumbbells for Lateral Raise
+
+10 Cat Camels
+5ea Bird Dogs w/ Ankle Circles
+5ea Pillar Reach
+5ea Plank Shoulder Taps
+5ea stationary Bear Crawl
+2x5 Pushup
+10 arm circles forward and backward
+7 Standing DB OH Press
+7 DB Lateral Raise
+7 Double arm floor fly`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Bench Press', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B2', name: 'DB Hex Press', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B3', name: 'GHR Rollout', scheme: '3 x 10', trackWeight: false },
+          { letter: 'B4', name: 'Ring Fallouts', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Bulgarian Split Squat', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C2', name: 'DB Incline Row', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C3', name: 'Ring Face Pulls', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'Ring Bicep Curls', scheme: '2 x MAX', trackWeight: false },
+          { letter: 'D2', name: 'Band Tricep Pushdown', scheme: '2 x 16', trackWeight: false },
+          { letter: 'D3', name: 'DB Single Leg Deficit Calf Raise', scheme: '2 x 12', trackWeight: true },
+        ],
+      },
+      {
+        header: 'CONDITIONING',
+        exercises: [
+          { letter: 'E1', name: 'Rower', scheme: '2 x 1500m', trackWeight: false },
+          { letter: 'E2', name: 'Assault Bike', scheme: '2 x 6:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Oct 19 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3687-3689 — mapped from Oct 20 '25 Mon)
+  {
+    title: 'DB Lateral Lunge + SL Elevated Bridge + Trio Row Ladder',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes with knee pain may perform Standard Split Squats for same rep count. Warm Ups: Lateral Lunge 1x8ea, SL RDL- 1x8ea. C Block: Warm ups: SL Elevated Bridge- 1x6ea. Modifications and Notes B Block: Athletes with preexisting knee issues may perform Lateral Split squats or Lateral Step Ups. D Block: Groups of 3 will compete for the fastest time. Each teammate will perform each meter count.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Lunge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+2:00 Speed Ladder
+
+5ea HK Hip Flexor Stretch
+20s ea Static Worlds Greatest Stretch
+5ea CL Deadbugs
+5 Way Deadbug
+10 Glute Bridge + 10s ISO Hold
+3ea Birddogs w/ Ankle Circles
+20s ea ISO Airplane
+10 YD Walking Lunges
+5ea Lateral Lunge
+5ea SL RDL
+5ea Bodyweight Split Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Lateral Lunge', scheme: '3 x 10', trackWeight: true },
+          { letter: 'B2', name: 'SL RDL', scheme: '3 x 10', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SL Elevated Bridge', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C2', name: '4 Way Dead Bug', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C3', name: 'SL Calf Raise ISO Hold', scheme: '3 x 15s', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Trio Row Ladder',
+            scheme: 'For Completion',
+            detail: `Groups of 3 will compete for the fastest time
+each teammate will perform each meter count up and down the ladder
+
+200/150/100m - 100/150/200m
+Or
+150/100/50m - 50/100/150m
+
+10min cap
+
+Classes Larger than 18 extra groups complete Bike Ladder
+20/15/10 cals- 10/15/20 cals`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 const NOVEMBER: ProgramDay[] = []
