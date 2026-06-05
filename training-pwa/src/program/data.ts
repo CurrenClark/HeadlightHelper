@@ -18246,6 +18246,77 @@ Goblet Squat 1x10`,
       },
     ],
   },
+  // ── Oct 16 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3681-3683 — mapped from Oct 17 '25 Fri)
+  {
+    title: 'DB Incline Bench Press + Compound Conditioner + DeFranco Shoulder Shocker',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes will spot one another on Incline DB Bench Press, then complete the other 2 movements together. Warm Ups: Incline DB Bench Press- 1x10. C Block: On SA Ring Row, athletes should focus on core activation and not allowing hips to shift. Warm Up: HK SA OH Press 1x8ea. Xmin Cap. D Block: Have athletes keep weights light and focus on shoulder stability.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Press',
+            scheme: 'For Completion',
+            detail: `Equipment needed: 1 Light dumbbell (5-15lbs), 1 dumbbell for OH Press
+
+30s Pillar
+5ea Plank Shoulder Taps
+20s ea Side Pillar
+10YD Inchworms
+7 DB External Rotations
+7 HK SA DB OH Press
+7 DB Scap Retraction
+5 Eccentric Pushups
+5 Ring Chin Ups
+5 Good Mornings
+20s ea ISO Airplanes`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Incline Bench Press', scheme: '3 x 12', trackWeight: true },
+          { letter: 'B2', name: 'Ring Scap Retractions', scheme: '3 x 15', trackWeight: false },
+          { letter: 'B3', name: 'Hollow Holds', scheme: '3 x 30s', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Compound Conditioner',
+            scheme: 'For Time',
+            detail: `8ea HK SA OH Press
+20yd Sled Pull
+8ea SA Ring Row or 12 standard Ring Row
+40yd ea KB Power Walk (keep weight light)
+15ea Banded Lateral Walks
+
+3 RFT (15min cap)`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D', name: 'DeFranco Shoulder Shocker 1.0', scheme: '2 x 10', trackWeight: true },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Foam Roll T Spine', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Quadruped Wrist Mobility', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const NOVEMBER: ProgramDay[] = []
