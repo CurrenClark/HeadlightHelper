@@ -18971,6 +18971,281 @@ Pillar Body Saw
       },
     ],
   },
+  // ── Oct 28 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3714-3715 — mapped from Oct 29 '25 Wed)
+  {
+    title: 'Row, Throw N Woah + Fortified Shoulders + Power Athlete Cool Down',
+    coachInstructions:
+      'Points of Performance. C Block: Have athletes keeps weights/resistence light to focus on stability and tension. Modifications and Notes B Block: Set Timer: A-1:30, P-:30, C-9, F: N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up TB',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mini Band
+
+2 Minutes on: Bike/Rower/Jump Rope
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+5ea Birddogs
+20s ea Side Pillar
+10 Good Mornings
+20s ea ISO Airplanes
+10 Squats
+5ea Reverse Lunge w/ Raise
+Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Row, Throw N Woah',
+            scheme: 'For Completion',
+            detail: `Rower
+MB Squat to Chest Pass
+10 Deadbugs, 20yd Sled Sprint, & 10/8/6cal Assault Bike
+
+90s Work, 30s Rotate, 3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Fortified Shoulders',
+            scheme: 'For Completion',
+            detail: `10ea DB External Rotations
+10 DB Internal Rotations
+10 DB Floor Fly
+10ea SA Banded Row
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D', name: 'Power Athlete Cool Down', scheme: '1 x 8:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Oct 29 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3716-3719 — mapped from Oct 30 '25 Thu)
+  {
+    title: 'Hex Bar Deadlift + Partner Hamstring Curls + Core Debilitator',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes will ONLY PERFORM ONE, either HB DL or KB DL Giant set Agility Skater Slide Progression low impact option- RFD Lateral Step Up. Have athletes drop weight (~20%) for the final set of 12 and treat it as a burn out set. Warm Up: HB DL or KB DL-1x8ea. Rest 60s between sets. D Block: Warm Ups: Stability Step Up-1x8ea. E Block: 8min cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Squat Day Warm Up',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Band for banded squats
+
+Walking Mobility
+20s TA Activation
+5ea CL Deadbugs
+5 4-Way Deadbugs
+20s ea Side Pillar
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+5ea HK Hip Flexor Stretch
+10 Bridges w/ 1s Pause
+10 Banded Goodmornings
+5 Banded Tempo Squats
+5 Banded 1 1/4 Squats
+
+Goblet Squat 1x10`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Hex Bar Deadlift', scheme: '6, 6, 12', trackWeight: true },
+          { letter: 'B2', name: 'Agility Skater Slides Progression', scheme: '3 x 6', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'KB Deadlift', scheme: '6, 6, 12', trackWeight: true },
+          { letter: 'C2', name: 'Lateral Step Up', scheme: '3 x 6', trackWeight: true },
+          { letter: 'C3', name: 'Banded SL Reverse Crunch', scheme: '2 x 6', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'Partner Hamstring Curls', scheme: '3 x 6', trackWeight: false },
+          { letter: 'D2', name: 'Step Up With Knee Raise', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D3', name: 'Monster Holds', scheme: '3 x 20s', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Core Debilitator',
+            scheme: 'For Completion',
+            detail: `10ea Banded Mountain Climbers
+12ea Heel Touches
+6ea side Standing to Kneeling ISO Pallof Press
+8 Hanging K2C (progress to Toes to Bar)
+
+3 RFT`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: 'PNF Hamstring Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'F2', name: 'Quadricep Fascial Release', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Oct 30 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3720-3722 — mapped from Oct 31 '25 Fri)
+  {
+    title: 'DB Incline Bench Press + Compound Conditioner + 3 Way Shoulder Complex',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes will spot one another on Incline DB Bench Press, then complete the other 2 movements together. Warm Ups: Incline DB Bench Press- 1x10. C Block: have athletes keep weight light on DB Z-Press and focus on core stability. Warm Up: DB Z-Press 1x8. Xmin Cap. D Block: Athletes should keep weight light and focus on stability. Have athletes with preexisting back issues preform Bent Over Band Pull Aparts in place of reverse flys. Modifcations and Notes C Block: 15min Cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Press',
+            scheme: 'For Completion',
+            detail: `Equipment needed: 1 Light dumbbell (5-15lbs), 1 dumbbell for OH Press
+
+30s Pillar
+5ea Plank Shoulder Taps
+20s ea Side Pillar
+10YD Inchworms
+7 DB External Rotations
+7 HK SA DB OH Press
+7 DB Scap Retraction
+5 Eccentric Pushups
+5 Ring Chin Ups
+5 Good Mornings
+20s ea ISO Airplanes`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Incline Bench Press', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B2', name: 'Mini Band Chest Press', scheme: '3 x 10', trackWeight: false },
+          { letter: 'B3', name: 'Flutter Kicks', scheme: '3 x 15', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Compound Conditioner',
+            scheme: 'For Time',
+            detail: `12 DB Z-Press
+40yd Sled Sprint
+12 Seated Banded Low Rows
+20yd ea SA Front Rack Carry
+
+4 RFT (15min cap)`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D', name: '3 Way Shoulder Complex', scheme: '2 x 12', trackWeight: true },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Banded Chest Opener', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Static Calf And Ankle Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Oct 31 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3723-3724 — mapped from Nov 1 '25 Sat)
+  {
+    title: 'High Bar Back Squat + DB Bench Press + Bicep 21s',
+    coachInstructions:
+      'Athletes can Choose either Swoll Saturday or Aerobic Capacity. Points of Performance. B Block: Warm Ups: HBBS 1x10. C Block: Warm Ups: DB Bench Press-1x10, SA DB Row 1x10ea.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, 2 Light Dumbbells for Lateral Raise
+
+10 Cat Camels
+5ea Bird Dogs w/ Ankle Circles
+5ea Pillar Reach
+5ea Plank Shoulder Taps
+5ea stationary Bear Crawl
+2x5 Pushup
+10 arm circles forward and backward
+7 Standing DB OH Press
+7 DB Lateral Raise
+7 Double arm floor fly`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B', name: 'High Bar Back Squat', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'DB Bench Press', scheme: '3 x 12', trackWeight: true },
+          { letter: 'C2', name: 'SL RDL', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C3', name: 'SA DB Row', scheme: '3 x 12', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'Bicep 21s', scheme: '2 x 21', trackWeight: true },
+          { letter: 'D2', name: 'SA Band OH Tricep Extension', scheme: '2 x 12', trackWeight: false },
+          { letter: 'D3', name: '3 Way Deficit Calf Raise', scheme: '2 x 12', trackWeight: true },
+        ],
+      },
+    ],
+  },
 ]
 
 const NOVEMBER: ProgramDay[] = []
