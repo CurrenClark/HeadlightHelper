@@ -19501,6 +19501,203 @@ Hollow Hold
       },
     ],
   },
+  // ── Nov 6 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3736-3738 — mapped from Nov 7 '25 Fri)
+  {
+    title: 'Hex Bar Deadlift + SL Squat To Box + ISO Core',
+    coachInstructions:
+      "Points of Performance. B Block: Athlete's get to choose their approach today, they will have 15min to get as many sets of 8 Hex Bar Deadlifts & GHR Curls as they would like depending on their goals. If athletes want to focus on STRENGTH: 2-4 heavier sets. If athletes want to focus on CAPACITY/Endurance: 3-5 lighter sets. Warm up: HXB DL 1x8. C Block: Warm ups: SL Squat 1x5ea. Modifications and Notes C Block: Athletes can progress SL Squat to Box by lowering box, adding weight, or progressing to Ring assisted Pistol Squat for a focus on ROM. Frog pumps can be progressed by adding weight or a band above the knees. D Block: Set Timer: A-:20, P-:15, C-16, F-N/A.",
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Squat/Hex Bar',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, light weight for steering wheel squats
+
+20s TA Activation
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+10 Leg Lifts
+3ea Birddogs w/ Ankle Circles
+20s ea Pulsing World's Greatest Stretch
+10 Glute Bridges
+5ea Hip Airplanes
+5 360 Breathes
+10ea Banded Lateral Walks
+10 Steering Wheel Squats (10lb max)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: '15MIN- CAPACITY OR STRENGTH ATHLETE CHOICE',
+        exercises: [
+          { letter: 'B1', name: 'Hex Bar Deadlift', scheme: '1 x 8', trackWeight: true },
+          { letter: 'B2', name: 'GHR Curls', scheme: '1 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SL Squat To Box', scheme: '3 x 8', trackWeight: false },
+          { letter: 'C2', name: 'Banded Bridge March', scheme: '3 x 8', trackWeight: false },
+          { letter: 'C3', name: 'Suitcase Crunch', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'ISO Core',
+            scheme: 'For Completion',
+            detail: `HK ISO Pallof Press LT
+HK ISO Pallof Press RT
+ISO Bench Superman
+Pillar
+
+20s W, 15s Rotate, 4 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Foam Roll Quads', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Wall Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Nov 7 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3739-3740 — mapped from Nov 8 '25 Sat)
+  {
+    title: 'Bench Press + DB Incline Row + Rower And Sled',
+    coachInstructions:
+      'Swoll Saturday or Aerobic Capacity. Athletes will choose wither Swoll Saturday strength work or Aerobic Capacity.',
+    sections: [
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'A1', name: 'Bench Press', scheme: '8, 10, 12', trackWeight: true },
+          { letter: 'A2', name: 'Standing Band Reverse Flys', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Incline Row', scheme: '3 x 10', trackWeight: true },
+          { letter: 'B2', name: 'Staggered Stance Goblet Squat', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B3', name: 'SL GHR Curls', scheme: '3 x 6', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Arms And Calves',
+            scheme: 'For Completion',
+            detail: `12 BB Bicep Curls
+12 Banded Tricep Pushdowns
+12ea 3-way Deficit Calf Raises
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Rower And Sled',
+            scheme: 'For Meters',
+            detail: `3:00 Max distance Sled Push
+2:00 Rotate
+3:00 Max meter Row
+2:00 Rotate
+
+2 Rounds`,
+            tag: 'For Meters',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Nov 9 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3741-3743 — mapped from Nov 10 '25 Mon)
+  {
+    title: 'SL RDL + BB Hip Thrust + Core Forger',
+    coachInstructions:
+      'Points of Performance. B Block: On Suticase KB DL ensure athletes use a weight they can maintain for all 16 total reps. Warm Up: SL RDL 1x8ea, KB Suitcase DL 1x6ea. C Block: Keep athletes moving through this block as the Hip Thrust tend to take some time for weight adjustments. Warm Ups: Hip Thrust 1x10, Step Up 1x8ea. D Block: Athletes will have 8 min to complete 3 Rounds of the core finisher. Modifications and Notes B Block: For athletes that struggle to maintain neutral spin on Suitcase DL, have them elevate their weight on a box or plate. D Block: 8min cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Hinge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Large Band-banded rows,
+
+Walking Mobility
+30s Pillar
+20s ea ISO Birddogs
+30s TA Activation
+5ea Worlds Greatest Stretch
+10 Glute Bridges
+5 360 Breath Good Mornings
+10 ea Banded Kelso Shrugs
+10 ea Banded Rows
+5ea Walking SL RDLs`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'SL RDL', scheme: '3 x 6', trackWeight: true },
+          { letter: 'B2', name: 'KB Suitcase Deadlift', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'BB Hip Thrust', scheme: '3 x 15', trackWeight: true },
+          { letter: 'C2', name: 'Step Up', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C3', name: 'Deficit SL Calf Raise', scheme: '3 x 12', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Core Forger',
+            scheme: 'For Time',
+            detail: `5ea Standing to Kneeling ISO Pallof press
+6ea Pillar w/ Reach
+8ea MB Scoop Rotation
+8 Dragonflies
+
+3 RFT (8min cap)`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'E1', name: 'LAX Ball Glutes', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'HK 3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const DECEMBER: ProgramDay[] = []
