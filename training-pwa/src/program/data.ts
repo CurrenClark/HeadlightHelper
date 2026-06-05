@@ -15331,7 +15331,157 @@ Core Triangle (Rnd 1: Mountain Climbers, Rnd 2: Suitcase Crunches, Rnd 3: Ab Bik
   },
 ]
 
-const SEPTEMBER: ProgramDay[] = []
+const SEPTEMBER: ProgramDay[] = [
+  // ── Sept 1 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3561-3563 — mapped from Sept 2 '25 Tue)
+  {
+    title: 'Eccentric Hamstring + Lateral Box Step Down + Partner Core',
+    coachInstructions:
+      'Points of Performance. B Block: Eccentric Hamstrings- Encourage athletes to challenge their time under tension, shoot for a 4s descent. KB Sumo DL- Keep weight Light and focus on controlled hip drive. 60s Rest between Sets. WU- 1x8 KB Sumo DL. C Block: Lateral Box Step down- athletes with pre-existing knee issues may want to start with Plate step downs. Have athletes progress Pillar to Pillar Body Saw as needed. WU- 1x5ea Step down. D Block: One partner will complete their Pallofs and the other partner will be in a Monster hold for as long as it takes them to finish. Partners can both take a quick breather while Pallof switches sides. 4 RFT 8min cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Hip Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband for Fwd/Rev Walks, KB for Goblet Rev lunge
+
+5ea HK Hip Flexor Stretch
+10 ea Worlds Greatest Stretch
+15s ea Posterior Hip Stretch
+5ea SL Bridges
+5 Bridges
+8 4-Way Deadbugs
+5ea Lateral Lunge
+10ea Banded Forward & Reverse Walks
+10ea Goblet Reverse Lunges`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Eccentric Hamstring', scheme: '4 x 5', trackWeight: false },
+          { letter: 'B2', name: 'KB Sumo Deadlift', scheme: '4 x 12', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Lateral Box Step Down', scheme: '3 x 6', trackWeight: true },
+          { letter: 'C2', name: 'Deficit Calf Raise', scheme: '3 x 15', trackWeight: false },
+          { letter: 'C3', name: 'Pillar', scheme: '3 x 30s', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Partner Core',
+            scheme: 'For Time',
+            detail: `8ea ISO Pallof Split Squat
+Monster Hold
+
+4 RFT (8min cap)
+
+One partner will complete their Pallofs and the other partner will be in a Monster hold for as long as it takes them to finish. Partners can both take a quick breather while Pallof switches sides`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Sept 2 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3564-3566 — mapped from Sept 3 '25 Wed)
+  {
+    title: 'Hybrid Athlete + Show Stopper',
+    coachInstructions:
+      'Points of Performance. A Block: Have athletes aim for no more than 2 minutes a station. B Block: Zott\'s Curls- MAX reps should be no more than 15 reps and no less than 8 Ring Tricep Extensions- can be modified to Banded SA Kickbacks for athletes with pre-existing elbow issues. Modifications and Notes: B Block: Athletes should choose their Bike calories based on their MAX Rpms: 30cal= 110+ rpms, 25cal= 90-110 rpms, 20cal= 80-90 rpms, 15cal= <80 rpms. Load the Sleds with the following weights: 15lbs, 25lbs, 45lbs, or 90lbs.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - CONDO',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+2:00 Bike, Rower, 7-11 Run, or Coach led Quick Feet
+
+5ea Worlds Greatest Stretch
+5 Pike Knee Tuck
+10ea Pillar With Leg Lift
+10 Glute Bridges
+10 Squat Rockbacks
+2x5 Push Ups
+5 Good Mornings
+5 SL RDLS
+10 Jump Squats or 5 Air Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Hybrid Athlete',
+            scheme: 'For Rounds',
+            detail: `30/25/20/or 15cal Assault Bike
+6ea Renegade Row w/ Pushup (or 6ea SA Rows + 6 push ups)
+500/400/or 300m Row
+20 KB Deadlifts
+60yd Sled Push
+
+MAX Rounds in 25min`,
+            tag: 'For Rounds',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Show Stopper',
+            scheme: 'For Completion',
+            detail: `MAX Zott's Curls (8-15 reps)
+12 Ring Tricep Extensions
+15ea SL Deficit Calf Raises
+15 Wall Tib Raises
+
+3 RFT 8min cap`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Coaches Discretion Cool-Down',
+            scheme: 'For Completion',
+            detail: `You may use the Cool-down below or tackle any limitations you saw during the session`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Adductor Rockback', scheme: '1 x 10', trackWeight: false },
+          { letter: 'E2', name: 'HK Dynamic Hip Flexor Stretch', scheme: '1 x 10', trackWeight: false },
+          { letter: 'E3', name: 'Door Overhead Stretch', scheme: '1 x 1:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+]
 
 const OCTOBER: ProgramDay[] = []
 
