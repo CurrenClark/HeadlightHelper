@@ -13602,6 +13602,280 @@ DB Alternating Hammer Curl
       },
     ],
   },
+  // ── Aug 6 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3490-3492 — mapped from Aug 7 '25 Thu)
+  {
+    title: 'B Stance SL RDL + Cardio + Core',
+    coachInstructions:
+      'Points of Performance. C Block: Landmine RDL are a good opportunity for athletes to challenge their weight and stability, ensure athletes are maintaing a nuetral spine throughout full ROM. Warm Ups- SL RDL 1x6ea. D Block: Warm Ups- SL Squat 1x5ea, Hex Press 1x8. E Block: Athletes will stay at their station for 3 rounds then have 40s to rotate to the next. For classes Larger than 12 have extra athletes perform Jab Sprints in place of Rope Slams. Modifications and Notes: D Block: SL Squat- Athletes can progress this by adding weight or challenging ROM with lower box or Pistol Squats. F Block: Set Timer: A=:20, P=:20, C=4, F=:40.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Movement Prep Pull- 6min',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, KB for RDL
+
+5ea Open Books/Clocks
+10 Leg Lifts
+10 Bridges
+5ea Adductor Rockbacks
+5 Miniband Frontlifts
+5 Miniband Chest Press
+5 Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Hinge Complex- 4min',
+            scheme: 'For Completion',
+            detail: `5 Banded Goodmornings
+5 Banded KB RDL
+10s Monster Hold
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT LOWER HINGE- 12MIN',
+        exercises: [
+          { letter: 'C1', name: 'B Stance SL RDL', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C2', name: 'Pillar To Plank', scheme: '3 x 6', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ALLINONE- 15MIN',
+        exercises: [
+          { letter: 'D1', name: 'SL Squat To Box', scheme: '3 x 6', trackWeight: true },
+          { letter: 'D2', name: 'SL GHR Curls', scheme: '3 x 6', trackWeight: false },
+          { letter: 'D3', name: 'Standing Band Reverse Flys', scheme: '3 x 10', trackWeight: false },
+          { letter: 'D4', name: 'DB Hex Press', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Cardio + Core - 6min',
+            scheme: 'For Rounds',
+            detail: `Rope Slams
+Farmer Carry
+
+30s W, 15s R, 3 Rounds, 40s Rotate`,
+            tag: 'For Rounds',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Aug 7 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3493-3496 — mapped from Aug 8 '25 Fri)
+  {
+    title: 'BB Floor Press + Partner Cardio',
+    coachInstructions:
+      'Points of Performance. C Block: Rest Pause- Athletes will complete 6 reps, rest 20s then complete the last 4 reps each set. Athletes will spot eachother on BB Floor Press and then do the row work Together. Warm Ups- Floor Press 1x8, DB Row 1x10. D Block: Keep athletes moving, minimal rest. Have athletes get as far as they can in the 6min cap. SS Goblet Squat- Ensure athletes choose a weight they can maintain a nuetral spine through all 16 reps (8ea side). Warm Ups- SS KB DL 1x5ea. Modifications and Notes: C Block: Floor Press-Ensure Athletes are focucing on Scap retraction throughout their set. E Block: Teams of 2 or 3. As a team they must complete the following Ladders, athletes can alternate/rest as much as they see fit.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Movement Prep Push- 6min',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, Big Band for Pull Aparts
+
+5ea TA Activation Marches
+5ea T-Spine Rotations
+5ea Dynamic HK Hip Flexor Stretch
+5 Bridges
+5ea SL Bridges
+10 Reverse Crunches
+5 OH Rockbacks
+5ea Plank Shoulder taps
+10 Good Mornings`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Press Complex- 4min',
+            scheme: 'For Completion',
+            detail: `8 Band Pull Aparts
+8 Miniband External Rotations
+5 Push Ups
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT PRESS- 12MIN',
+        exercises: [
+          { letter: 'C1', name: 'Barbell Floor Press', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C2', name: 'DB Bent Over Row', scheme: '3 x 15', trackWeight: true },
+        ],
+      },
+      {
+        header: 'ALLINONE- 15MIN',
+        exercises: [
+          { letter: 'D1', name: 'Push Up', scheme: '3 x 10', trackWeight: false },
+          { letter: 'D2', name: 'Staggered Stance KB Deadlift', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D3', name: 'Wall Pillar With Reach', scheme: '3 x 6', trackWeight: false },
+          { letter: 'D4', name: 'SL Bridge', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Partner Cardio - 6min',
+            scheme: 'For Time',
+            detail: `Teams of 2 or 3
+As a team they must complete the following Ladders, athletes can alternate/rest as much as they see fit
+
+30/20/10 cal Assault Bike
+400/300/200m Row
+or
+15/10/5 cal Assault Bike
+200/150/100m Row
+
+6min cap
+
+-Post time complete to Leaderboard`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'F1', name: 'Banded Chest Opener', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'F2', name: 'Squat Rock Back', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Aug 8 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3497-3499 — mapped from Aug 9 '25 Sat)
+  {
+    title: 'Saturday Swoll or Aerobic',
+    coachInstructions: 'Athletes will choose Swoll Saturday or Aerobic Capacity.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Lunge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+5ea HK Hip Flexor Stretch
+20s ea Static Worlds Greatest Stretch
+5ea CL Deadbugs
+30s ISO Glute Bridge
+3ea Birddogs w/ Ankle Circles
+20s ea ISO Airplane
+10 YD Walking Lunges
+5ea Lateral Lunge
+5ea SL RDL
+10ea Bodyweight Split Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Hex Bar Deadlift', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B2', name: 'Lateral Box Step Down', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SA DB Row', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C2', name: 'Bent Over Band Pull Apart', scheme: '3 x 12', trackWeight: false },
+          { letter: 'C3', name: 'Prone SL Band Hamstring Curls', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Arm Farm Or Glutes + Core',
+            scheme: 'For Completion',
+            detail: `Arms
+
+1x Bicep 21s
+15 Banded Tricep Push Down
+20s Wall Pillar
+
+or
+
+Glutes
+
+15 KB Sumo Deadlifts
+10 Bridges
+20s Wall Pillar
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Aerobic Capacity',
+            scheme: 'For Completion',
+            detail: `200yds each side Suitcase Carry (10x Down and Back total)
+2000/1500/or 1000m Row
+40/30/or 20cal Assault Bike
+
+1 Round`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'RESTORE Long',
+            scheme: 'For Completion',
+            detail: `10 Cat Camel
+5 Birddogs
+2 Rounds
+Kneeling Hip Flexor Stretch x 5ea
+Bridge Complex (10 Bridges, 30s ISO Bridge Hold, 5ea SL Bridge)
+Squat Rockbacks x10
+Adductor Rockbacks x 5ea
+Tempo Squats x5
+Band Distraction Ankle Mob x 15ea`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 const SEPTEMBER: ProgramDay[] = []
