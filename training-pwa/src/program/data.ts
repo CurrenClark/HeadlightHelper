@@ -20237,6 +20237,230 @@ Band Distraction Ankle Mob x 15ea`,
       },
     ],
   },
+  // ── Nov 19 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3767-3769 — mapped from Nov 20 '25 Thu)
+  {
+    title: 'DB Bent Over Row + Push Up + Arms + Core',
+    coachInstructions:
+      'Points of Performance. B Block: Warm up: Bent Over DB Row 1x6ea, SA Pull Aparts 1x8ea. C Block: Warm up: Push Up 1x5, Reverse Flyes 1x10. D Block: 3-4 Rounds time permitting. Modifications and Notes D Block: Set Timer: A-:20, P-:15, C-16, F: N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Pull',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, KB for marches and pull thoughs
+
+10ea Suitcase Carry Marches
+5ea IL Deadbugs
+5 4-Way Deadbugs
+5ea KB Pull Through
+10 Good Mornings
+8 Bent Over Banded Pull-Aparts
+5 Hanging Scap Retractions OR Banded Scap Retraction
+5ea Reverse Lunge w/ Leg Raise
+8 Zottmon Curls`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Bent Over Row', scheme: '3 x 12', trackWeight: true },
+          { letter: 'B2', name: 'SA Band Pull Aparts', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Push Up', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C2', name: 'Incline Bench Reverse Flyes', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C3', name: 'HK SA Band Row', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Arms + Core',
+            scheme: 'For Time',
+            detail: `10 Supinated Bicep Curls
+12ea SA Banded Tricep Kickback
+12 Leg Lifts
+
+4 RFT`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'E', name: 'Power Athlete Cool Down', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Nov 20 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3770-3772 — mapped from Nov 21 '25 Fri)
+  {
+    title: 'Hex Bar Deadlift + SL Elevated Bridge + Core',
+    coachInstructions:
+      'Points of Performance. B Block: Ensure athletes understand today is more volume focused and to keep weight more moderate for the higher rep count. DL- Have athletes drop 10lbs for their Final Set. Warm up: HXB DL 2x8, GHR Curl 1x6. C Block: Warm ups: SL Elevated bridge 1x8ea.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Squat/Hex Bar',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, light weight for steering wheel squats
+
+20s TA Activation
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+10 Leg Lifts
+3ea Birddogs w/ Ankle Circles
+20s ea Pulsing World's Greatest Stretch
+10 Glute Bridges
+5ea Hip Airplanes
+5 360 Breathes
+10ea Banded Lateral Walks
+10 Steering Wheel Squats (10lb max)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Hex Bar Deadlift', scheme: '10, 10, 15', trackWeight: true },
+          { letter: 'B2', name: 'GHR Curls', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SL Elevated Bridge', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C2', name: 'Banded 1 1/4 Squat', scheme: '3 x 6', trackWeight: true },
+          { letter: 'C3', name: 'Suitcase Crunch', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Core',
+            scheme: 'For Completion',
+            detail: `12ea HK Pallof Press LT
+30s ISO Bench Superman
+8ea Pillar w/ Reach
+
+4 Rounds 8min cap`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'E1', name: 'Foam Roll Quads', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Wall Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Nov 21 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3773-3775 — mapped from Nov 22 '25 Sat)
+  {
+    title: 'Give It Back + Arms And Calves',
+    coachInstructions:
+      'Distances and Reps are team totals. Stagger teams so there are teams starting at each station. Modifications and Notes B Block: Set Timer: A-6:00, P-2:00, C-3.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Condo/Full Body',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat
+
+2:00 Bike/Jump Rope/or Rower
+or
+Coach Led Quick Feet Circuit
+
+5ea Kneeling T-Spine Rotation
+20s ea Side Pillar
+15s ea Pigeon Stretch
+5ea Plank w/ Shoulder Tap
+8 Push Ups
+10 Bridges
+10 Goodmornings
+5ea Split Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Give It Back',
+            scheme: 'For Completion',
+            detail: `Teams of 3
+6:00 cap on each station
+
+Station 1
+300yd Sled Push (5x down & back per athlete)
+1500/1200/or 900m Row (500/400/or 300m per athlete)
+
+2:00 Rotate
+
+Station 2
+120 Push Ups (40 per athlete)
+120 DB Incline Rows (40 per athlete)
+
+2:00 Rotate
+
+Station 3
+90 KB Deadlifts (30 per athlete)
+270yd Farmer Carry (90yds per athlete)
+
+1 Round
+6:00 Work, 2:00 Rotate, 1 Round`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Arms And Calves',
+            scheme: 'For Completion',
+            detail: `1x Bicep 21s
+12 Banded Tricep Pushdowns
+12ea 3-way Deficit Calf Raises
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D', name: 'Power Athlete Cool Down', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const DECEMBER: ProgramDay[] = []
