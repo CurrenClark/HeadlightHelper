@@ -12771,6 +12771,447 @@ Medball Open Book x 5 ea`,
       },
     ],
   },
+  // ── Jul 27 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3456-3459 — mapped from Jul 28 '25 Mon)
+  {
+    title: 'DB Incline Row + Renegade Row + Partner Core+Calves',
+    coachInstructions:
+      'Points of Performance. C Block: Have athletes try to keep the same weight from set 2 to set 3. Add a third round of Banded Shoulder Clocks if athletes are finishing early. Warm Ups- DB Incline Row 1x8. D Block: Ring Fallouts- ensure athletes are maintaining a nuetral spine throughout the movement. Athletes with pre-existing shoulder issues may sub Renegade Rows for 8ea side SA DB Rows and 8 Push Ups. E Block: Partners must complete 50ea side per person Heel Touches throughout this block, only one partner can do Heel Touches at a time and the other must Hollow Hold until they decide to switch. Athletes can switch back and forth whenever they decide. Modifications and Notes: C Block: Incline Rows- Have athletes focus on keeping their chest on the bench to maintain a nuetral spine.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Movement Prep Pull- 6min',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, MB or Foam Roller, DB for SA Row
+
+5ea Open Books/Clocks
+10 Leg Lifts
+10 Bridges
+5ea Adductor Rockbacks
+5 Miniband Frontlifts
+5 Miniband Chest Press
+5 Goodmornings
+5 Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Row Complex- 4min',
+            scheme: 'For Completion',
+            detail: `10 Ring Rows
+5ea SA DB Scap Retractions
+5ea SA DB Row
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT ROW- 12MIN',
+        exercises: [
+          { letter: 'C1', name: 'DB Incline Row', scheme: '10, 10, 12', trackWeight: true },
+          { letter: 'C2', name: 'Quadruped Banded Shoulder Clocks', scheme: '3 x 5', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ALL IN ONE- 15MIN',
+        exercises: [
+          { letter: 'D1', name: 'Renegade Row W/ Push Up', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D2', name: 'Step Up', scheme: '3 x 10', trackWeight: true },
+          { letter: 'D3', name: 'SL Hip Thrust', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D4', name: 'Ring Fallouts', scheme: '3 x 8', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Partner Core + Calves- 6min',
+            scheme: 'For Completion',
+            detail: `Numbers are to be completed as a team
+
+100ea side Heel Touches TOTAL
+Hollow Hold
+80 KB Deficit Calf Rasies TOTAL
+
+1 Round
+
+Partners must complete 50ea side per person Heel Touches throughout this block, only one partner can do Heel Touches at a time and the other must Hollow Hold until they decide to switch. Athletes can switch back and forth whenever they decide.`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: 'Foam Roll Lats', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'F2', name: 'PNF Hamstring Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Jul 28 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3460-3462 — mapped from Jul 29 '25 Tue)
+  {
+    title: 'High Bar Back Squat + All In One + Cardio+Core',
+    coachInstructions:
+      'Points of Performance. C Block: Athlete will ONLY PERFORM ONE, either HBBS or Goblet Squats and Deadbugs. If athletes finish early with their high bar back squats you can have them do Deadbugs as well. Ensure athletes choose a weight that their core can handle for all 4 sets. Athletes will Rest 60s between sets. D Block: Have athletes keep weights moderate. Keep Athletes moving through this Block, minimal rest. Warm Ups- SA DB Floor Press 1x6ea, SA DB Row 1x6ea. E Block: 3 RFT 6min cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Movement Prep Push- 6min',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband
+
+5ea TA Activation Marches
+5ea Dynamic HK Hip Flexor Stretch
+5 Bridges
+5ea SL Bridges
+10 Reverse Crunches
+5 OH Rockbacks
+5ea Plank Shoulder taps
+8 Push Ups
+10 Good Mornings`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Squat Complex- 4min',
+            scheme: 'For Completion',
+            detail: `8 Banded Goblet Squats
+5 Banded 1 1/4 Squats
+5ea Banded Lateral Walks
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT SQUAT- 15MIN',
+        exercises: [
+          { letter: 'C1', name: 'High Bar Back Squat', scheme: '4 x 8', trackWeight: true },
+          { letter: 'C2', name: 'Goblet Squat', scheme: '4 x 8', trackWeight: true },
+          { letter: 'C3', name: 'Contralateral Dead Bugs', scheme: '3 x 8', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ALL IN ONE- 15MIN',
+        exercises: [
+          { letter: 'D1', name: 'DB FFE Split Squat', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D2', name: 'SL Elevated Bridge', scheme: '3 x 8', trackWeight: false },
+          { letter: 'D3', name: 'SA DB Floor Press', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D4', name: 'SA DB Row', scheme: '3 x 10', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Cardio + Core- 6min',
+            scheme: 'For Time',
+            detail: `15/12/or 10cal Assault Bike
+20s ISO Bench Supermans
+8ea Plank w/ Shoulder Taps
+
+3 RFT in 6min cap
+-Post time complete to Leaderboard`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F1', name: 'Wall Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Jul 29 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3463-3465 — mapped from Jul 30 '25 Wed)
+  {
+    title: 'No Bikes No Sleds No Problem + ARMS',
+    coachInstructions:
+      'Points of Performance. B Block: Duck unders- Add weight if necessary. Grocery Buzzsaw- Athletes switch hands each round. Lead with foot on the side the weight is on, can Substitute with Suitcase Marches. Mountain Climber can be progressed to Bench Burpees/Murpees/Athletic Burpees. Speed Ladders- Athletes choice, give a few options during demonstration. Walk- Outside for rest- Don\'t start athletes at this station. Modifications and Notes: B Block: Set Timer: A=:40, P=:20, C=20, F=N/A. C Block: Set Timer: A=:30, P=:15, C=3, F=N/A. Recovery: Coach discretion.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - CONDO',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat
+
+Heart Rate Circuit: ~40s ea station
+-10/15cal Bike (conversational pace)
+-30 Jump Ropes or 12ea walking Lunges
+-Quick Feet Circuit (coach led)
+
+5ea Worlds Greatest Stretch
+5 Pike Knee Tuck
+10ea Pillar With Leg Lift
+10 Glute Bridges
+10 Squat Rockbacks
+2x5 Push Ups
+5 Good Mornings
+5 SL RDLs
+10 Jump Squats or 5 Air Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'No Bikes, No Sleds, No Row, No Problem',
+            scheme: 'For Completion',
+            detail: `Duck Unders
+Dynamic KB Step Ups (switch lead foot each round)
+Mountain Climbers (Progress to Athletic Burpee/Murpee)
+Speed Ladder (Athletes choice or LT Buzzsaw, RT Buzzsaw, Icky Shuffle, In and Outs)
+Walk
+
+40s W, 20s Rotate, 4 Rounds (20min)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'ARMS',
+            scheme: 'For Completion',
+            detail: `SA Banded Tricep Kickback RT
+SA Banded Tricep Kickback LT
+DB Hammer Curl
+
+30s W, 15s Rotate, 3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Restore',
+            scheme: 'For Completion',
+            detail: `Coaches Choice Cool Down`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Jul 30 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3466-3470 — mapped from Jul 31 '25 Thu)
+  {
+    title: 'Floor Press + Battle Rope Mania',
+    coachInstructions:
+      'Points of Performance. C Block: Athletes will spot eachother on BB Floor Press and then do the core work Together. Warm Ups- Floor Press 1x8. D Block: Keep athletes moving, minimal rest. Have athletes get as far as they can in the 6min cap. E Block: SS Goblet Squat- Ensure athletes choose a weight they can maintain a nuetral spine through all 16 reps (8ea side). Warm Ups- HK OH Press 1x5ea, SS Goblet Squat 1x5ea. Modifications and Notes: C Block: Floor Press-Ensure Athletes are focucing on Scap retraction throughout their set. D Block: SA OH Press- for athletes who strug with overhead ROM, prescribe Landmine OH Press. F Block: Have teams of 3 take turns alternating between Battle Rope Slams and Battle Rope Waves. One teammate will be on the Rope, one teammate will be in a Hollow Hold and one teammate will rest at a time. Teams of 2 will not have a mandatory Hollow Hold Station.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Movement Prep Push- 6min',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, Big Band for Pull Aparts
+
+5ea TA Activation Marches
+5ea T-Spine Rotations
+5ea Dynamic HK Hip Flexor Stretch
+5 Bridges
+5ea SL Bridges
+10 Reverse Crunches
+5 OH Rockbacks
+5ea Plank Shoulder taps
+10 Good Mornings`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Press Complex- 4min',
+            scheme: 'For Completion',
+            detail: `8 Band Pull Aparts
+8 Miniband External Rotations
+5 Push Ups
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT PRESS- 12MIN',
+        exercises: [
+          { letter: 'C1', name: 'Barbell Floor Press', scheme: '12, 10, 8', trackWeight: true },
+          { letter: 'C2', name: 'Reverse Crunch', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'SHOULDER BURNER- 6MIN',
+        exercises: [
+          { letter: 'D1', name: 'HK SA OH Press', scheme: '3 x 10', trackWeight: true },
+          { letter: 'D2', name: 'Ring Face Pulls', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'LOWER ACC- 10MIN',
+        exercises: [
+          { letter: 'E1', name: 'Staggered Stance Goblet Squat', scheme: '3 x 8', trackWeight: true },
+          { letter: 'E2', name: 'Core Scissors', scheme: '3 x 10', trackWeight: false },
+          { letter: 'E3', name: 'SL Bridge', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'Partner Cardio + Core- 6min',
+            scheme: 'For Time',
+            detail: `Battle Rope Mania
+Teams of 3 must complete the following in 6 minutes
+
+200 Battle Rope Slams & 300 total battle Rope Waves
+Rest/Hollow Hold
+
+Have teams of 3 take turns alternating between Battle Rope Slams and Battle Rope Waves. One teammate will be on the Rope, one teammate will be in a Hollow Hold and one teammate will rest at a time. Teams of 2 will not have a mandatory Hollow Hold Station`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'G1', name: 'Banded Chest Opener', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'G2', name: 'Squat Rock Back', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Jul 31 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3471-3474 — mapped from Aug 1 '25 Fri)
+  {
+    title: 'B Stance SL RDL + Arms Or Glutes',
+    coachInstructions:
+      'Points of Performance. C Block: B Stance RDL are a good opportunity for athletes to challenge their weight and stability, ensure athletes are maintaing a nuetral spine throughout full ROM. Warm Ups- SL RDL 1x6ea. D Block: Have athletes get as far as they can in the 8min cap. For classes larger than 12, add a pillar station. Warm Ups- SL Squat 1x5ea. E Block: Have athletes keep moving through this block with minimal rest. Modifications and Notes: D Block: SL Squat- Athletes can progress this by adding weight or challenging ROM with lower box or Pistol Squats. E Block: For Athletes with Pre-existing back issues Dragonflies can be modified to Lying reverse crunches.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Movement Prep Pull- 6min',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband, KB for RDL
+
+5ea Open Books/Clocks
+10 Leg Lifts
+10 Bridges
+5ea Adductor Rockbacks
+5 Miniband Frontlifts
+5 Miniband Chest Press
+5 Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Hinge Complex- 4min',
+            scheme: 'For Completion',
+            detail: `5 Banded Goodmornings
+5 Banded KB RDL
+10s Monster Hold
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'CORE LIFT LOWER HINGE- 12MIN',
+        exercises: [
+          { letter: 'C1', name: 'B Stance SL RDL', scheme: '3 x 12', trackWeight: true },
+          { letter: 'C2', name: 'Side Pillar', scheme: '3 x 20s', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ACC LOWER- 8MIN',
+        exercises: [
+          { letter: 'D1', name: 'SL Squat To Box', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D2', name: 'GHR Curls', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ACC UPPER- 8MIN',
+        exercises: [
+          { letter: 'E1', name: 'Incline Bench Reverse Flyes', scheme: '3 x 12', trackWeight: true },
+          { letter: 'E2', name: 'Dragonflies', scheme: '3 x 8', trackWeight: false },
+          { letter: 'E3', name: 'DB Hex Press', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'Arms Or Glutes + Core- 6min',
+            scheme: 'For Rounds',
+            detail: `10ea SA Supinated Bicep Curls
+12 SA Banded Tricep Kickback
+6ea SL Alternating V Ups
+or
+5 Banded 1¼ Squats
+8 Banded Bridge w/ Pulse
+6ea SL Alternating V Ups
+
+Max Rounds 6min`,
+            tag: 'For Rounds',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'G1', name: 'Quadruped Wrist Mobility', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'G2', name: '3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const AUGUST: ProgramDay[] = []
