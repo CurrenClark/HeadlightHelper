@@ -15035,6 +15035,300 @@ Max Rounds in 18min
       },
     ],
   },
+  // ── Aug 27 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3548-3550 — mapped from Aug 28 '25 Thu)
+  {
+    title: 'BB Hip Thrust + Full Body CC',
+    coachInstructions:
+      'Points of Performance. B Block: Encourage athletes to start light and focus on tempo/Range of Motion TECHNICAL FAILURE IS FAILURE- have athletes keep weight the same for set 1 and 2 and then drop weight for final set, if set 2 was less than 12. 60s Rest between Sets. WU- 1x8 BB Hip Thrust. C Block: WU- 1x8 SA Rows, 1x6 DB Hex Press. D Block: Goal Rounds: 2-3. MAX Rounds in 10min. Modifications and Notes: C Block: Ensure athletes are maintaining a Neutral Wrist on Rows.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Hip Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband for Fwd/Rev Walks, KB for Goblet Rev lunge
+
+5ea HK Hip Flexor Stretch
+10 ea Worlds Greatest Stretch
+15s ea Posterior Hip Stretch
+5ea SL Bridges
+5 Bridges
+8 4-Way Deadbugs
+5ea Lateral Lunge
+10ea Banded Forward & Reverse Walks
+10ea Goblet Reverse Lunges`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'BB Hip Thrust', scheme: '10, MAX, 12', trackWeight: true },
+          { letter: 'B2', name: 'Wall Tib Raise', scheme: '3 x MAX', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SA DB Row', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C2', name: 'DB Hex Press', scheme: '3 x 12', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Full Body CC',
+            scheme: 'For Completion',
+            detail: `8 Bench Pull Overs
+6ea SL GHR Curls
+12/10/8/ or 6cal Assault Bike (~30s)
+6ea Step Up
+
+MAX Rounds 10min`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Wall Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Quadruped Wrist Mobility', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Aug 28 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3551-3554 — mapped from Aug 29 '25 Fri)
+  {
+    title: 'DB Incline Bench + MB Toss Relay',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes should choose a weight that they can perform between 8-15 reps. Athletes should get no more than 10 reps on final set. WU-1x10 DB Incline Bench. D Block: Up to 4 people per team. Teams of 4 Race. First person will perform there 40yd Chest Press Throw, and then proceed to their 15 Suitcase Crunches while the next member begins their Chest Press Throw, and then proceed to their 15 Suitcase Crunches while the next member of the team are resting. Every member of the team will complete this 3 times through. Every team besides the winners owe 20 Push Ups. Modifications and Notes: B Block: Athletes may progress to BB Incline Bench Press as needed. C Block: Have athletes limit ROM on KB Teapots to about 3" or just above the knee. D Block: If workout is running too long, cut to 2 Rounds.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Press Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment needed: KB for SA Row & Pull Through, Band for Pull Aparts
+
+30s OH Ring OH Lat Stretch
+10 Scap Wall Slides
+5 inch worms
+5ea Plank w/ KB pull through
+10 Goodmornings
+10 Squats
+8ea SA Scap Retractions
+8ea SA Row
+
+2 Rounds
+10 Push Ups
+10 Band Pull Aparts`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Incline Bench Press', scheme: '4 x MAX', trackWeight: true },
+          { letter: 'B2', name: 'Hollow Rolls', scheme: '3 x 8', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'HK SA Band Row', scheme: '3 x 8', trackWeight: false },
+          { letter: 'C2', name: 'Banded Wall Slides', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C3', name: 'Teapots', scheme: '3 x 12', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'MB Toss Relay',
+            scheme: 'For Yards',
+            detail: `Teams of 4 - group teams based on the weight of ball they would like to use (30lb, 20lb, 15lb, or 10lb)
+
+40yd MB Squat to Chest Press Throw
+15 Suitcase Crunches
+
+3 Rounds (Every team besides the winners owe 20 Push Ups)`,
+            tag: 'For Yards',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E', name: 'Power Athlete Cool Down 2', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Aug 29 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3555-3557 — mapped from Aug 30 '25 Sat)
+  {
+    title: 'Saturday Swoll or Aerobic',
+    coachInstructions:
+      'Athletes will Choose either Swoll Saturday or Aerobic Capacity. Athletes will start on either B Block or C Block, then perform the D and E Block Together.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up TB',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mini Band
+
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+5ea Birddogs
+20s ea Side Pillar
+5ea Contralateral Dedabugs
+10 Floor Slides
+10 Bridges + 5ea SL Bridge
+10 Good Mornings
+20s ea ISO Airplanes
+10 Squats
+5ea Reverse Lunge w/ Raise
+10 Mini Band Chest Press
+Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Bench Press', scheme: '4 x 6', trackWeight: true },
+          { letter: 'B2', name: 'DB Incline Row', scheme: '3 x MAX', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'DB Split Squat', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C2', name: 'GHR Curls', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'Staggered Stance Goblet Squat', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D2', name: 'Band Pull Aparts', scheme: '3 x 10', trackWeight: false },
+          { letter: 'D3', name: 'Eccentric Hamstring', scheme: '3 x 6', trackWeight: false },
+          { letter: 'D4', name: 'Cuban Press', scheme: '3 x 12', trackWeight: true },
+        ],
+      },
+      {
+        header: 'DOUBLE MAX ARM FARM',
+        exercises: [
+          { letter: 'E1', name: 'Eccentric Hammer Curl', scheme: '2 x 8', trackWeight: true },
+          { letter: 'E2', name: 'Ring Tricep Extension', scheme: '2 x 12 @ MAX lb', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'Aerobic Capacity',
+            scheme: 'For Completion',
+            detail: `40yd ea Front Rack Carry
+30/20/or 10cal Assault bike (~2:00)
+
+3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'G', name: 'Restore #2', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Aug 31 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3558-3560 — mapped from Sept 1 '25 Mon)
+  {
+    title: 'CG Bench + SL Squat + Bag, Ball, Bike & Bermuda',
+    coachInstructions:
+      'Points of Performance. B Block: Have athletes start with a weight they can do for 12 reps and add weight as reps go down. WU- 2x5 CG Bench Press, 1x8 BPA. C Block: Encourage athletes to challenge their SL Squat by going to a lower box than usual or add weight. WU- 1x8ea SL LM HT, 1x5ea SL Squat. D Block: Keep it Quick. 10s Work, 10s Rest, 3 Rounds, 45s to Rotate Stations. Modifications and Notes: C Block: Athletes can sub Rollouts for Ring Fallouts. D Block: Keep them moving quick here. Set Timer: A=:10, P=:10, C=3, F=:45.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - HZ Press',
+            scheme: 'For Completion',
+            detail: `Equipment: Miniband, Dumbbell for lateral raise
+
+10yd A Skips
+10yd Lunge w Twist
+5 Ipsilateral Deadbugs
+5 4-Way Deadbugs
+5ea Plank Shoulder Tap
+20s ea Side Pillar
+10 Mini Band Front Lift
+10 Mini Band Chest Press
+10yd or 6rep Inchworm
+10 DB Front Raise
+10 DB Floor Fly`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Close Grip Bench Press', scheme: '12, 10, 8', trackWeight: true },
+          { letter: 'B2', name: 'Band Pull Aparts', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SL Squat To Box', scheme: '3 x 6', trackWeight: true },
+          { letter: 'C2', name: 'SL LM Hip Thrust', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C3', name: 'GHR Rollout', scheme: '3 x MAX', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Bag, Ball, Bike & Bermuda Triangle',
+            scheme: 'For Completion',
+            detail: `Heavy Bag Mash Up
+MB Chest Pass into Pillar
+Assault Bike
+Core Triangle (Rnd 1: Mountain Climbers, Rnd 2: Suitcase Crunches, Rnd 3: Ab Bikes)
+
+10s W, 10s R, 3 Rounds, 45s Rotate`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'LAX Ball Pec/Anterior Delt', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const SEPTEMBER: ProgramDay[] = []
