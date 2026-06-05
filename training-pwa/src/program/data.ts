@@ -22346,6 +22346,239 @@ Rower 2,000/1,500/1,000 meters
       },
     ],
   },
+  // ── Dec 21 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3860-3862 — mapped from Dec 22 '25 Mon)
+  {
+    title: 'SL Squat To Box + Capacity CC + Team Bikes',
+    coachInstructions:
+      'Points of Performance. Workout Framing: SL stability and strength as well as total body work capacity. B Block: Warm Up: SL SQ to Box-1x3ea. C Block: Warm Up: SA LM Row-1x4ea, GHR Curls-1x4. D Block: Athletes may switch riders whenever they want. Modifications and Notes: B Block: Instead of Hanging K2C w/Rockback, athletes can perform either normal Hanging K2C or further modify to hand supported Reverse Crunches on the floor. C Block: Sub Stationary Bear Crawls or Bird Dogs for Lateral Bear Crawl. D Block: Set Timer: A-5:00, P-:N/A, C-1, F-N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Hip Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, DB for Row and Lunges
+
+20s ea 1/2 Kneeling Quad/HipFlexor Stretch
+20s ea Worlds Greatest Stretch
+20s ea Posterior Hip Stretch
+1 Round
+
+5ea SL Bridges
+5 4-Way Deadbugs
+5 Push Ups
+2 Rounds
+
+5ea BO DB Row
+5ea Lateral Lunge
+5ea Goblet Reverse Lunges
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'UNILATERAL LOWER',
+        exercises: [
+          { letter: 'B1', name: 'SL Squat To Box', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B2', name: 'Hanging K2C Rockback', scheme: '3 x 8', trackWeight: false },
+          { letter: 'B3', name: 'Meadows Spider Walk', scheme: '3 x 5', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Capacity CC',
+            scheme: 'For Time',
+            detail: `8ea SA LM Row
+12 GHR Curls
+10ea Banded Lateral Bear Crawl
+20 yd Suitcase Carry
+
+3 RFT 12min cap`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Team Bikes',
+            scheme: 'For Completion',
+            detail: `Teams of 4
+MAX Bike Cals
+5 minutes`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Dec 22 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3863-3865 — mapped from Dec 23 '25 Tue)
+  {
+    title: 'Bench Press + Capacity CC + Arms',
+    coachInstructions:
+      'Points of Performance. Workout Framing: Pressing strength; Work capacity. B Block: Ensure athletes have spotter for BB Bench Press. BB Bench press: 1st set 10 reps moderately challenging; 2nd set same weight MAX reps (12-15 rep range); 3rd set MAX reps same weight. Warm up: Bench Press. C Block: Keep athletes moving and keep heart rates up. Warm Up: Hex Bar DL/KB DL-1x4, X-Over Step Up-1-3ea. Modifications and Notes: B Block: Athletes w/shoulder issues can perform DB Bench Press or Push Ups instead of BB Bench Press. Groups of 2 or 3; Group of 3 exercise order: Bench Press→Pull Apart→Spotter. D Block: Adjust time CAP based on time remaining.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Shoulder Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Full Size band
+
+1:00 Band Shoulder Mobility
+8 OH Rockbacks
+5ea Kneeling lat Stretch
+5ea Birddogs
+30s Pillar
+2x5 Push Ups
+10 Goodmornings
+5ea SL RDL
+2x5 KB DL`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Bench Press', scheme: '10, MAX, MAX', trackWeight: true },
+          { letter: 'B2', name: 'Band Pull Aparts', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Capacity CC',
+            scheme: 'For Rounds',
+            detail: `12 Hex Bar Deadlift or KB Deadlift
+10ea SA Banded Lat Pull Down
+8ea 1/2 Kneeling MB Chop
+8ea Crossover Step Up
+8ea Plank KB Pull Through
+
+MAX Rounds in 15 min`,
+            tag: 'For Rounds',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Arms',
+            scheme: 'For Completion',
+            detail: `10 DB Reverse Curls
+10ea SA Banded Triceps Kickbacks
+
+3-4 Rounds
+6 Min CAP`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Band Shoulder Mobility', scheme: '1 x 1:00', trackWeight: false },
+          { letter: 'E2', name: 'Posterior Hip Stretch', scheme: '1 x 1:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Dec 23 (Wed) ──────────────────────────────────────────────── (Verified: IMG_3866-3868 — mapped from Dec 24 '25 Wed)
+  {
+    title: 'Aerobic Capacity + Bulletproof Body',
+    coachInstructions:
+      'Points of Performance. Workout Framing: Goal to is to stay between zone 2 and zone 3 cardio; if athletes are beat up from the week encourage them to stay in zone 2 to promote recovery; athletes who are ready to go can push themselves to zone 3. Modification and notes: B Block: Set up notes: Rowers on the rug; bikes just off the rugs; side pillars in front of cages; v-ups performed in front of room. Set Time A-4:00min, P-:90s, C-4. C Block.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Condo/Full Body #2',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat
+
+(Everyone together)
+2:00 Bike/Jump Rope/or Rower
+or
+Coach Led Quick Feet Circuit
+
+5ea Kneeling T-Spine Rotation
+20s ea Side Pillar
+15s ea Pigeon Stretch
+5ea Plank w/ Shoulder Tap
+
+(Split class into 2 stations)
+Station 1
+8 Push Ups
+10 Bridges
+2 Rounds
+
+Station 2
+10 Ring Rows
+5ea Split Squats
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'B',
+            name: 'Aerobic Capacity',
+            scheme: 'For Completion',
+            detail: `Row 1200/1000/800/700/600 meters
+Bike 70/60/50/40/30 calories
+MAX Rounds- 10ea Side pillar w/ SA band row , 5ea SL RDL
+MAX Rounds- 10 MB Chest Pass, 10 V-ups
+
+4 min W, 90 sec Rotate, 1 rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Bulletproof Body',
+            scheme: 'For Completion',
+            detail: `DB Floor Flyes x8
+Prone Plate press x10
+Adductor Variation x10ea
+Wall tib raises x15
+
+3 rounds 10 min CAP`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'D', name: 'Power Athlete Cool Down', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 export const MONTH_NAMES = [
