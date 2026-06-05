@@ -19248,7 +19248,141 @@ Goblet Squat 1x10`,
   },
 ]
 
-const NOVEMBER: ProgramDay[] = []
+const NOVEMBER: ProgramDay[] = [
+  // ── Nov 2 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3725-3727 — mapped from Nov 3 '25 Mon)
+  {
+    title: 'Cluster Incline DB Bench Press + SA Landmine Row + Shoulder Cooker',
+    coachInstructions:
+      'Points of Performance. B Block: Meadows spider walk-5 times up and down. Warm ups: Cluster Press 1x3. C Block: Athlete\'s get to choose their approach today, they will have 12min to get as many sets of each movement as they would like depending on their goals. If athletes want to focus on STRENGTH: 2-4 heavier sets. If athletes want to focus on CAPACITY/Endurance: 3-5 lighter sets. Warm ups: Landmine Row 1x8ea, HK SA Lat Pull 1x10ea. D Block: Have athletes keep weights light and focus on shoulder stability. Modifications and Notes B Block: Athletes with shoulder issues may perform DB Hex Press or Push Ups 3x10. C Block: Ensure athletes are keeping a strong hinge posture on SA Landmine Rows. Athletes with pre-existing back issues can sub SA Landmine Rows for box Supported SA DB Row. D Block: 8min Cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Press',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat, Miniband, Light Dumbbell for HK OH Press
+
+30s Pillar
+5ea Plank Shoulder Taps
+20s ea Side Pillar
+10YD Inchworms
+10 Mini Band OH Press
+10 Mini Band Chest Press
+7 HK SA DB OH Press
+7 DB Scap Retractions
+5 Eccentric Pushups
+5 Good Mornings
+5ea Hip Airplanes`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Cluster Incline DB Bench Press', scheme: '3, 4, 5', trackWeight: true },
+          { letter: 'B2', name: 'Meadows Spider Walk', scheme: '3 x 5', trackWeight: false },
+        ],
+      },
+      {
+        header: '12MIN- STRENGTH OR CAPACITY ATHLETE CHOICE',
+        exercises: [
+          { letter: 'C1', name: 'SA Landmine Row', scheme: '1 x 10', trackWeight: true },
+          { letter: 'C2', name: 'HK SA Band Lat Pull', scheme: '1 x 8', trackWeight: false },
+          { letter: 'C3', name: 'Hollow Holds', scheme: '1 x 30s', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Shoulder Cooker',
+            scheme: 'For Completion',
+            detail: `12 DB Arnold Press
+10 Plate Shoulder V-Raise
+12ea SA Band Pull Aparts
+
+4 Rounds (8min Cap)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Nov 3 (Tue) ──────────────────────────────────────────────── (Verified: IMG_3728-3730 — mapped from Nov 4 '25 Tue)
+  {
+    title: 'SL RDL + BB Hip Thrust + Core Chiseler',
+    coachInstructions:
+      'Points of Performance. B Block: On Suticase KB DL ensure athletes use a weight they can maintain for all 16 total reps. Warm Up: SL RDL 1x8ea, KB Suitcase DL 1x6ea. C Block: Keep athletes moving through this block as the Hip Thrust tend to take some time for weight adjustments. Warm Ups: Hip Thrust 1x10, Step Up 1x8ea. D Block: Athletes will have 8 min to complete 3 Rounds of the core finisher. Modifications and Notes B Block: For athletes that struggle to maintain neutral spin on Suitcase DL, have them elevate their weight on a box or plate. D Block: Athletes may progress Leg Lifts to V Ups. 8min cap.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Hinge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Large Band-banded rows,
+
+Walking Mobility
+30s Pillar
+20s ea ISO Birddogs
+30s TA Activation
+5ea Worlds Greatest Stretch
+10 Glute Bridges
+5 360 Breath Good Mornings
+10 ea Banded Kelso Shrugs
+10 ea Banded Rows
+5ea Walking SL RDLs`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'SL RDL', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B2', name: 'KB Suitcase Deadlift', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'BB Hip Thrust', scheme: '3 x 12', trackWeight: true },
+          { letter: 'C2', name: 'Step Up', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C3', name: 'Wall Tib Raise', scheme: '3 x 15', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Core Chiseler',
+            scheme: 'For Time',
+            detail: `10 ea (5ea leg) side Suitcase Carry Marches
+12 Reverse Crunches
+12ea Heel Touches
+10 Leg Lifts (progress to V-Ups)
+
+3 RFT (8min cap)`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Foam Roll Hamstrings', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'HK 3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+]
 
 const DECEMBER: ProgramDay[] = []
 
