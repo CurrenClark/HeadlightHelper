@@ -22579,6 +22579,228 @@ Wall tib raises x15
       },
     ],
   },
+  // ── Dec 24 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3869-3871 — mapped from Dec 25 '25 Thu)
+  {
+    title: 'BB Hip Thrust + KB RDL + EDT SA KB Front Squat/Seated Arnold Press + Bulletproof Shoulders',
+    coachInstructions:
+      'Points of Performance. Workout Framing: Work capacity; Strengthening posterior chain. B Block: Athletes will ONLY PERFORM ONE either BB hip thrust OR the KB RDL & lateral band walk superset. Athletes 2nd set of 10 should be an RPE 9-10. Drop weight weight about 10lbs for 3rd set of BB hip thrust & KB RDL. C Block: Split class into 2 groups; Group 1 performs Squat/HK2C superset while Group 2 performs the Hamstring/Arnold Press superset. Warm up: Goblet Sq-1x4, Arnold Press-1x4. Modifications and Notes: B Block. C Block: Set Timer: A-7:00, P-:90, C-N/A, F-N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Squat Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat, Miniband for Monster Hold, DB for Goblet Squat and Floor Press
+
+15s ea Pigeon Stretch
+20s TA Activation
+5ea HK Hip Flexor Stretch
+8 4-Way DeadBugs
+8ea SL Bridges
+10 Bridges
+8ea SA DB Floor press
+10 Banded Goodmornings
+20s Monster Hold
+12 Goblet Squats (Band optional)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'BILATERAL HINGE',
+        exercises: [
+          { letter: 'B', name: 'BB Hip Thrust', scheme: '10, 10, 15', trackWeight: true },
+        ],
+      },
+      {
+        header: 'BILATERAL HINGE',
+        exercises: [
+          { letter: 'C1', name: 'KB RDL', scheme: '10, 10, 15', trackWeight: true },
+          { letter: 'C2', name: 'Monster Holds', scheme: '3 x 30 s', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ESCALATING DENSITY TRAINING',
+        exercises: [
+          { letter: 'D1', name: 'SA KB Front Squat', scheme: '1 x 5', trackWeight: true },
+          { letter: 'D2', name: 'Dragonflies', scheme: '1 x 8', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ESCALATING DENSITY TRAINING',
+        exercises: [
+          { letter: 'E1', name: 'Seated Arnold Press', scheme: '1 x 10', trackWeight: true },
+          { letter: 'E2', name: 'Eccentric Hamstring', scheme: '1 x 5', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'F', name: 'Bulletproof Shoulders', scheme: '2 x 10', trackWeight: true },
+        ],
+      },
+    ],
+  },
+  // ── Dec 25 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3872-3876 — mapped from Dec 26 '25 Fri)
+  {
+    title: 'Chin Ups / DB Incline Row + Lateral Split Squat + Mercenary',
+    coachInstructions:
+      'Points of Performance. Workout Framing: Upper body pulling strength and total body work capacity. B Block: Athlete will ONLY PERFORM ONE either Chin ups OR DB Incline Row both with core superset. Chin ups: 1st set 6 reps moderately difficult; 2nd set have athletes find 6-8 rep MAX; 3rd set repeat with same weight. DB incline row: 1st set 10 reps moderately difficult; 2nd set have athlete finds their 10-15 rep MAX, 3rd set repeat with same weight. Warm up: Chin ups-1x5; DB incline row-1x5. C Block: Warm up: Lateral Lunge-1x3ea; DB hex press-1x5. D Block: Athletes will work on their own to finish the numbers; Athletes can finish each station one at a time or chip away. Modifications and Notes: B Block: Encourage athletes who are close to performing 6 reps to use partner assist; athletes can also perform floor assisted-3x6. Encourage Athletes with elbow issues to perform Incline Rows instead of Chin Ups. Block D Set Timer: A-8:00, P-N/A, F-N/A, C-N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Press Mobility #2',
+            scheme: 'For Completion',
+            detail: `Equipment needed: DB for SA Row, Band for Pull Aparts
+
+30s OH Lat Stretch
+10 Scap Wall Slides
+5 inch worms
+5ea Plank w/ KB pull through
+
+5 Good mornings
+5ea Split Squat
+2 Rounds
+
+6ea SA Row
+10 Push Ups
+10 Band Pull Aparts
+1 Round`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'UPPER PULL',
+        exercises: [
+          { letter: 'B1', name: 'Chin Ups', scheme: '6, MAX, MAX', trackWeight: true },
+          { letter: 'B2', name: 'DB Incline Row', scheme: '10, MAX, MAX', trackWeight: true },
+          { letter: 'B3', name: 'Hollow Rolls', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'TOTAL BODY STRENGTH',
+        exercises: [
+          { letter: 'C1', name: 'Lateral Split Squat', scheme: '3 x 8', trackWeight: true },
+          { letter: 'C2', name: 'DB Hex Press', scheme: '3 x 15', trackWeight: true },
+          { letter: 'C3', name: 'Ring Face Pulls', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Mercenary',
+            scheme: 'For Time',
+            detail: `Teams of 1
+
+Assault .75/.5/.25 miles
+Rower 500/ 375/250 meters
+Farmer Carry 120 yards
+Push Ups 50/40/30
+
+8 Minute CAP
+
+OR
+
+10 Suitcase Crunches
+10 Wipers
+10 Ab Bike
+40yd Farmer Carry
+
+MAX Rounds 8min`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Band Shoulder Mobility', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: '3 Way Hip Stretch', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Dec 26 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3877-3879 — mapped from Dec 27 '25 Sat)
+  {
+    title: 'High Bar Back Squat + Close Grip Bench Press + 2 Arm Landmine Row + Aerobic Capacity',
+    coachInstructions:
+      'Athletes will either perform either Strength or Aerobic Capacity then can come together for Arms or Core. Athletes ONLY PERFORM ONE Back Squat or Bench Press.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: '212 Warm Up',
+            scheme: 'For Completion',
+            detail: `Walking Mobility
+World greatest stretch x20s
+Pigeon hold x20s
+Pillar x20s
+Plank w/ Tap x20s
+ISO Floor Superman 1x20s
+Push-ups x5
+Bridge x10
+Good Mornings x10
+Squats x5
+Lunges x 5ea`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B', name: 'High Bar Back Squat', scheme: '3 x 10', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C', name: 'Close Grip Bench Press', scheme: '3 x 10', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: '2 Arm Landmine Row', scheme: '3 x 10', trackWeight: true },
+          { letter: 'D2', name: 'Step-Ups', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D3', name: 'Partner Hamstring Curls', scheme: '3 x 5', trackWeight: false },
+          { letter: 'D4', name: 'Ring Y Raises', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'E', name: '7 Way Hips', scheme: '2 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'Aerobic Capacity',
+            scheme: 'For Completion',
+            detail: `Bike 150/125/100/75 cals
+2 min rest
+Rower 2,000/1,500/1,000 meters
+
+10 minute time cap on each exercise`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 export const MONTH_NAMES = [
