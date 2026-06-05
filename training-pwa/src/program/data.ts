@@ -20693,6 +20693,331 @@ Wall tib raises x15
       },
     ],
   },
+  // ── Nov 26 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3786-3789 — mapped from Nov 27 '25 Thu)
+  {
+    title: 'BB Hip Thrust + KB RDL + EDT Goblet Squat/Arnold Press + Shoulder Finisher',
+    coachInstructions:
+      'Points of Performance. Workout Framing: Building work capacity of the posterior chain muscle group & shoulders. B Block: Athletes will ONLY PERFORM ONE either BB hip thrust OR the KB RDL & lateral band walk superset. Athletes 2nd set of 10 should be an RPE 9-10. Drop weight weight about 10lbs for 3rd set of BB hip thrust & KB RDL. Warm up BB HT-1x8; KB RDL-1x8. C Block: Split class into 2 groups; group A performs goblet squats & HK2C while group B performs Arnold press & GHR curls; perform as many rounds as possible in 7 minutes and have 90s to rotate. Warm up: have the whole class perform the warm up together; goblet squat-1x5, Arnold press-1x5. F Block. Modification and Notes C Block: Athletes can modify GHR curls using Ecc. tempo or swap out for elevated bridges; athletes can sub out hanging knees to chest for hand supported reverse crunches. Set Timer A-7:00, P-1:30, C-2, F- N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Squat Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment needed: Mat, Miniband for Monster Hold, DB for Goblet Squat and Floor Press
+
+15s ea Pigeon Stretch
+20s TA Activation
+5ea HK Hip Flexor Stretch
+8 4-Way DeadBugs
+8ea SL Bridges
+10 Bridges
+8ea SA DB Floor press
+10 Goodmornings
+20s Monster Hold
+12 Goblet Squats (Band optional)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'BILATERAL HINGE',
+        exercises: [
+          { letter: 'B', name: 'BB Hip Thrust', scheme: '10, 10, 15', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'KB RDL', scheme: '10, 10, 15', trackWeight: true },
+          { letter: 'C2', name: 'Band Lateral Walks', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ESCALATING DENSITY TRAINING',
+        exercises: [
+          { letter: 'D1', name: 'Goblet Squat', scheme: '1 x 10', trackWeight: true },
+          { letter: 'D2', name: 'Hanging K2c', scheme: '1 x 8', trackWeight: false },
+        ],
+      },
+      {
+        header: 'ESCALATING DENSITY TRAINING',
+        exercises: [
+          { letter: 'E1', name: 'DB Standing Arnold Press', scheme: '1 x 7', trackWeight: true },
+          { letter: 'E2', name: 'GHR Curls', scheme: '1 x 7', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'Shoulder Finisher',
+            scheme: 'For Completion',
+            detail: `12ea SA Band Abducted External Rotation
+10ea 3-Way Shoulder Complex
+
+2 rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'G1', name: "World's Greatest Stretch", scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'G2', name: 'Banded Chest Opener', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Nov 27 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3790-3794 — mapped from Nov 28 '25 Fri)
+  {
+    title: 'Chin Ups / DB Incline Row + KB Sumo Deadlift + Sleds Or Core',
+    coachInstructions:
+      'Points of Performance. Workout Framing: Training & assessing the ability of the upper body pulling muscles to repeat maximal effort as well as auxiliary training to improve total body work capacity. B Block: Athlete will ONLY PERFORM ONE either Chin ups OR DB Incline Row both with core superset. Chin ups: Set 1 have have athletes try to find their 8 rep MAX in the chin ups; encourage athletes who can perform 8-10 reps of bodyweight chin ups to add at least 5-10 pounds of weight for their next set; sets 2&3 adjust to maintain 6 reps. DB incline row: Set 1&2 have athletes try to find 8 rep MAX; set 3 push athletes to maintain same weight and reps from set 2. Warm up: Chin ups-1x5; DB incline row-1x5. C Block- Sumo deadlift: Encourage athletes to keep upright torso and drive knees out. Hex press: encourage athletes to take each set close to failure. Warm up: Sumo deadlift-1x5; hex press-1x5. D Block: Athletes pick either sleds OR core for their finisher. Modifications and Notes B Block: Encourage athletes who are close to performing 6 reps to use partner assist; athletes can also perform eccentric chin ups or floor assisted-3x5. Encourage Athletes with elbow issues to perform Incline Rows instead of Chin Ups. C Block: Athletes can progress to barbell sumo deadlifts. Block D Set Timer: A-6:00, P-N/A, F-N/A, C-N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Press Mobility #2',
+            scheme: 'For Completion',
+            detail: `Equipment needed: DB for SA Row, Band for Pull Aparts
+
+(Everyone together)
+30s OH Ring OH Lat Stretch
+10 Scap Wall Slides
+5 inch worms
+5ea Plank w/ KB pull through
+
+(Split class into 2 Stations)
+Station 1
+5 Good mornings
+5ea Lateral Split Squat
+2 Rounds
+
+Station 2
+6ea SA Row
+10 Push Ups
+10 Band Pull Aparts
+1 Round`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'UPPER PULL',
+        exercises: [
+          { letter: 'B1', name: 'Chin Ups', scheme: 'MAX, 6, 6', trackWeight: true },
+          { letter: 'B2', name: 'DB Incline Row', scheme: '3 x MAX', trackWeight: true },
+          { letter: 'B3', name: 'Hollow Rock', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'TOTAL BODY STRENGTH',
+        exercises: [
+          { letter: 'C1', name: 'KB Sumo Deadlift', scheme: '4 x 8', trackWeight: true },
+          { letter: 'C2', name: 'DB Hex Press', scheme: '4 x 15', trackWeight: true },
+          { letter: 'C3', name: 'Ring Face Pulls', scheme: '4 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Sleds Or Core',
+            scheme: 'For Completion',
+            detail: `Teams of 2-4
+
+Teammates will take turns pushing the sled in 20 yard intervals trying to accumulate as many yards as possible
+
+Sled sprints x 20 yards
+Goals 560/480 yards
+6 minutes
+Rx weight: 135#/115#/90#
+Write down total yards x weight used (if any) in NW corner of gym
+
+or
+
+Core Ladder
+10 Wipers
+20 V-Ups
+30 Heel Touches
+40 Toe Touches
+50 Flutter Kicks
+For Time`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Nov 28 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3795-3797 — mapped from Nov 29 '25 Sat)
+  {
+    title: 'High Bar Back Squat + Bench Press + Arms Or Core + Aerobic Capacity',
+    coachInstructions:
+      'Athletes will either perform either Strength or Aerobic Capacity then can come together for Arms or Core. Athletes ONLY PERFORM ONE Back Squat or Bench Press.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: '212 Warm Up',
+            scheme: 'For Completion',
+            detail: `Walking Mobility
+World greatest stretch x20s
+Pigeon hold x20s
+Pillar x20s
+Plank w/ Tap x20s
+ISO Floor Superman 1x20s
+Push-ups x5
+Bridge x10
+Good Mornings x10
+Squats x5
+Lunges x 5ea`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B', name: 'High Bar Back Squat', scheme: '8, 8, MAX', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C', name: 'Bench Press', scheme: '8, 8, MAX', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'DB Incline Row', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D2', name: 'DB Split Squat', scheme: '3 x 8', trackWeight: true },
+          { letter: 'D3', name: 'Partner Hamstring Curls', scheme: '3 x 5', trackWeight: false },
+          { letter: 'D4', name: 'Ring Face Pulls', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Arms Or Core',
+            scheme: 'For Completion',
+            detail: `1x Bicep 21s
+MAX Banded Triceps Pushdown
+
+or
+
+MAX V-Ups
+30s Side Pillar
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'F',
+            name: 'Aerobic Capacity',
+            scheme: 'For Completion',
+            detail: `Bike 150/125/100/75 cals
+2 min rest
+Rower 2,000/1,500/1,000 meters
+
+10 minute time cap on each exercise`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Nov 30 (Mon) ──────────────────────────────────────────────── (Verified: IMG_3798-3801 — mapped from Dec 1 '25 Mon)
+  {
+    title: 'DB Split Squat + Capacity CC + Team Bikes',
+    coachInstructions:
+      "Points of Performance. Workout Framing: Goal today is to use high reps, short rest times, and moderate weight to induce fatigue; encourage the athlete to challenge themselves with intensity but also encourage them to keep moving and keep heart rates up. B Block: Rest 30 seconds between sets. SSQ Rx weight: increase weight from last week or keep weight the same. Warm Up: Split squats-1x5ea. C Block: Barbell Bridge: If class is 12 people or less use 4 barbells; greater than 12 use 6 barbells with the following weights inside the rack: 65#, 75#, 95#, 135#- add lower weight barbells as needed- Progress to Barbell Elevated Bridge w/ box. Warm Up: Gorilla row-1x4ea, Barbell Bridge-1x6. D Block. Modifications and Notes: B Block: Athletes with preexisting knee issues may perform Step Ups. Encourage athletes to keep sets to about 3 minutes. If athletes finish early have them work on wrist mobility. C Block: Set up Notes: Set up Barbells on safety arms w/ prescribed weights inside the rack; can use back racks as needed. Bear crawl- athletes with wrist issues may perform bird-dogs x10ea. D Block: Athletes will work for 10s and then hop off the bike and immediately hold an assisted deep squat for 20s; each athlete will perform 4 rounds. Set Timer: A-:10, P-:10, C-16, F-N/A. Have each group write total Calories in NW Corner of gym in chalk.",
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Lunge',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, KB for Rows
+
+5ea HK Hip Flexor Stretch
+20s ea Static Worlds Greatest Stretch
+5ea CL Deadbugs
+15s ISO Glute Bridge
+8ea SA Scap Retractions
+8ea SA Row
+8 Push Ups
+5ea Lateral Lunge
+5ea SL RDL
+10ea Bodyweight Split Squats`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'UNILATERAL LOWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Split Squat', scheme: '4 x 8', trackWeight: true },
+          { letter: 'B2', name: 'Pillar Body Saw', scheme: '3 x 10', trackWeight: false },
+          { letter: 'B3', name: 'Band Front Lift', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Capacity CC',
+            scheme: 'For Time',
+            detail: `8ea Gorilla Rows
+12 BB Bridge- Progress to Elevated BB Bridge
+10ea Banded Lateral Bear Crawls
+20yds ea Suitcase Carry
+
+3 RFT 12min cap`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Team Bikes',
+            scheme: 'For Calories',
+            detail: `Assault Bike
+(Groups of 4)
+
+10s Work, 10s Rotate, 20s deep squat hold
+4 Rounds
+
+-Have each group write total Calories in NW Corner of gym in chalk`,
+            tag: 'For Calories',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 const DECEMBER: ProgramDay[] = []
