@@ -19828,6 +19828,186 @@ Groups: 10ea Banded Lateral Walks, 10 Ring Rows, 5 Push Ups, 1 Round`,
       },
     ],
   },
+  // ── Nov 12 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3751-3753 — mapped from Nov 13 '25 Thu)
+  {
+    title: 'Hex Bar Deadlift + SL Squat To Box + ISO Core',
+    coachInstructions:
+      "Points of Performance. B Block: Ensure athletes understand today is more volume focused and to keep weight more moderate for the higher rep count. Warm up: HXB DL 2x8, 1x6. C Block: Athletes get to choose their approach today, they will have 12min to get as many sets of each movement as they would like depending on their goals. If athletes want to focus on STRENGTH: 2-4 heavier sets. If athletes want to focus on CAPACITY/Endurance: 3-5 lighter sets. Warm ups: SL Squat 1x5ea. Modifications and Notes C Block: Athletes can progress SL Squat to Box by lowering box, adding weight, or progressing to Ring assisted Pistol Squat for a focus on ROM. Frog pumps can be progressed by adding weight or a band above the knees. D Block: Set Timer: A-:30, P-:15, C-12, F-N/A.",
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Squat/Hex Bar',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, light weight for steering wheel squats
+
+20s TA Activation
+5 Squat Rockbacks
+5ea Adductor Rockbacks
+10 Leg Lifts
+3ea Birddogs w/ Ankle Circles
+20s ea Pulsing World's Greatest Stretch
+10 Glute Bridges
+5ea Hip Airplanes
+5 360 Breathes
+10ea Banded Lateral Walks
+10 Steering Wheel Squats (10lb max)`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Hex Bar Deadlift', scheme: '12, 10, 8', trackWeight: true },
+          { letter: 'B2', name: 'GHR Curls', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SL Squat To Box', scheme: '1 x 6', trackWeight: true },
+          { letter: 'C2', name: 'Frog Pumps', scheme: '1 x 20', trackWeight: false },
+          { letter: 'C3', name: 'Core Scissors', scheme: '1 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'ISO Core',
+            scheme: 'For Completion',
+            detail: `HK Pallof Press LT
+HK Pallof Press RT
+ISO Bench Superman
+Pillar w/ Leg lifts
+
+30s W, 15s Rotate, 3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Nov 13 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3754-3755 — mapped from Nov 14 '25 Fri)
+  {
+    title: 'SA DB Row + Push Up + Arms + Core',
+    coachInstructions:
+      'Points of Performance. B Block: Warm up: SA DB Row 1x6ea, Face Pulls 1x8. C Block: Warm up: Push Up 1x5, Reverse Flyes 1x10. D Block: 3-4 Rounds time permitting. Modifications and Notes D Block: Set Timer: A-:20, P-:15, C-16, F: N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Pull',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, KB for marches and pull thoughs
+
+10ea Suitcase Carry Marches
+5ea IL Deadbugs
+5 4-Way Deadbugs
+5ea KB Pull Through
+10 Good Mornings
+8 Bent Over Banded Pull-Aparts
+5 Hanging Scap Retractions OR Banded Scap Retraction
+5ea Reverse Lunge w/ Leg Raise
+8 Zottman Curls`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'SA DB Row', scheme: '4 x 10', trackWeight: true },
+          { letter: 'B2', name: 'Ring Face Pulls', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Push Up', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C2', name: 'Mini Band External Rotation', scheme: '3 x 15', trackWeight: false },
+          { letter: 'C3', name: 'HK SA Band Row', scheme: '3 x 8', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Arms + Core',
+            scheme: 'For Completion',
+            detail: `Zotts Curls
+Battle Rope Waves
+Suitcase Carry Marches LT
+Suitcase Carry Marches RT
+
+20s W, 15s Rotate, 3-4 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+    ],
+  },
+  // ── Nov 14 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3756-3757 — mapped from Nov 15 '25 Sat)
+  {
+    title: 'High Bar Back Squat + DB Incline Bench Press + Carry And Bike',
+    coachInstructions:
+      'Swoll Saturday or Aerobic Capacity. Athletes will choose wither Swoll Saturday strength work or Aerobic Capacity.',
+    sections: [
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'A1', name: 'High Bar Back Squat', scheme: '8, 10, 12', trackWeight: true },
+          { letter: 'A2', name: 'RFD Step Up', scheme: '3 x 6', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Incline Bench Press', scheme: '3 x 10', trackWeight: true },
+          { letter: 'B2', name: 'B Stance SL RDL', scheme: '3 x 12', trackWeight: true },
+          { letter: 'B3', name: 'Seated Banded Low Row', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Arms And Tibs',
+            scheme: 'For Completion',
+            detail: `12 Pronated Bicep Curls
+12ea SA Hammer Tricep Kickback
+15 Banded Ankle Dorsiflexion
+
+2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Carry And Bike',
+            scheme: 'For Rounds',
+            detail: `240yd Farmer Carry (6x down and back)
+20/15/or 10 cal Bike
+
+Max Rounds in 15min`,
+            tag: 'For Rounds',
+            trackWeight: true,
+          },
+        ],
+      },
+    ],
+  },
 ]
 
 const DECEMBER: ProgramDay[] = []
