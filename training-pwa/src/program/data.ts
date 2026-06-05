@@ -17816,6 +17816,145 @@ Goblet Squat 1x10`,
       },
     ],
   },
+  // ── Oct 9 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3663-3665 — mapped from Oct 10 '25 Fri)
+  {
+    title: 'Bench Press + Compound Conditioner + Taserproof Shoulders',
+    coachInstructions:
+      'Points of Performance. (No additional points beyond block movements.)',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up - Press',
+            scheme: 'For Completion',
+            detail: `Equipment needed: 1 Light dumbbell (5-15lbs), 1 dumbbell for OH Press
+
+30s Pillar
+5ea Plank Shoulder Taps
+20s ea Side Pillar
+10YD Inchworms
+7 DB External Rotations
+7 HK SA DB OH Press
+7 DB Scap Retraction
+5 Eccentric Pushups
+5 Ring Chin Ups
+5 Good Mornings
+20s ea ISO Airplanes`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Bench Press', scheme: '3 x 8', trackWeight: true },
+          { letter: 'B2', name: 'Forearm Wall Slide With Liftoff', scheme: '2 x 12', trackWeight: false },
+          { letter: 'B3', name: 'Hollow Rock', scheme: '2 x 12', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Compound Conditioner',
+            scheme: 'For Time',
+            detail: `10 Bench Pullover
+10/8/ or 6 cal Bike
+8ea SA Ring Row or 12 standard Ring Row
+10ea HK Medball Chops
+150m/100m or 50m Row (30s)
+
+3 RFT (15min cap)`,
+            tag: 'For Time',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D', name: 'Taserproof Shoulders', scheme: '1 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Banded Chest Opener', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Triceps Fascial Release', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Oct 10 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3666-3668 — mapped from Oct 11 '25 Sat)
+  {
+    title: 'Saturday Swoll or Aerobic',
+    coachInstructions:
+      'Athletes can Choose either Swoll Saturday or Aerobic Capacity. Points of Performance. B Block: Warm Ups: DB Incline Bench 1x10. C Block: Warm Ups: SA DB Row- 1x10ea, SL GHR Curl-1x8ea. Aerobic Capacity (E Block): 5min at each station with 3min rest between ea station.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'Warm Up',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, 2 Light Dumbbells for Lateral Raise
+
+10 Cat Camels
+5ea Bird Dogs w/ Ankle Circles
+5ea Pillar Reach
+5ea Plank Shoulder Taps
+5ea stationary Bear Crawl
+2x5 Pushup
+10 arm cirlces forward and backward
+7 Standing DB OH Press
+7 DB Lateral Raise
+7 Double arm floor fly`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Incline Bench Press', scheme: '3 x 10', trackWeight: true },
+          { letter: 'B2', name: 'Hollow Holds', scheme: '3 x 30s', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'SA DB Row W ISO Hold', scheme: '3 x 7', trackWeight: true },
+          { letter: 'C2', name: 'Bent Over Band Pull Apart', scheme: '3 x 10', trackWeight: false },
+          { letter: 'C3', name: 'SL GHR Curls', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'D1', name: 'SA Supinated Bicep Curl', scheme: '2 x 8', trackWeight: true },
+          { letter: 'D2', name: 'SA Hammer Tricep Kickback', scheme: '2 x 12', trackWeight: true },
+          { letter: 'D3', name: '3 Way Deficit Calf Raise', scheme: '2 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'CONDITIONING',
+        exercises: [
+          { letter: 'E1', name: 'Sled Sprint', scheme: '1 x 5:00', trackWeight: false },
+          { letter: 'E2', name: 'Assault Bike', scheme: '1 x 5:00', trackWeight: false },
+          { letter: 'E3', name: 'Suitcase Carry', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'F', name: 'Restore #2', scheme: '1 x 8:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const NOVEMBER: ProgramDay[] = []
