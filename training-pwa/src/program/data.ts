@@ -14582,6 +14582,224 @@ Up and back Down the Ladder For Time (8min cap)`,
       },
     ],
   },
+  // ── Aug 20 (Thu) ──────────────────────────────────────────────── (Verified: IMG_3529-3531 — mapped from Aug 21 '25 Thu)
+  {
+    title: 'BB Hip Thrust + Full Body CC',
+    coachInstructions:
+      'Points of Performance. B Block: Encourage athletes to start light and focus on tempo/Range of Motion. 60s Rest between rounds. WU- 1x8 BB Hip Thrust. C Block: Have athletes limit ROM on KB Teapots to about 3" or just above the knee. Keep athletes moving here, quick block. D Block: 30s Work, 15s Rotate, 3 Rounds. Modifications and Notes: C Block: Ensure athletes are maintaining a Neutral Wrist on High Rows. D Block: Front Rack Carry- Keep weight light enough they can make it 40yds in the 30s. Set Timer: A=:30, P=:15, C=12, F=N/A.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Hip Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment Needed: Mat, Miniband for Fwd/Rev Walks, KB for Goblet Rev lunge
+
+5ea HK Hip Flexor Stretch
+10 ea Worlds Greatest Stretch
+15s ea Posterior Hip Stretch
+5ea SL Bridges
+5 Bridges
+8 4-Way Deadbugs
+5ea Lateral Lunge
+10ea Banded Forward & Reverse Walks
+10ea Goblet Reverse Lunges`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'BB Hip Thrust', scheme: '4 x 8', trackWeight: true },
+          { letter: 'B2', name: 'Band Lateral Walks', scheme: '3 x 12', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'DB Incline High Row', scheme: '3 x 10', trackWeight: true },
+          { letter: 'C2', name: 'DB Cluster Floor Press', scheme: '3 x 5', trackWeight: true },
+          { letter: 'C3', name: 'Teapots', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Full Body CC',
+            scheme: 'For Completion',
+            detail: `Floor Pull Overs
+GHR Curls
+Rower
+KB Front Rack Carry
+
+30s Work, 15s Rotate, 3 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E1', name: 'Wall Stretch', scheme: '1 x 2:00', trackWeight: false },
+          { letter: 'E2', name: 'Quadruped Wrist Mobility', scheme: '1 x 2:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Aug 21 (Fri) ──────────────────────────────────────────────── (Verified: IMG_3532-3535 — mapped from Aug 22 '25 Fri)
+  {
+    title: 'DB Incline Bench + Upper/Core + Team Sleds',
+    coachInstructions:
+      'Points of Performance. B Block: Athletes should aim for no more than 12 reps on their MAX set. WU-1x10 DB Incline Bench. C Block: Rows- pick a challenging weight you could do 10 reps with. EVERYONE will start on Station 1 and then have 90s to Rotate to Station 2. D Block: Up to 5 people per sled. Teams get to choose from the following weights: 15lbs, 25lbs, 45lbs, or 90lbs. 6min MAX Yards. -Have athletes record their Teams total Yards in the NE Corner of the gym in Chalk. Modifications and Notes: B Block: Athletes may progress to BB Incline Bench Press as needed. C Block: For classes larger than 18, Split the group and have some start at station 2- in this case the benches will be occupied and we will perform ISO Supermans on the floor. Set Timer: A=:30, P=:15, C=9, F=1:30.',
+    sections: [
+      {
+        exercises: [
+          {
+            letter: 'A',
+            name: 'WU- Press Mobility',
+            scheme: 'For Completion',
+            detail: `Equipment needed: DB for SA Row, Band for Pull Aparts
+
+30s OH Ring OH Lat Stretch
+10 Scap Wall Slides
+5 inch worms
+5ea Plank w/ KB pull through
+10 Goodmornings
+10 Squats
+8ea SA Scap Retractions
+8ea SA Row
+
+2 Rounds
+10 Push Ups
+10 Band Pull Aparts`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'DB Incline Bench Press', scheme: '8, 8, MAX', trackWeight: true },
+          { letter: 'B2', name: 'Dragonflies', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'C',
+            name: 'Upper/Core',
+            scheme: 'For Weight',
+            detail: `-Station 1
+8 DB Incline Row
+12 Band Pull Aparts
+Rest
+
+30s Work, 15s Rotate, 3 Rounds
+
+90s to switch Stations
+
+-Station 2
+Pillar
+ISO Bench Supermans
+Plank w/ Pull Through
+
+30s Work, 15s Rotate, 3 Rounds
+-Post DB Incline Row weight to Leaderboard`,
+            tag: 'For Weight',
+            trackWeight: true,
+          },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'D',
+            name: 'Team Sleds',
+            scheme: 'For Yards',
+            detail: `Up to 5 people per Sled
+Teams can to choose from the following weights: 15lbs, 25lbs, 45lbs, or 90lbs
+
+6min MAX Yards Sled Sprint
+
+-Have athletes record their Teams total Yards in the NE Corner of the gym in Chalk`,
+            tag: 'For Yards',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'RECOVERY',
+        exercises: [
+          { letter: 'E', name: 'Power Athlete Cool Down 2', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
+  // ── Aug 22 (Sat) ──────────────────────────────────────────────── (Verified: IMG_3536-3537 — mapped from Aug 23 '25 Sat)
+  {
+    title: 'Saturday Swoll or Aerobic',
+    coachInstructions:
+      'Athletes will Choose either Swoll Saturday or Aerobic Capacity. Athletes will start on either B Block or C Block, then perform the D and E Block Together.',
+    sections: [
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'A1', name: 'Staggered Stance Hex Bar Deadlift', scheme: '3 x 6', trackWeight: true },
+          { letter: 'A2', name: 'SL Hip Thrust', scheme: '3 x 8', trackWeight: true },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'B1', name: 'Cluster DB Bench Press', scheme: '3 x 5', trackWeight: true },
+          { letter: 'B2', name: 'Chin Ups', scheme: '3 x MAX', trackWeight: false },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'C1', name: 'Ring Row', scheme: '3 x 8', trackWeight: false },
+          { letter: 'C2', name: 'Monster Holds', scheme: '3 x 20s', trackWeight: false },
+          { letter: 'C3', name: 'Partial DB Lateral Raise', scheme: '3 x 12', trackWeight: true },
+          { letter: 'C4', name: 'Russian Twist', scheme: '3 x 10', trackWeight: false },
+        ],
+      },
+      {
+        header: 'DOUBLE MAX ARM FARM',
+        exercises: [
+          { letter: 'D1', name: 'SA Supinated Bicep Curl', scheme: '2 x MAX @ MAX lb', trackWeight: true },
+          { letter: 'D2', name: 'Band Tricep Pushdown', scheme: '2 x MAX @ MAX lb', trackWeight: false },
+        ],
+      },
+      {
+        exercises: [
+          {
+            letter: 'E',
+            name: 'Aerobic Capacity',
+            scheme: 'For Completion',
+            detail: `Sled
+Rower
+
+4:00 Work, 2:00 Rotate, 2 Rounds`,
+            tag: 'For Completion',
+            trackWeight: false,
+          },
+        ],
+      },
+      {
+        header: 'STRENGTH/POWER',
+        exercises: [
+          { letter: 'F', name: 'Restore #2', scheme: '1 x 5:00', trackWeight: false },
+        ],
+      },
+    ],
+  },
 ]
 
 const SEPTEMBER: ProgramDay[] = []
